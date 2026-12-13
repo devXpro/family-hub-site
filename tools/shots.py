@@ -26,6 +26,10 @@ VIEWPORTS = {"desktop": {"width": 1440, "height": 900}, "phone": {"width": 390, 
 PAGES = [("landing", ""), ("support", "support/"), ("privacy", "privacy/")]
 
 
+class Server(http.server.ThreadingHTTPServer):
+    request_queue_size = 128  # the default 5 resets some of the browser's parallel connections
+
+
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *args):
         pass
@@ -35,6 +39,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--chromium", help="a Chromium executable, when Playwright's own build is not installed")
+    ap.add_argument("--config", type=Path, default=REPO / "site" / "config.json", help="e.g. a copy with the switches on")
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
 
@@ -44,10 +49,11 @@ def main() -> None:
     shutil.copy(REPO / "site" / "l10n" / "en.json", l10n)
     (l10n / "ar.json").write_text('{"langName": "Arabic (stub)"}\n')
     site = tmp / "site"
-    subprocess.run([sys.executable, str(REPO / "site" / "build.py"), "--out", str(site), "--l10n", str(l10n)],
+    subprocess.run([sys.executable, str(REPO / "site" / "build.py"), "--out", str(site), "--l10n", str(l10n),
+                    "--config", str(a.config)],
                    check=True)
 
-    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(site)))
+    server = Server(("127.0.0.1", 0), functools.partial(Quiet, directory=str(site)))
     threading.Thread(target=server.serve_forever, daemon=True).start()
     base = f"http://127.0.0.1:{server.server_port}/"
     problems = []
@@ -60,7 +66,7 @@ def main() -> None:
             ctx = browser.new_context(viewport=VIEWPORTS[vp], color_scheme=scheme, device_scale_factor=1)
             page = ctx.new_page()
             failed = []
-            page.on("requestfailed", lambda r: failed.append(r.url))
+            page.on("requestfailed", lambda r: failed.append(f"{r.url} ({r.failure})"))
             page.on("request", lambda r: None if r.url.startswith(base) else failed.append("outside: " + r.url))
             page.goto(base + path, wait_until="networkidle")
             page.evaluate("document.querySelectorAll('img[loading=lazy]').forEach(i => i.loading = 'eager')")

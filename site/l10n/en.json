@@ -43,9 +43,18 @@
     "lead": "Every service can bring a tab of its own: lists, pages and forms that look native on both.",
     "label": "Screenshots",
     "items": [
-      ["A reminder's page", "The iPhone app: the reminder's text, who it is for, when it rings, and Done, Snooze and Pause buttons."],
-      ["Editing on iPhone", "The iPhone app: a form with an emoji, the text, the date and time, the people it is for and how to remind."],
-      ["The same page on the web", "The web app on a desktop: the same reminder's page in the sidebar layout."]
+      [
+        "A reminder's page",
+        "The iPhone app: the reminder's text, who it is for, when it rings, and Done, Snooze and Pause buttons."
+      ],
+      [
+        "Editing on iPhone",
+        "The iPhone app: a form with an emoji, the text, the date and time, the people it is for and how to remind."
+      ],
+      [
+        "The same page on the web",
+        "The web app on a desktop: the same reminder's page in the sidebar layout."
+      ]
     ]
   },
   "how": {
@@ -62,26 +71,58 @@
     "link1": "one connector per service",
     "hub": "Your hub",
     "hubSub": "on your server",
-    "hubPoints": ["Passkeys", "Consent", "One connector per service", "Every family apart"],
+    "hubPoints": [
+      "Passkeys",
+      "Consent",
+      "One connector per service",
+      "Every family apart"
+    ],
     "link2": "signed calls",
     "services": "Services",
     "servicesSub": "each in its own sandbox",
     "yourOwn": "Your own module",
     "steps": [
-      ["Install the hub", "One Docker Compose stack on your server. Open the first sign-in link and create your passkey."],
-      ["Add services", "Install modules from Git repositories you allow. Each one runs in a locked-down container with its own network."],
-      ["Invite your family", "Everyone signs in with their own passkey, then connects the services to ChatGPT or Claude, or uses them in the app."]
+      [
+        "Install the hub",
+        "One Docker Compose stack on your server. Open the first sign-in link and create your passkey."
+      ],
+      [
+        "Add services",
+        "Install modules from Git repositories you allow. Each one runs in a locked-down container with its own network."
+      ],
+      [
+        "Invite your family",
+        "Everyone signs in with their own passkey, then connects the services to ChatGPT or Claude, or uses them in the app."
+      ]
     ]
   },
   "features": {
     "title": "Made for families",
     "items": [
-      ["Passkeys, no passwords", "Everyone signs in with a passkey: Face ID, Touch ID or a security key. There is no password to steal or forget, and risky actions ask for the passkey again."],
-      ["Every family sees only its own", "One hub can serve several families. Each sees only its own people and data, and the hub's administrator has no screen or API that shows another family's."],
-      ["One connector per service", "Every service gets its own address for ChatGPT or Claude. You approve each connection on a consent screen and can revoke it at any time."],
-      ["A native iPhone app", "Service tabs, notifications, and reminders that ring like a phone call on iPhone and Apple Watch. Notifications are sealed so that only your device can read them."],
-      ["14 languages", "The web app and the iPhone app speak English, Russian, Ukrainian, Polish, German, Spanish, French, Italian, Portuguese, Dutch, Turkish, Arabic and Chinese."],
-      ["Open source, self-hosted", "MIT-licensed and free. The hub runs on your own server with Docker, and your family's data stays there."]
+      [
+        "Passkeys, no passwords",
+        "Everyone signs in with a passkey: Face ID, Touch ID or a security key. There is no password to steal or forget, and risky actions ask for the passkey again."
+      ],
+      [
+        "Every family sees only its own",
+        "One hub can serve several families. Each sees only its own people and data, and the hub's administrator has no screen or API that shows another family's."
+      ],
+      [
+        "One connector per service",
+        "Every service gets its own address for ChatGPT or Claude. You approve each connection on a consent screen and can revoke it at any time."
+      ],
+      [
+        "A native iPhone app",
+        "Service tabs, notifications, and reminders that ring like a phone call on iPhone and Apple Watch. Notifications are sealed so that only your device can read them."
+      ],
+      [
+        "14 languages",
+        "The web app and the iPhone app speak English, Russian, Ukrainian, Polish, German, Spanish, French, Italian, Portuguese, Dutch, Turkish, Arabic and Chinese."
+      ],
+      [
+        "Open source, self-hosted",
+        "MIT-licensed and free. The hub runs on your own server with Docker, and your family's data stays there."
+      ]
     ]
   },
   "modules": {
@@ -90,11 +131,26 @@
     "publicSoon": "Public soon",
     "source": "Source",
     "items": {
-      "reminders": ["Reminders", "Reminders that ring your iPhone and Apple Watch like a call, for you or shared with your family, with a Reminders tab in the app and on the web."],
-      "telegram": ["Telegram", "Your own Telegram account in your assistant: read, search and send. Each person connects their own, and nothing is sent without their yes."],
-      "monobank": ["monobank", "The balance of one monobank card for the family, read-only, converted to złoty."],
-      "vault": ["Vault", "Lets an assistant log in to websites for you without ever seeing the password. You approve every login on your iPhone with Face ID."],
-      "hello": ["Hello", "The small example module, with tools, a tab, a form and notifications. Copy it to start your own."]
+      "reminders": [
+        "Reminders",
+        "Reminders that ring your iPhone and Apple Watch like a call, for you or shared with your family, with a Reminders tab in the app and on the web."
+      ],
+      "telegram": [
+        "Telegram",
+        "Your own Telegram account in your assistant: read, search and send. Each person connects their own, and nothing is sent without their yes."
+      ],
+      "monobank": [
+        "monobank",
+        "The balance of one monobank card for the family, read-only, converted to złoty."
+      ],
+      "vault": [
+        "Vault",
+        "Lets an assistant log in to websites for you without ever seeing the password. You approve every login on your iPhone with Face ID."
+      ],
+      "hello": [
+        "Hello",
+        "The small example module, with tools, a tab, a form and notifications. Copy it to start your own."
+      ]
     },
     "ownTitle": "Write your own",
     "ownText": "A module is an MCP server in a container with a small manifest. The hub handles sign-in, consent and the sandbox; your module does the work.",
@@ -111,9 +167,11 @@
     ],
     "installTitle": "Install with one command",
     "soon": "Coming soon",
-    "installNote": "Run it on the server as root. It asks for your domain and sets everything up.",
+    "installNote": "Run it on your server as root.",
     "todayTitle": "Today",
     "today": "Clone the latest release and run its installer. [The install guide](@installDoc) walks you through it, from the first passkey to backups and upgrades.",
+    "manualTitle": "Step by step",
+    "manual": "Prefer to see every step? Clone the latest release and run its installer yourself: [the install guide](@installDoc) covers it, from the first passkey to backups and upgrades.",
     "todayLink": "Open the install guide"
   },
   "try": {
@@ -128,12 +186,30 @@
   "faq": {
     "title": "Questions",
     "items": [
-      ["Who sees my data?", "Your hub runs on a server that you, or someone you trust, controls, and each service keeps its data there. Families on one hub can't see each other's data, and the hub's administrator has no screen or API for it. Like on any server, whoever has root on it can read everything, so run your own hub or use one run by someone you trust. The app's developer sees none of it. When you connect a service to ChatGPT or Claude, what it answers goes to that assistant, under that assistant's own privacy policy."],
-      ["What does the push relay see?", "Apple delivers notifications to the app only from its developer's key, so hubs send them through the developer's relay at `push.devxpro.net`. Each hub seals every notification with a key that only your device has. The relay, and Apple, see a device token, the hub's address and key, the time and sealed bytes: never the text, the service or your name. The relay writes nothing to disk and logs only short hashes. A hub can also turn notifications off. Details: [docs/PUSH.md](@pushDoc)."],
-      ["Is there an Android app?", "No. The web app works in any modern browser, on Android too, with passkeys, and ChatGPT and Claude connect to your hub the same way from any device. Notifications and reminder calls need the iPhone app."],
-      ["What does it cost?", "Nothing: Family Hub is free and open source under the MIT License. You pay only for your server and domain. Whether you can add connectors in ChatGPT or Claude depends on your plan there."],
-      ["How do I back up my hub?", "Everything the hub keeps is in one folder. Stop the stack for a moment, archive the folder and encrypt the copy that leaves the server. The same archive moves the hub to another server. See [Backup in the install guide](@backupDoc)."],
-      ["Can I write my own module?", "Yes. A module is an MCP server in a container with a manifest, built from a Git repository. Read [the contract](@contract), copy [the hello example](@hello), check it with `hubctl`, and install it from your hub's Admin page."]
+      [
+        "Who sees my data?",
+        "Your hub runs on a server that you, or someone you trust, controls, and each service keeps its data there. Families on one hub can't see each other's data, and the hub's administrator has no screen or API for it. Like on any server, whoever has root on it can read everything, so run your own hub or use one run by someone you trust. The app's developer sees none of it. When you connect a service to ChatGPT or Claude, what it answers goes to that assistant, under that assistant's own privacy policy."
+      ],
+      [
+        "What does the push relay see?",
+        "Apple delivers notifications to the app only from its developer's key, so hubs send them through the developer's relay at `push.devxpro.net`. Each hub seals every notification with a key that only your device has. The relay, and Apple, see a device token, the hub's address and key, the time and sealed bytes: never the text, the service or your name. The relay writes nothing to disk and logs only short hashes. A hub can also turn notifications off. Details: [docs/PUSH.md](@pushDoc)."
+      ],
+      [
+        "Is there an Android app?",
+        "No. The web app works in any modern browser, on Android too, with passkeys, and ChatGPT and Claude connect to your hub the same way from any device. Notifications and reminder calls need the iPhone app."
+      ],
+      [
+        "What does it cost?",
+        "Nothing: Family Hub is free and open source under the MIT License. You pay only for your server and domain. Whether you can add connectors in ChatGPT or Claude depends on your plan there."
+      ],
+      [
+        "How do I back up my hub?",
+        "Everything the hub keeps is in one folder. Stop the stack for a moment, archive the folder and encrypt the copy that leaves the server. The same archive moves the hub to another server. See [Backup in the install guide](@backupDoc)."
+      ],
+      [
+        "Can I write my own module?",
+        "Yes. A module is an MCP server in a container with a manifest, built from a Git repository. Read [the contract](@contract), copy [the hello example](@hello), check it with `hubctl`, and install it from your hub's Admin page."
+      ]
     ]
   },
   "support": {
@@ -149,11 +225,26 @@
     "hubText": "Your hub is run by its administrator: you, someone in your family, or someone you trust. Access, invites, services and your data on a hub are theirs to help with. The app's developer doesn't run your hub and can't see it.",
     "faqTitle": "Common questions",
     "faq": [
-      ["The app can't connect to my hub", "Check the hub's address, which starts with `https://`, and open it in Safari on the same iPhone: if the page doesn't load there, the hub is unreachable from this phone. If the app says the hub or the app is too old, update the one it names."],
-      ["I don't get notifications or calls", "In the app, open **Family**, then **Notifications and calls**, and turn on this iPhone. Allow notifications for Family Hub in the iPhone's Settings. Your hub's administrator must also have notifications on."],
-      ["I lost my phone", "On your hub's web page, open your passkeys and delete the lost phone's passkey. That signs the phone out and stops its notifications and calls within a minute."],
-      ["How do I delete my account?", "You can delete your account yourself, in the app or on your hub's web page. A family owner can leave while another owner remains; the last owner deletes the whole family, which asks every service to erase the family's data."],
-      ["Do I need my own server?", "You need a hub: your own, or one that someone runs for your family. To look around first, [try the demo](@demo)."]
+      [
+        "The app can't connect to my hub",
+        "Check the hub's address, which starts with `https://`, and open it in Safari on the same iPhone: if the page doesn't load there, the hub is unreachable from this phone. If the app says the hub or the app is too old, update the one it names."
+      ],
+      [
+        "I don't get notifications or calls",
+        "In the app, open **Family**, then **Notifications and calls**, and turn on this iPhone. Allow notifications for Family Hub in the iPhone's Settings. Your hub's administrator must also have notifications on."
+      ],
+      [
+        "I lost my phone",
+        "On your hub's web page, open your passkeys and delete the lost phone's passkey. That signs the phone out and stops its notifications and calls within a minute."
+      ],
+      [
+        "How do I delete my account?",
+        "You can delete your account yourself, in the app or on your hub's web page. A family owner can leave while another owner remains; the last owner deletes the whole family, which asks every service to erase the family's data."
+      ],
+      [
+        "Do I need my own server?",
+        "You need a hub: your own, or one that someone runs for your family. To look around first, [try the demo](@demo)."
+      ]
     ]
   }
 }

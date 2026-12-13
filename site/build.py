@@ -387,8 +387,8 @@ class Site:
         <h3>{esc(r["installTitle"])} {soon}</h3>
         <pre class="cmd{"" if live else " is-soon"}" dir="ltr"><code>{esc(self.cfg["install"]["command"])}</code></pre>
         <p class="note">{md(r["installNote"], links)}</p>
-        <h3 class="today">{esc(r["todayTitle"])}</h3>
-        <p>{md(r["today"], links)}</p>
+        <h3 class="today">{esc(r["manualTitle"] if live else r["todayTitle"])}</h3>
+        <p>{md(r["manual"] if live else r["today"], links)}</p>
         <a class="btn btn-tinted" href="{self.gh["installDoc"]}">{esc(r["todayLink"])}</a>
       </div>
     </div>
