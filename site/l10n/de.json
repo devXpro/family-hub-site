@@ -1,0 +1,250 @@
+{
+  "langName": "Deutsch",
+  "meta": {
+    "title": "Family Hub: der eigene Hub deiner Familie für KI-Assistenten",
+    "description": "Family Hub verbindet die Dienste deiner Familie mit ChatGPT und Claude, meldet alle mit einem Passkey an und hält die Daten jeder Familie auf deinem eigenen Server. Open Source, selbst gehostet, mit einer App für iPhone und Apple Watch.",
+    "supportTitle": "Support · Family Hub",
+    "supportDescription": "Hilfe zu Family Hub und zur App Family Hub AI: Fragen, Fehlermeldungen und Sicherheitsmeldungen."
+  },
+  "common": {
+    "skip": "Zum Inhalt springen",
+    "language": "Sprache",
+    "github": "GitHub",
+    "privacy": "Datenschutz",
+    "support": "Support",
+    "license": "Lizenz",
+    "home": "Family Hub: Startseite",
+    "badgeAlt": "Laden im App Store",
+    "appSoon": "Bald im App Store",
+    "copyright": "© 2026 Family-Hub-Mitwirkende. Veröffentlicht unter der MIT-Lizenz.",
+    "trademarks": "Apple, iPhone, Apple Watch, Face ID und App Store sind Marken von Apple Inc. ChatGPT, Claude, Telegram und monobank sind Marken ihrer jeweiligen Inhaber; Family Hub steht in keiner Verbindung zu ihnen."
+  },
+  "nav": {
+    "label": "Bereiche",
+    "how": "So funktioniert es",
+    "features": "Funktionen",
+    "modules": "Dienste",
+    "run": "Eigener Hub",
+    "try": "Ausprobieren",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "eyebrow": "Open Source · Selbst gehostet · Kostenlos",
+    "title": "Der eigene Hub deiner Familie für KI-Assistenten",
+    "lead": "Family Hub verbindet die Dienste deiner Familie mit ChatGPT und Claude, meldet alle mit einem Passkey an und hält die Daten jeder Familie auf deinem eigenen Server. Mit einer nativen App für iPhone und Apple Watch.",
+    "ctaDemo": "Demo ausprobieren",
+    "ctaRun": "Eigenen Hub betreiben",
+    "stageLabel": "Family Hub im Web und auf dem iPhone",
+    "webAlt": "Die Web-App: ein Tab „Erinnerungen“ mit Zeilen für heute, bald und später, jede mit einer Uhrzeit und den Personen, für die sie gilt.",
+    "appAlt": "Die iPhone-App: derselbe Tab „Erinnerungen“ mit einer Anruf-Erinnerung für Bella um 21:15 Uhr."
+  },
+  "screens": {
+    "title": "Ein Look, im Web und auf dem iPhone",
+    "lead": "Jeder Dienst kann einen eigenen Tab mitbringen: Listen, Seiten und Formulare, die auf beiden nativ aussehen.",
+    "label": "Screenshots",
+    "items": [
+      [
+        "Die Seite einer Erinnerung",
+        "Die iPhone-App: der Text der Erinnerung, für wen sie ist, wann sie klingelt, und die Tasten „Fertig“, „Später“ und „Pause“."
+      ],
+      [
+        "Bearbeiten auf dem iPhone",
+        "Die iPhone-App: ein Formular mit Emoji, Text, Datum und Uhrzeit, den Personen, für die die Erinnerung gilt, und der Art der Erinnerung."
+      ],
+      [
+        "Dieselbe Seite im Web",
+        "Die Web-App auf einem Desktop: die Seite derselben Erinnerung im Layout mit Seitenleiste."
+      ]
+    ]
+  },
+  "how": {
+    "title": "So funktioniert es",
+    "lead": "Deine Assistenten und die App sprechen mit einem Hub. Der Hub meldet Personen an, fragt nach Zustimmung und gibt jeden Aufruf an den Dienst weiter, für den er bestimmt ist. Der Dienst läuft in einer eigenen Sandbox.",
+    "diagramLabel": "Diagramm: Die App, ChatGPT, Claude und ein Browser verbinden sich mit deinem Hub, der signierte Aufrufe an Dienste weiterleitet, die jeweils in einer eigenen Sandbox laufen.",
+    "you": "Du und deine Familie",
+    "app": "Family-Hub-App",
+    "appSub": "iPhone und Apple Watch",
+    "chatgpt": "ChatGPT",
+    "claude": "Claude",
+    "browser": "Webbrowser",
+    "browserSub": "auf jedem Gerät",
+    "link1": "ein Connector pro Dienst",
+    "hub": "Dein Hub",
+    "hubSub": "auf deinem Server",
+    "hubPoints": [
+      "Passkeys",
+      "Zustimmung",
+      "Ein Connector pro Dienst",
+      "Jede Familie für sich"
+    ],
+    "link2": "signierte Aufrufe",
+    "services": "Dienste",
+    "servicesSub": "jeder in seiner eigenen Sandbox",
+    "yourOwn": "Dein eigenes Modul",
+    "steps": [
+      [
+        "Hub installieren",
+        "Ein Docker-Compose-Stack auf deinem Server. Öffne den ersten Anmeldelink und erstelle deinen Passkey."
+      ],
+      [
+        "Dienste hinzufügen",
+        "Installiere Module aus Git-Repositories, die du zulässt. Jedes läuft in einem abgeschotteten Container mit eigenem Netzwerk."
+      ],
+      [
+        "Familie einladen",
+        "Alle melden sich mit ihrem eigenen Passkey an und verbinden die Dienste dann mit ChatGPT oder Claude oder nutzen sie in der App."
+      ]
+    ]
+  },
+  "features": {
+    "title": "Für Familien gemacht",
+    "items": [
+      [
+        "Passkeys statt Passwörter",
+        "Alle melden sich mit einem Passkey an: Face ID, Touch ID oder einem Sicherheitsschlüssel. Es gibt kein Passwort, das man stehlen oder vergessen kann, und bei riskanten Aktionen wird der Passkey erneut abgefragt."
+      ],
+      [
+        "Jede Familie sieht nur ihr Eigenes",
+        "Ein Hub kann mehrere Familien bedienen. Jede sieht nur ihre eigenen Personen und Daten, und der Administrator des Hubs hat weder einen Bildschirm noch eine API, die die einer anderen Familie zeigt."
+      ],
+      [
+        "Ein Connector pro Dienst",
+        "Jeder Dienst bekommt eine eigene Adresse für ChatGPT oder Claude. Du genehmigst jede Verbindung auf einem Zustimmungsbildschirm und kannst sie jederzeit widerrufen."
+      ],
+      [
+        "Eine native iPhone-App",
+        "Dienst-Tabs, Mitteilungen und Erinnerungen, die auf dem iPhone und der Apple Watch wie ein Anruf klingeln. Mitteilungen sind versiegelt, sodass nur dein Gerät sie lesen kann."
+      ],
+      [
+        "14 Sprachen",
+        "Die Web-App und die iPhone-App sprechen Englisch, Russisch, Ukrainisch, Polnisch, Deutsch, Spanisch, Französisch, Italienisch, Portugiesisch, Niederländisch, Türkisch, Arabisch und Chinesisch."
+      ],
+      [
+        "Open Source, selbst gehostet",
+        "Unter MIT-Lizenz und kostenlos. Der Hub läuft mit Docker auf deinem eigenen Server, und die Daten deiner Familie bleiben dort."
+      ]
+    ]
+  },
+  "modules": {
+    "title": "Dienste, die du hinzufügen kannst",
+    "lead": "Ein Dienst ist ein Modul: ein Container, der aus einem Git-Repository gebaut wird. Installiere ihn auf der Seite „Verwaltung“ deines Hubs, schalte ihn für deine Familie ein und verbinde ihn mit deinem Assistenten.",
+    "publicSoon": "Bald öffentlich",
+    "source": "Quellcode",
+    "items": {
+      "reminders": [
+        "Erinnerungen",
+        "Erinnerungen, die auf deinem iPhone und deiner Apple Watch wie ein Anruf klingeln, für dich oder geteilt mit deiner Familie, mit einem Tab „Erinnerungen“ in der App und im Web."
+      ],
+      "telegram": [
+        "Telegram",
+        "Dein eigener Telegram-Account in deinem Assistenten: lesen, suchen und senden. Jede Person verbindet ihren eigenen, und nichts wird ohne ihr Ja gesendet."
+      ],
+      "monobank": [
+        "monobank",
+        "Der Kontostand einer monobank-Karte für die Familie, nur lesend, in Złoty umgerechnet."
+      ],
+      "vault": [
+        "Vault",
+        "Lässt einen Assistenten sich für dich auf Websites anmelden, ohne je das Passwort zu sehen. Jede Anmeldung genehmigst du auf deinem iPhone mit Face ID."
+      ],
+      "hello": [
+        "Hello",
+        "Das kleine Beispielmodul mit Werkzeugen, einem Tab, einem Formular und Mitteilungen. Kopiere es, um dein eigenes zu starten."
+      ]
+    },
+    "ownTitle": "Schreib dein eigenes",
+    "ownText": "Ein Modul ist ein MCP-Server in einem Container mit einem kleinen Manifest. Der Hub kümmert sich um Anmeldung, Zustimmung und Sandbox; dein Modul erledigt die Arbeit.",
+    "ownLink": "Den Modulvertrag lesen"
+  },
+  "run": {
+    "title": "Betreibe deinen eigenen Hub",
+    "lead": "Der Hub ist ein Docker-Compose-Stack in einem Ordner, den du sichern und mit einem einzigen Archiv auf einen anderen Server umziehen kannst.",
+    "needTitle": "Was du brauchst",
+    "need": [
+      "Einen Linux-Server mit etwa 4 GB RAM.",
+      "Docker 28.0.2 oder neuer mit dem Compose-Plugin.",
+      "Eine Domain: bei Cloudflare (der Stack startet einen Tunnel, sodass keine Ports offen sein müssen) oder hinter deinem eigenen HTTPS-Reverse-Proxy."
+    ],
+    "installTitle": "Mit einem Befehl installieren",
+    "soon": "Bald verfügbar",
+    "installNote": "Führe ihn als root auf deinem Server aus.",
+    "todayTitle": "Heute",
+    "today": "Klone das neueste Release und starte seinen Installer. [Die Installationsanleitung](@installDoc) führt dich durch alles, vom ersten Passkey bis zu Backups und Upgrades.",
+    "manualTitle": "Schritt für Schritt",
+    "manual": "Du willst jeden Schritt sehen? Klone das neueste Release und starte seinen Installer selbst: [die Installationsanleitung](@installDoc) deckt alles ab, vom ersten Passkey bis zu Backups und Upgrades.",
+    "todayLink": "Installationsanleitung öffnen"
+  },
+  "try": {
+    "title": "Ausprobieren",
+    "lead": "Sieh dich um, bevor du etwas einrichtest.",
+    "webTitle": "Web-Demo",
+    "webText": "Die Web-App des Hubs mit einer Beispielfamilie, direkt in deinem Browser. Nichts ist echt, und nichts wird gespeichert.",
+    "webCta": "Web-Demo öffnen",
+    "appTitle": "In der iPhone-App",
+    "appText": "Lade Family Hub AI und tippe auf dem ersten Bildschirm auf **Demo ausprobieren**: eine Beispielfamilie, jeder Bildschirm, kein Hub nötig."
+  },
+  "faq": {
+    "title": "Fragen",
+    "items": [
+      [
+        "Wer sieht meine Daten?",
+        "Dein Hub läuft auf einem Server, den du oder jemand, dem du vertraust, kontrollierst, und jeder Dienst speichert dort seine Daten. Familien auf einem Hub sehen die Daten der anderen nicht, und der Administrator des Hubs hat dafür weder einen Bildschirm noch eine API. Wie auf jedem Server kann, wer root darauf hat, alles lesen. Betreibe also deinen eigenen Hub oder nutze einen, den jemand betreibt, dem du vertraust. Der Entwickler der App sieht nichts davon. Wenn du einen Dienst mit ChatGPT oder Claude verbindest, gehen seine Antworten an diesen Assistenten, unter dessen eigener Datenschutzerklärung."
+      ],
+      [
+        "Was sieht das Push-Relay?",
+        "Apple liefert Mitteilungen an die App nur mit dem Schlüssel ihres Entwicklers aus, deshalb senden Hubs sie über das Relay des Entwicklers unter `push.devxpro.net`. Jeder Hub versiegelt jede Mitteilung mit einem Schlüssel, den nur dein Gerät hat. Das Relay und Apple sehen ein Geräte-Token, die Adresse und den Schlüssel des Hubs, die Zeit und versiegelte Bytes: nie den Text, den Dienst oder deinen Namen. Das Relay schreibt nichts auf die Festplatte und protokolliert nur kurze Hashes. Ein Hub kann Mitteilungen auch ausschalten. Details: [docs/PUSH.md](@pushDoc)."
+      ],
+      [
+        "Gibt es eine Android-App?",
+        "Nein. Die Web-App läuft in jedem modernen Browser, auch auf Android, mit Passkeys, und ChatGPT und Claude verbinden sich von jedem Gerät auf dieselbe Weise mit deinem Hub. Mitteilungen und Anruf-Erinnerungen brauchen die iPhone-App."
+      ],
+      [
+        "Was kostet es?",
+        "Nichts: Family Hub ist kostenlos und Open Source unter der MIT-Lizenz. Du bezahlst nur für deinen Server und deine Domain. Ob du Connectoren in ChatGPT oder Claude hinzufügen kannst, hängt von deinem dortigen Tarif ab."
+      ],
+      [
+        "Wie sichere ich meinen Hub?",
+        "Alles, was der Hub speichert, liegt in einem Ordner. Halte den Stack kurz an, archiviere den Ordner und verschlüssele die Kopie, die den Server verlässt. Dasselbe Archiv zieht den Hub auf einen anderen Server um. Siehe [Backup in der Installationsanleitung](@backupDoc)."
+      ],
+      [
+        "Kann ich ein eigenes Modul schreiben?",
+        "Ja. Ein Modul ist ein MCP-Server in einem Container mit einem Manifest, gebaut aus einem Git-Repository. Lies [den Vertrag](@contract), kopiere [das Hello-Beispiel](@hello), prüfe es mit `hubctl` und installiere es auf der Seite „Verwaltung“ deines Hubs."
+      ]
+    ]
+  },
+  "support": {
+    "title": "Support",
+    "lead": "Hilfe zu Family Hub und zur App Family Hub AI.",
+    "issuesTitle": "Fragen und Fehler",
+    "issuesText": "Eröffne ein Issue auf GitHub. Nenne die Version der App und des Hubs, die du nutzt, und was du vor dem Problem getan hast. Issues sind öffentlich: Poste keine Namen, Adressen, Links oder andere persönliche Daten. Für alles Private schreib an familyhub@devxpro.net.",
+    "issuesCta": "Issue eröffnen",
+    "securityTitle": "Sicherheitsprobleme",
+    "securityText": "Bitte melde Schwachstellen privat über die private Schwachstellenmeldung von GitHub, nicht als öffentliches Issue.",
+    "securityCta": "Schwachstelle melden",
+    "hubTitle": "Probleme mit deinem Hub",
+    "hubText": "Dein Hub wird von seinem Administrator betrieben: dir, jemandem aus deiner Familie oder jemandem, dem du vertraust. Zugang, Einladungen, Dienste und deine Daten auf einem Hub sind seine Sache. Der Entwickler der App betreibt deinen Hub nicht und kann ihn nicht sehen.",
+    "faqTitle": "Häufige Fragen",
+    "faq": [
+      [
+        "Die App kann sich nicht mit meinem Hub verbinden",
+        "Prüfe die Adresse des Hubs, die mit `https://` beginnt, und öffne sie in Safari auf demselben iPhone: Wenn die Seite dort nicht lädt, ist der Hub von diesem Telefon aus nicht erreichbar. Wenn die App meldet, dass der Hub oder die App zu alt ist, aktualisiere den genannten."
+      ],
+      [
+        "Ich bekomme keine Mitteilungen oder Anrufe",
+        "Öffne in der App **Familie**, dann **Mitteilungen und Anrufe**, und schalte dieses iPhone ein. Erlaube Mitteilungen für Family Hub in den Einstellungen des iPhone. Auch der Administrator deines Hubs muss Mitteilungen eingeschaltet haben."
+      ],
+      [
+        "Ich habe mein Telefon verloren",
+        "Öffne auf der Webseite deines Hubs deine Passkeys und lösche den Passkey des verlorenen Telefons. Das meldet das Telefon ab und stoppt innerhalb einer Minute seine Mitteilungen und Anrufe."
+      ],
+      [
+        "Wie lösche ich mein Konto?",
+        "Du kannst dein Konto selbst löschen, in der App oder auf der Webseite deines Hubs. Ein Familieneigentümer kann gehen, solange ein anderer Eigentümer bleibt; der letzte Eigentümer löscht die ganze Familie, wodurch jeder Dienst die Daten der Familie löscht."
+      ],
+      [
+        "Brauche ich einen eigenen Server?",
+        "Du brauchst einen Hub: deinen eigenen oder einen, den jemand für deine Familie betreibt. Um dich zuerst umzusehen, [probiere die Demo aus](@demo)."
+      ]
+    ]
+  }
+}

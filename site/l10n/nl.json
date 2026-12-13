@@ -1,0 +1,250 @@
+{
+  "langName": "Nederlands",
+  "meta": {
+    "title": "Family Hub: de eigen hub van je gezin voor AI-assistenten",
+    "description": "Family Hub koppelt de diensten die je gezin gebruikt aan ChatGPT en Claude, logt iedereen in met een passkey en bewaart de gegevens van elk gezin op je eigen server. Open source, zelf gehost, met een app voor iPhone en Apple Watch.",
+    "supportTitle": "Support · Family Hub",
+    "supportDescription": "Hulp bij Family Hub en de app Family Hub AI: vragen, bugmeldingen en beveiligingsmeldingen."
+  },
+  "common": {
+    "skip": "Ga naar de inhoud",
+    "language": "Taal",
+    "github": "GitHub",
+    "privacy": "Privacy",
+    "support": "Support",
+    "license": "Licentie",
+    "home": "Family Hub: startpagina",
+    "badgeAlt": "Download in de App Store",
+    "appSoon": "Binnenkort in de App Store",
+    "copyright": "© 2026 Family Hub-bijdragers. Uitgebracht onder de MIT-licentie.",
+    "trademarks": "Apple, iPhone, Apple Watch, Face ID en App Store zijn handelsmerken van Apple Inc. ChatGPT, Claude, Telegram en monobank zijn handelsmerken van hun eigenaren; Family Hub is er niet mee verbonden."
+  },
+  "nav": {
+    "label": "Secties",
+    "how": "Hoe het werkt",
+    "features": "Functies",
+    "modules": "Diensten",
+    "run": "Je eigen hub",
+    "try": "Probeer het",
+    "faq": "Veelgestelde vragen"
+  },
+  "hero": {
+    "eyebrow": "Open source · Zelf gehost · Gratis",
+    "title": "De eigen hub van je gezin voor AI-assistenten",
+    "lead": "Family Hub koppelt de diensten die je gezin gebruikt aan ChatGPT en Claude, logt iedereen in met een passkey en bewaart de gegevens van elk gezin op je eigen server. Met een native app voor iPhone en Apple Watch.",
+    "ctaDemo": "Probeer de demo",
+    "ctaRun": "Draai je eigen hub",
+    "stageLabel": "Family Hub op het web en op iPhone",
+    "webAlt": "De web-app: een tabblad Herinneringen met rijen voor vandaag, binnenkort en later, elk met een tijd en de mensen voor wie het is.",
+    "appAlt": "De iPhone-app: hetzelfde tabblad Herinneringen met een belherinnering voor Bella om 21:15."
+  },
+  "screens": {
+    "title": "Eén look, op het web en op iPhone",
+    "lead": "Elke dienst kan een eigen tabblad meebrengen: lijsten, pagina’s en formulieren die op beide native ogen.",
+    "label": "Schermafbeeldingen",
+    "items": [
+      [
+        "De pagina van een herinnering",
+        "De iPhone-app: de tekst van de herinnering, voor wie hij is, wanneer hij overgaat, en de knoppen Gereed, Snooze en Pauze."
+      ],
+      [
+        "Bewerken op iPhone",
+        "De iPhone-app: een formulier met een emoji, de tekst, de datum en tijd, de mensen voor wie het is en hoe er herinnerd wordt."
+      ],
+      [
+        "Dezelfde pagina op het web",
+        "De web-app op een desktop: de pagina van dezelfde herinnering in de indeling met zijbalk."
+      ]
+    ]
+  },
+  "how": {
+    "title": "Hoe het werkt",
+    "lead": "Je assistenten en de app praten met één hub. De hub logt mensen in, vraagt om toestemming en geeft elke aanroep door aan de dienst waarvoor die bedoeld is, die in een eigen sandbox draait.",
+    "diagramLabel": "Diagram: de app, ChatGPT, Claude en een browser maken verbinding met je hub, die ondertekende aanroepen doorstuurt naar diensten die elk in een sandbox draaien.",
+    "you": "Jij en je gezin",
+    "app": "Family Hub-app",
+    "appSub": "iPhone en Apple Watch",
+    "chatgpt": "ChatGPT",
+    "claude": "Claude",
+    "browser": "Webbrowser",
+    "browserSub": "op elk apparaat",
+    "link1": "één connector per dienst",
+    "hub": "Je hub",
+    "hubSub": "op je server",
+    "hubPoints": [
+      "Passkeys",
+      "Toestemming",
+      "Eén connector per dienst",
+      "Elk gezin apart"
+    ],
+    "link2": "ondertekende aanroepen",
+    "services": "Diensten",
+    "servicesSub": "elk in een eigen sandbox",
+    "yourOwn": "Je eigen module",
+    "steps": [
+      [
+        "Installeer de hub",
+        "Eén Docker Compose-stack op je server. Open de eerste inloglink en maak je passkey aan."
+      ],
+      [
+        "Voeg diensten toe",
+        "Installeer modules uit Git-repositories die je toestaat. Elke module draait in een afgesloten container met een eigen netwerk."
+      ],
+      [
+        "Nodig je gezin uit",
+        "Iedereen logt in met een eigen passkey en koppelt daarna de diensten aan ChatGPT of Claude, of gebruikt ze in de app."
+      ]
+    ]
+  },
+  "features": {
+    "title": "Gemaakt voor gezinnen",
+    "items": [
+      [
+        "Passkeys, geen wachtwoorden",
+        "Iedereen logt in met een passkey: Face ID, Touch ID of een beveiligingssleutel. Er is geen wachtwoord om te stelen of te vergeten, en bij risicovolle acties wordt opnieuw om de passkey gevraagd."
+      ],
+      [
+        "Elk gezin ziet alleen het eigen",
+        "Eén hub kan meerdere gezinnen bedienen. Elk gezin ziet alleen de eigen mensen en gegevens, en de beheerder van de hub heeft geen scherm of API waarmee die van een ander gezin te zien zijn."
+      ],
+      [
+        "Eén connector per dienst",
+        "Elke dienst krijgt een eigen adres voor ChatGPT of Claude. Je keurt elke koppeling goed op een toestemmingsscherm en kunt die op elk moment intrekken."
+      ],
+      [
+        "Een native iPhone-app",
+        "Tabbladen voor diensten, meldingen en herinneringen die op iPhone en Apple Watch overgaan als een telefoontje. Meldingen zijn verzegeld, zodat alleen jouw apparaat ze kan lezen."
+      ],
+      [
+        "14 talen",
+        "De web-app en de iPhone-app spreken Engels, Russisch, Oekraïens, Pools, Duits, Spaans, Frans, Italiaans, Portugees, Nederlands, Turks, Arabisch en Chinees."
+      ],
+      [
+        "Open source, zelf gehost",
+        "MIT-licentie en gratis. De hub draait met Docker op je eigen server, en de gegevens van je gezin blijven daar."
+      ]
+    ]
+  },
+  "modules": {
+    "title": "Diensten die je kunt toevoegen",
+    "lead": "Een dienst is een module: een container die is gebouwd uit een Git-repository. Installeer hem op de Beheer-pagina van je hub, zet hem aan voor je gezin en koppel hem aan je assistent.",
+    "publicSoon": "Binnenkort openbaar",
+    "source": "Broncode",
+    "items": {
+      "reminders": [
+        "Herinneringen",
+        "Herinneringen die op je iPhone en Apple Watch overgaan als een telefoontje, voor jou of gedeeld met je gezin, met een tabblad Herinneringen in de app en op het web."
+      ],
+      "telegram": [
+        "Telegram",
+        "Je eigen Telegram-account in je assistent: lezen, zoeken en versturen. Iedereen koppelt zijn eigen account, en er wordt niets verstuurd zonder zijn ja."
+      ],
+      "monobank": [
+        "monobank",
+        "Het saldo van één monobank-kaart voor het gezin, alleen-lezen, omgerekend naar złoty."
+      ],
+      "vault": [
+        "Vault",
+        "Laat een assistent voor je inloggen op websites zonder ooit het wachtwoord te zien. Je keurt elke login goed op je iPhone met Face ID."
+      ],
+      "hello": [
+        "Hello",
+        "De kleine voorbeeldmodule, met tools, een tabblad, een formulier en meldingen. Kopieer hem om je eigen module te beginnen."
+      ]
+    },
+    "ownTitle": "Schrijf je eigen module",
+    "ownText": "Een module is een MCP-server in een container met een klein manifest. De hub regelt inloggen, toestemming en de sandbox; jouw module doet het werk.",
+    "ownLink": "Lees het modulecontract"
+  },
+  "run": {
+    "title": "Draai je eigen hub",
+    "lead": "De hub is één Docker Compose-stack in één map, die je kunt back-uppen en met één archief naar een andere server kunt verhuizen.",
+    "needTitle": "Wat je nodig hebt",
+    "need": [
+      "Een Linux-server met ongeveer 4 GB RAM.",
+      "Docker 28.0.2 of nieuwer, met de Compose-plug-in.",
+      "Een domein: bij Cloudflare (de stack start een tunnel, dus er hoeven geen poorten open te staan) of achter je eigen HTTPS-reverse-proxy."
+    ],
+    "installTitle": "Installeer met één opdracht",
+    "soon": "Binnenkort beschikbaar",
+    "installNote": "Voer hem als root uit op je server.",
+    "todayTitle": "Vandaag",
+    "today": "Kloon de nieuwste release en start de installer. [De installatiegids](@installDoc) loopt alles met je door, van de eerste passkey tot back-ups en upgrades.",
+    "manualTitle": "Stap voor stap",
+    "manual": "Wil je elke stap zien? Kloon de nieuwste release en start de installer zelf: [de installatiegids](@installDoc) behandelt alles, van de eerste passkey tot back-ups en upgrades.",
+    "todayLink": "Open de installatiegids"
+  },
+  "try": {
+    "title": "Probeer het",
+    "lead": "Kijk rond voordat je iets instelt.",
+    "webTitle": "Webdemo",
+    "webText": "De web-app van de hub met een voorbeeldgezin, direct in je browser. Niets is echt, en er wordt niets opgeslagen.",
+    "webCta": "Open de webdemo",
+    "appTitle": "In de iPhone-app",
+    "appText": "Haal Family Hub AI op en tik op het eerste scherm op **Probeer de demo**: een voorbeeldgezin, elk scherm, geen hub nodig."
+  },
+  "faq": {
+    "title": "Vragen",
+    "items": [
+      [
+        "Wie ziet mijn gegevens?",
+        "Je hub draait op een server die jij of iemand die je vertrouwt beheert, en elke dienst bewaart daar zijn gegevens. Gezinnen op één hub zien elkaars gegevens niet, en de beheerder van de hub heeft daarvoor geen scherm of API. Zoals op elke server kan wie root heeft alles lezen, dus draai je eigen hub of gebruik er een van iemand die je vertrouwt. De ontwikkelaar van de app ziet er niets van. Als je een dienst aan ChatGPT of Claude koppelt, gaan de antwoorden van die dienst naar die assistent, onder het eigen privacybeleid van die assistent."
+      ],
+      [
+        "Wat ziet de push-relay?",
+        "Apple bezorgt meldingen alleen bij de app met de sleutel van de ontwikkelaar, dus hubs sturen ze via de relay van de ontwikkelaar op `push.devxpro.net`. Elke hub verzegelt elke melding met een sleutel die alleen jouw apparaat heeft. De relay en Apple zien een apparaattoken, het adres en de sleutel van de hub, het tijdstip en verzegelde bytes: nooit de tekst, de dienst of je naam. De relay schrijft niets naar schijf en logt alleen korte hashes. Een hub kan meldingen ook uitzetten. Details: [docs/PUSH.md](@pushDoc)."
+      ],
+      [
+        "Is er een Android-app?",
+        "Nee. De web-app werkt in elke moderne browser, ook op Android, met passkeys, en ChatGPT en Claude koppelen op elk apparaat op dezelfde manier aan je hub. Voor meldingen en belherinneringen heb je de iPhone-app nodig."
+      ],
+      [
+        "Wat kost het?",
+        "Niets: Family Hub is gratis en open source onder de MIT-licentie. Je betaalt alleen voor je server en domein. Of je connectoren kunt toevoegen in ChatGPT of Claude, hangt af van je abonnement daar."
+      ],
+      [
+        "Hoe maak ik een back-up van mijn hub?",
+        "Alles wat de hub bewaart staat in één map. Stop de stack even, archiveer de map en versleutel de kopie die de server verlaat. Hetzelfde archief verhuist de hub naar een andere server. Zie [Back-up in de installatiegids](@backupDoc)."
+      ],
+      [
+        "Kan ik mijn eigen module schrijven?",
+        "Ja. Een module is een MCP-server in een container met een manifest, gebouwd uit een Git-repository. Lees [het contract](@contract), kopieer [het hello-voorbeeld](@hello), controleer het met `hubctl` en installeer het op de Beheer-pagina van je hub."
+      ]
+    ]
+  },
+  "support": {
+    "title": "Support",
+    "lead": "Hulp bij Family Hub en de app Family Hub AI.",
+    "issuesTitle": "Vragen en bugs",
+    "issuesText": "Open een issue op GitHub. Zeg welke versie van de app en van de hub je gebruikt, en wat je deed voordat het probleem ontstond. Issues zijn openbaar: plaats geen namen, adressen, links of andere persoonlijke gegevens. Voor alles wat privé is, schrijf je naar familyhub@devxpro.net.",
+    "issuesCta": "Open een issue",
+    "securityTitle": "Beveiligingsproblemen",
+    "securityText": "Meld kwetsbaarheden privé, via de privémelding van kwetsbaarheden van GitHub, niet als openbaar issue.",
+    "securityCta": "Meld een kwetsbaarheid",
+    "hubTitle": "Problemen met je hub",
+    "hubText": "Je hub wordt beheerd door de beheerder: jijzelf, iemand in je gezin of iemand die je vertrouwt. Toegang, uitnodigingen, diensten en je gegevens op een hub zijn aan hem of haar. De ontwikkelaar van de app beheert je hub niet en kan hem niet zien.",
+    "faqTitle": "Veelgestelde vragen",
+    "faq": [
+      [
+        "De app kan geen verbinding maken met mijn hub",
+        "Controleer het adres van de hub, dat met `https://` begint, en open het in Safari op dezelfde iPhone: als de pagina daar niet laadt, is de hub vanaf deze telefoon onbereikbaar. Als de app meldt dat de hub of de app te oud is, werk dan degene bij die ze noemt."
+      ],
+      [
+        "Ik krijg geen meldingen of oproepen",
+        "Open in de app **Gezin**, dan **Meldingen en oproepen**, en zet deze iPhone aan. Sta meldingen voor Family Hub toe in de Instellingen van de iPhone. De beheerder van je hub moet meldingen ook aan hebben staan."
+      ],
+      [
+        "Ik ben mijn telefoon kwijt",
+        "Open op de webpagina van je hub je passkeys en verwijder de passkey van de verloren telefoon. Daarmee wordt de telefoon uitgelogd en stoppen zijn meldingen en oproepen binnen een minuut."
+      ],
+      [
+        "Hoe verwijder ik mijn account?",
+        "Je kunt je account zelf verwijderen, in de app of op de webpagina van je hub. Een gezinseigenaar kan vertrekken zolang er een andere eigenaar blijft; de laatste eigenaar verwijdert het hele gezin, waarna elke dienst de gegevens van het gezin wist."
+      ],
+      [
+        "Heb ik een eigen server nodig?",
+        "Je hebt een hub nodig: je eigen hub, of een die iemand voor je gezin draait. Om eerst rond te kijken, [probeer de demo](@demo)."
+      ]
+    ]
+  }
+}

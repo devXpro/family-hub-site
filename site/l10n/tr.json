@@ -1,0 +1,250 @@
+{
+  "langName": "Türkçe",
+  "meta": {
+    "title": "Family Hub: ailenizin yapay zekâ asistanları için kendi hub’ı",
+    "description": "Family Hub, ailenizin kullandığı hizmetleri ChatGPT ve Claude’a bağlar, herkesin oturumunu geçiş anahtarıyla açar ve her ailenin verisini kendi sunucunuzda tutar. Açık kaynak, kendi sunucunuzda çalışır, iPhone ve Apple Watch için uygulamasıyla.",
+    "supportTitle": "Destek · Family Hub",
+    "supportDescription": "Family Hub ve Family Hub AI uygulaması için yardım: sorular, hata bildirimleri ve güvenlik bildirimleri."
+  },
+  "common": {
+    "skip": "İçeriğe geç",
+    "language": "Dil",
+    "github": "GitHub",
+    "privacy": "Gizlilik",
+    "support": "Destek",
+    "license": "Lisans",
+    "home": "Family Hub ana sayfası",
+    "badgeAlt": "App Store’dan indirin",
+    "appSoon": "Yakında App Store’da",
+    "copyright": "© 2026 Family Hub katkıda bulunanları. MIT Lisansı ile yayımlanmıştır.",
+    "trademarks": "Apple, iPhone, Apple Watch, Face ID ve App Store, Apple Inc.’in ticari markalarıdır. ChatGPT, Claude, Telegram ve monobank sahiplerinin ticari markalarıdır; Family Hub bunlarla bağlantılı değildir."
+  },
+  "nav": {
+    "label": "Bölümler",
+    "how": "Nasıl çalışır",
+    "features": "Özellikler",
+    "modules": "Hizmetler",
+    "run": "Kendi hub’ınız",
+    "try": "Deneyin",
+    "faq": "SSS"
+  },
+  "hero": {
+    "eyebrow": "Açık kaynak · Kendi sunucunuzda · Ücretsiz",
+    "title": "Ailenizin yapay zekâ asistanları için kendi hub’ı",
+    "lead": "Family Hub, ailenizin kullandığı hizmetleri ChatGPT ve Claude’a bağlar, herkesin oturumunu geçiş anahtarıyla açar ve her ailenin verisini kendi sunucunuzda tutar. iPhone ve Apple Watch için yerel bir uygulamayla.",
+    "ctaDemo": "Demoyu dene",
+    "ctaRun": "Kendi hub’ınızı kurun",
+    "stageLabel": "Family Hub web’de ve iPhone’da",
+    "webAlt": "Web uygulaması: bugün, yakında ve daha sonra için satırlar içeren bir Hatırlatıcılar sekmesi; her satırda saat ve hatırlatıcının ilgili olduğu kişiler var.",
+    "appAlt": "iPhone uygulaması: aynı Hatırlatıcılar sekmesi; Bella için saat 21:15’te bir arama hatırlatıcısı."
+  },
+  "screens": {
+    "title": "Web’de ve iPhone’da tek bakışta",
+    "lead": "Her hizmet kendi sekmesini getirebilir: ikisinde de yerel görünen listeler, sayfalar ve formlar.",
+    "label": "Ekran görüntüleri",
+    "items": [
+      [
+        "Bir hatırlatıcının sayfası",
+        "iPhone uygulaması: hatırlatıcının metni, kimin için olduğu, ne zaman çalacağı ve Bitti, Ertele ile Duraklat düğmeleri."
+      ],
+      [
+        "iPhone’da düzenleme",
+        "iPhone uygulaması: emoji, metin, tarih ve saat, hatırlatıcının ilgili olduğu kişiler ve hatırlatma biçimi içeren bir form."
+      ],
+      [
+        "Aynı sayfa web’de",
+        "Masaüstündeki web uygulaması: aynı hatırlatıcının sayfası, kenar çubuklu düzende."
+      ]
+    ]
+  },
+  "how": {
+    "title": "Nasıl çalışır",
+    "lead": "Asistanlarınız ve uygulama tek bir hub ile konuşur. Hub, insanların oturumunu açar, onay ister ve her çağrıyı ait olduğu hizmete iletir; hizmet kendi korumalı alanında çalışır.",
+    "diagramLabel": "Şema: uygulama, ChatGPT, Claude ve bir tarayıcı hub’ınıza bağlanır; hub imzalı çağrıları, her biri kendi korumalı alanında çalışan hizmetlere iletir.",
+    "you": "Siz ve aileniz",
+    "app": "Family Hub uygulaması",
+    "appSub": "iPhone ve Apple Watch",
+    "chatgpt": "ChatGPT",
+    "claude": "Claude",
+    "browser": "Web tarayıcısı",
+    "browserSub": "her aygıtta",
+    "link1": "her hizmet için ayrı bağlayıcı",
+    "hub": "Hub’ınız",
+    "hubSub": "sunucunuzda",
+    "hubPoints": [
+      "Geçiş anahtarları",
+      "Onay",
+      "Her hizmet için ayrı bağlayıcı",
+      "Her aile ayrı"
+    ],
+    "link2": "imzalı çağrılar",
+    "services": "Hizmetler",
+    "servicesSub": "her biri kendi korumalı alanında",
+    "yourOwn": "Kendi modülünüz",
+    "steps": [
+      [
+        "Hub’ı kurun",
+        "Sunucunuzda tek bir Docker Compose yığını. İlk oturum açma bağlantısını açın ve geçiş anahtarınızı oluşturun."
+      ],
+      [
+        "Hizmetleri ekleyin",
+        "İzin verdiğiniz Git depolarından modül kurun. Her biri kendi ağına sahip, kilitli bir kapsayıcıda çalışır."
+      ],
+      [
+        "Ailenizi davet edin",
+        "Herkes kendi geçiş anahtarıyla oturum açar, ardından hizmetleri ChatGPT veya Claude’a bağlar ya da uygulamada kullanır."
+      ]
+    ]
+  },
+  "features": {
+    "title": "Aileler için yapıldı",
+    "items": [
+      [
+        "Geçiş anahtarları, parola yok",
+        "Herkes bir geçiş anahtarıyla oturum açar: Face ID, Touch ID veya bir güvenlik anahtarı. Çalınacak ya da unutulacak bir parola yoktur; riskli işlemler geçiş anahtarını yeniden ister."
+      ],
+      [
+        "Her aile yalnızca kendininkini görür",
+        "Bir hub birden fazla aileye hizmet verebilir. Her aile yalnızca kendi kişilerini ve verisini görür; hub yöneticisinin başka bir ailenin verisini gösteren ekranı ya da API’si yoktur."
+      ],
+      [
+        "Her hizmet için ayrı bağlayıcı",
+        "Her hizmetin ChatGPT veya Claude için kendi adresi vardır. Her bağlantıyı bir onay ekranında siz onaylarsınız ve istediğiniz zaman iptal edebilirsiniz."
+      ],
+      [
+        "Yerel bir iPhone uygulaması",
+        "Hizmet sekmeleri, bildirimler ve iPhone ile Apple Watch’ta telefon araması gibi çalan hatırlatıcılar. Bildirimler mühürlenir, böylece yalnızca aygıtınız okuyabilir."
+      ],
+      [
+        "14 dil",
+        "Web uygulaması ve iPhone uygulaması İngilizce, Rusça, Ukraynaca, Lehçe, Almanca, İspanyolca, Fransızca, İtalyanca, Portekizce, Felemenkçe, Türkçe, Arapça ve Çince konuşur."
+      ],
+      [
+        "Açık kaynak, kendi sunucunuzda",
+        "MIT lisanslı ve ücretsiz. Hub, Docker ile kendi sunucunuzda çalışır ve ailenizin verisi orada kalır."
+      ]
+    ]
+  },
+  "modules": {
+    "title": "Ekleyebileceğiniz hizmetler",
+    "lead": "Hizmet bir modüldür: bir Git deposundan oluşturulan kapsayıcı. Hub’ınızın Yönetim sayfasından kurun, aileniz için açın ve asistanınıza bağlayın.",
+    "publicSoon": "Yakında herkese açık",
+    "source": "Kaynak",
+    "items": {
+      "reminders": [
+        "Hatırlatıcılar",
+        "iPhone’unuzu ve Apple Watch’ınızı arama gibi çaldıran hatırlatıcılar; kendiniz için ya da ailenizle paylaşılan, uygulamada ve web’de bir Hatırlatıcılar sekmesiyle."
+      ],
+      "telegram": [
+        "Telegram",
+        "Kendi Telegram hesabınız asistanınızda: okuyun, arayın ve gönderin. Herkes kendi hesabını bağlar ve onun onayı olmadan hiçbir şey gönderilmez."
+      ],
+      "monobank": [
+        "monobank",
+        "Aile için tek bir monobank kartının bakiyesi; salt okunur, złotyye çevrilmiş."
+      ],
+      "vault": [
+        "Vault",
+        "Bir asistanın, parolayı hiç görmeden sizin yerinize web sitelerinde oturum açmasını sağlar. Her oturum açmayı iPhone’unuzda Face ID ile onaylarsınız."
+      ],
+      "hello": [
+        "Hello",
+        "Araçları, bir sekmesi, bir formu ve bildirimleri olan küçük örnek modül. Kendinizinkine başlamak için kopyalayın."
+      ]
+    },
+    "ownTitle": "Kendinizinkini yazın",
+    "ownText": "Modül, küçük bir manifest dosyasıyla bir kapsayıcıda çalışan MCP sunucusudur. Hub oturum açmayı, onayı ve korumalı alanı halleder; modülünüz işi yapar.",
+    "ownLink": "Modül sözleşmesini okuyun"
+  },
+  "run": {
+    "title": "Kendi hub’ınızı kurun",
+    "lead": "Hub, tek klasördeki tek bir Docker Compose yığınıdır; yedeğini alabilir ve tek bir arşivle başka bir sunucuya taşıyabilirsiniz.",
+    "needTitle": "Neye ihtiyacınız var",
+    "need": [
+      "Yaklaşık 4 GB RAM’li bir Linux sunucusu.",
+      "Docker 28.0.2 veya üzeri, Compose eklentisiyle.",
+      "Bir alan adı: Cloudflare’de (yığın bir tünel çalıştırır, bu yüzden hiçbir portun açık olması gerekmez) ya da kendi HTTPS ters proxy’nizin arkasında."
+    ],
+    "installTitle": "Tek komutla kurun",
+    "soon": "Yakında",
+    "installNote": "Sunucunuzda root olarak çalıştırın.",
+    "todayTitle": "Bugün",
+    "today": "Son sürümü klonlayın ve kurulum betiğini çalıştırın. [Kurulum kılavuzu](@installDoc) ilk geçiş anahtarından yedeklere ve yükseltmelere kadar size yol gösterir.",
+    "manualTitle": "Adım adım",
+    "manual": "Her adımı görmek mi istiyorsunuz? Son sürümü klonlayın ve kurulum betiğini kendiniz çalıştırın: [kurulum kılavuzu](@installDoc) ilk geçiş anahtarından yedeklere ve yükseltmelere kadar her şeyi anlatır.",
+    "todayLink": "Kurulum kılavuzunu açın"
+  },
+  "try": {
+    "title": "Deneyin",
+    "lead": "Hiçbir şey kurmadan önce bir göz atın.",
+    "webTitle": "Web demosu",
+    "webText": "Hub’ın web uygulaması, örnek bir aileyle, doğrudan tarayıcınızda. Hiçbir şey gerçek değil ve hiçbir şey kaydedilmez.",
+    "webCta": "Web demosunu açın",
+    "appTitle": "iPhone uygulamasında",
+    "appText": "Family Hub AI’ı edinin ve ilk ekranında **Demoyu dene**’ye dokunun: örnek bir aile, her ekran, hub gerekmez."
+  },
+  "faq": {
+    "title": "Sorular",
+    "items": [
+      [
+        "Verilerimi kim görür?",
+        "Hub’ınız, sizin ya da güvendiğiniz birinin denetlediği bir sunucuda çalışır ve her hizmet verisini orada tutar. Aynı hub’daki aileler birbirinin verisini göremez; hub yöneticisinin bunun için ekranı ya da API’si yoktur. Her sunucuda olduğu gibi, üzerinde root yetkisi olan herkes her şeyi okuyabilir; bu yüzden kendi hub’ınızı çalıştırın ya da güvendiğiniz birinin işlettiği bir hub’ı kullanın. Uygulamanın geliştiricisi bunların hiçbirini görmez. Bir hizmeti ChatGPT veya Claude’a bağladığınızda, hizmetin yanıtladığı şey o asistana gider ve o asistanın kendi gizlilik politikasına tabidir."
+      ],
+      [
+        "Push aktarıcısı ne görür?",
+        "Apple, bildirimleri uygulamaya yalnızca geliştiricisinin anahtarıyla iletir; bu yüzden hub’lar bunları geliştiricinin `push.devxpro.net` adresindeki aktarıcısı üzerinden gönderir. Her hub, her bildirimi yalnızca sizin aygıtınızdaki bir anahtarla mühürler. Aktarıcı ve Apple; bir aygıt belirtecini, hub’ın adresini ve anahtarını, zamanı ve mühürlü baytları görür: metni, hizmeti veya adınızı asla. Aktarıcı diske hiçbir şey yazmaz ve yalnızca kısa özetleri kaydeder. Hub bildirimleri kapatabilir de. Ayrıntılar: [docs/PUSH.md](@pushDoc)."
+      ],
+      [
+        "Android uygulaması var mı?",
+        "Hayır. Web uygulaması, geçiş anahtarlarıyla birlikte, Android dahil her modern tarayıcıda çalışır; ChatGPT ve Claude da hub’ınıza her aygıttan aynı şekilde bağlanır. Bildirimler ve hatırlatıcı aramaları iPhone uygulamasını gerektirir."
+      ],
+      [
+        "Ne kadar tutar?",
+        "Hiçbir şey: Family Hub ücretsizdir ve MIT Lisansı ile açık kaynaklıdır. Yalnızca sunucunuz ve alan adınız için ödersiniz. ChatGPT veya Claude’da bağlayıcı ekleyip ekleyemeyeceğiniz oradaki planınıza bağlıdır."
+      ],
+      [
+        "Hub’ımın yedeğini nasıl alırım?",
+        "Hub’ın sakladığı her şey tek bir klasördedir. Yığını bir an durdurun, klasörü arşivleyin ve sunucudan çıkan kopyayı şifreleyin. Aynı arşiv hub’ı başka bir sunucuya da taşır. Bkz. [kurulum kılavuzunda Yedekleme](@backupDoc)."
+      ],
+      [
+        "Kendi modülümü yazabilir miyim?",
+        "Evet. Modül, bir Git deposundan oluşturulan, manifest dosyalı bir kapsayıcıda çalışan MCP sunucusudur. [Sözleşmeyi](@contract) okuyun, [hello örneğini](@hello) kopyalayın, `hubctl` ile denetleyin ve hub’ınızın Yönetim sayfasından kurun."
+      ]
+    ]
+  },
+  "support": {
+    "title": "Destek",
+    "lead": "Family Hub ve Family Hub AI uygulaması için yardım.",
+    "issuesTitle": "Sorular ve hatalar",
+    "issuesText": "GitHub’da bir sorun açın. Kullandığınız uygulama ve hub sürümünü, ayrıca sorundan önce ne yaptığınızı yazın. Sorunlar herkese açıktır: ad, adres, bağlantı veya başka kişisel veri paylaşmayın. Özel konular için familyhub@devxpro.net adresine yazın.",
+    "issuesCta": "Sorun açın",
+    "securityTitle": "Güvenlik sorunları",
+    "securityText": "Lütfen güvenlik açıklarını herkese açık bir sorun olarak değil, GitHub’ın özel güvenlik açığı bildirimi üzerinden gizlice bildirin.",
+    "securityCta": "Güvenlik açığı bildirin",
+    "hubTitle": "Hub’ınızla ilgili sorunlar",
+    "hubText": "Hub’ınızı yöneticisi işletir: siz, ailenizden biri ya da güvendiğiniz biri. Bir hub’daki erişim, davetler, hizmetler ve verileriniz konusunda yardım etmek onların işidir. Uygulamanın geliştiricisi hub’ınızı işletmez ve göremez.",
+    "faqTitle": "Sık sorulan sorular",
+    "faq": [
+      [
+        "Uygulama hub’ıma bağlanamıyor",
+        "Hub’ın `https://` ile başlayan adresini kontrol edin ve aynı iPhone’da Safari’de açın: sayfa orada yüklenmiyorsa hub bu telefondan erişilemiyordur. Uygulama hub’ın ya da uygulamanın çok eski olduğunu söylüyorsa, adı geçeni güncelleyin."
+      ],
+      [
+        "Bildirim veya arama almıyorum",
+        "Uygulamada **Aile**’yi, ardından **Bildirimler ve Aramalar**’ı açın ve bu iPhone’u açın. iPhone’un Ayarlar bölümünde Family Hub için bildirimlere izin verin. Hub yöneticinizin de bildirimleri açmış olması gerekir."
+      ],
+      [
+        "Telefonumu kaybettim",
+        "Hub’ınızın web sayfasında geçiş anahtarlarınızı açın ve kaybolan telefonun geçiş anahtarını silin. Bu, telefonun oturumunu kapatır ve bildirimlerini ile aramalarını bir dakika içinde durdurur."
+      ],
+      [
+        "Hesabımı nasıl silerim?",
+        "Hesabınızı uygulamada ya da hub’ınızın web sayfasında kendiniz silebilirsiniz. Başka bir sahip kaldığı sürece bir aile sahibi ayrılabilir; son sahip tüm aileyi siler ve bu, her hizmetten ailenin verisini silmesini ister."
+      ],
+      [
+        "Kendi sunucuma ihtiyacım var mı?",
+        "Bir hub’a ihtiyacınız var: kendinizinki ya da aileniz için birinin işlettiği bir hub. Önce göz atmak için [demoyu deneyin](@demo)."
+      ]
+    ]
+  }
+}

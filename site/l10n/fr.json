@@ -1,0 +1,250 @@
+{
+  "langName": "Français",
+  "meta": {
+    "title": "Family Hub : le hub de votre famille pour les assistants IA",
+    "description": "Family Hub relie les services qu’utilise votre famille à ChatGPT et Claude, connecte chacun avec une clé d’accès et garde les données de chaque famille sur votre propre serveur. Open source, auto-hébergé, avec une app pour iPhone et Apple Watch.",
+    "supportTitle": "Assistance · Family Hub",
+    "supportDescription": "De l’aide pour Family Hub et l’app Family Hub AI : questions, signalements de bugs et signalements de sécurité."
+  },
+  "common": {
+    "skip": "Aller au contenu",
+    "language": "Langue",
+    "github": "GitHub",
+    "privacy": "Confidentialité",
+    "support": "Assistance",
+    "license": "Licence",
+    "home": "Accueil de Family Hub",
+    "badgeAlt": "Télécharger dans l’App Store",
+    "appSoon": "Bientôt dans l’App Store",
+    "copyright": "© 2026 Contributeurs de Family Hub. Publié sous licence MIT.",
+    "trademarks": "Apple, iPhone, Apple Watch, Face ID et App Store sont des marques d’Apple Inc. ChatGPT, Claude, Telegram et monobank sont des marques de leurs propriétaires ; Family Hub n’est pas affilié à eux."
+  },
+  "nav": {
+    "label": "Sections",
+    "how": "Comment ça marche",
+    "features": "Fonctionnalités",
+    "modules": "Services",
+    "run": "Installer le vôtre",
+    "try": "Essayer",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "eyebrow": "Open source · Auto-hébergé · Gratuit",
+    "title": "Le hub de votre famille pour les assistants IA",
+    "lead": "Family Hub relie les services qu’utilise votre famille à ChatGPT et Claude, connecte chacun avec une clé d’accès et garde les données de chaque famille sur votre propre serveur. Avec une app native pour iPhone et Apple Watch.",
+    "ctaDemo": "Essayer la démo",
+    "ctaRun": "Installer votre propre hub",
+    "stageLabel": "Family Hub sur le web et sur iPhone",
+    "webAlt": "L’app web : un onglet Rappels avec des lignes pour aujourd’hui, bientôt et plus tard, chacune avec une heure et les personnes concernées.",
+    "appAlt": "L’app iPhone : le même onglet Rappels avec un rappel par appel pour Bella à 21:15."
+  },
+  "screens": {
+    "title": "Un coup d’œil, sur le web et sur iPhone",
+    "lead": "Chaque service peut apporter son propre onglet : des listes, des pages et des formulaires qui paraissent natifs sur les deux.",
+    "label": "Captures d’écran",
+    "items": [
+      [
+        "La page d’un rappel",
+        "L’app iPhone : le texte du rappel, pour qui il est, quand il sonne, et les boutons Terminé, Reporter et Pause."
+      ],
+      [
+        "Modifier sur iPhone",
+        "L’app iPhone : un formulaire avec un emoji, le texte, la date et l’heure, les personnes concernées et la manière de rappeler."
+      ],
+      [
+        "La même page sur le web",
+        "L’app web sur ordinateur : la page du même rappel dans la disposition avec barre latérale."
+      ]
+    ]
+  },
+  "how": {
+    "title": "Comment ça marche",
+    "lead": "Vos assistants et l’app parlent à un seul hub. Le hub connecte les personnes, demande le consentement et transmet chaque appel au service concerné, qui s’exécute dans son propre bac à sable.",
+    "diagramLabel": "Schéma : l’app, ChatGPT, Claude et un navigateur se connectent à votre hub, qui transmet des appels signés à des services qui s’exécutent chacun dans un bac à sable.",
+    "you": "Vous et votre famille",
+    "app": "App Family Hub",
+    "appSub": "iPhone et Apple Watch",
+    "chatgpt": "ChatGPT",
+    "claude": "Claude",
+    "browser": "Navigateur web",
+    "browserSub": "sur n’importe quel appareil",
+    "link1": "un connecteur par service",
+    "hub": "Votre hub",
+    "hubSub": "sur votre serveur",
+    "hubPoints": [
+      "Clés d’accès",
+      "Consentement",
+      "Un connecteur par service",
+      "Chaque famille à part"
+    ],
+    "link2": "appels signés",
+    "services": "Services",
+    "servicesSub": "chacun dans son propre bac à sable",
+    "yourOwn": "Votre propre module",
+    "steps": [
+      [
+        "Installez le hub",
+        "Une seule pile Docker Compose sur votre serveur. Ouvrez le premier lien de connexion et créez votre clé d’accès."
+      ],
+      [
+        "Ajoutez des services",
+        "Installez des modules depuis les dépôts Git que vous autorisez. Chacun s’exécute dans un conteneur verrouillé avec son propre réseau."
+      ],
+      [
+        "Invitez votre famille",
+        "Chacun se connecte avec sa propre clé d’accès, puis relie les services à ChatGPT ou Claude, ou les utilise dans l’app."
+      ]
+    ]
+  },
+  "features": {
+    "title": "Conçu pour les familles",
+    "items": [
+      [
+        "Des clés d’accès, pas de mots de passe",
+        "Chacun se connecte avec une clé d’accès : Face ID, Touch ID ou une clé de sécurité. Il n’y a aucun mot de passe à voler ou à oublier, et les actions sensibles redemandent la clé d’accès."
+      ],
+      [
+        "Chaque famille ne voit que ce qui est à elle",
+        "Un même hub peut servir plusieurs familles. Chacune ne voit que ses propres personnes et ses propres données, et l’administrateur du hub n’a aucun écran ni API qui montre celles d’une autre."
+      ],
+      [
+        "Un connecteur par service",
+        "Chaque service a sa propre adresse pour ChatGPT ou Claude. Vous approuvez chaque connexion sur un écran de consentement et pouvez la révoquer à tout moment."
+      ],
+      [
+        "Une app iPhone native",
+        "Des onglets de services, des notifications et des rappels qui sonnent comme un appel sur iPhone et Apple Watch. Les notifications sont scellées : seul votre appareil peut les lire."
+      ],
+      [
+        "14 langues",
+        "L’app web et l’app iPhone parlent anglais, russe, ukrainien, polonais, allemand, espagnol, français, italien, portugais, néerlandais, turc, arabe et chinois."
+      ],
+      [
+        "Open source, auto-hébergé",
+        "Sous licence MIT et gratuit. Le hub tourne sur votre propre serveur avec Docker, et les données de votre famille y restent."
+      ]
+    ]
+  },
+  "modules": {
+    "title": "Des services à ajouter",
+    "lead": "Un service est un module : un conteneur construit à partir d’un dépôt Git. Installez-le depuis la page d’administration de votre hub, activez-le pour votre famille et reliez-le à votre assistant.",
+    "publicSoon": "Bientôt public",
+    "source": "Code source",
+    "items": {
+      "reminders": [
+        "Rappels",
+        "Des rappels qui font sonner votre iPhone et votre Apple Watch comme un appel, pour vous ou partagés avec votre famille, avec un onglet Rappels dans l’app et sur le web."
+      ],
+      "telegram": [
+        "Telegram",
+        "Votre propre compte Telegram dans votre assistant : lire, chercher et envoyer. Chacun connecte le sien, et rien n’est envoyé sans son accord."
+      ],
+      "monobank": [
+        "monobank",
+        "Le solde d’une carte monobank pour la famille, en lecture seule, converti en złoty."
+      ],
+      "vault": [
+        "Vault",
+        "Permet à un assistant de se connecter à des sites web à votre place sans jamais voir le mot de passe. Vous approuvez chaque connexion sur votre iPhone avec Face ID."
+      ],
+      "hello": [
+        "Hello",
+        "Le petit module d’exemple, avec des outils, un onglet, un formulaire et des notifications. Copiez-le pour démarrer le vôtre."
+      ]
+    },
+    "ownTitle": "Écrivez le vôtre",
+    "ownText": "Un module est un serveur MCP dans un conteneur, avec un petit manifeste. Le hub gère la connexion, le consentement et le bac à sable ; votre module fait le travail.",
+    "ownLink": "Lire le contrat des modules"
+  },
+  "run": {
+    "title": "Installer votre propre hub",
+    "lead": "Le hub est une seule pile Docker Compose dans un seul dossier, que vous pouvez sauvegarder et déplacer vers un autre serveur avec une seule archive.",
+    "needTitle": "Ce qu’il vous faut",
+    "need": [
+      "Un serveur Linux avec environ 4 Go de RAM.",
+      "Docker 28.0.2 ou plus récent, avec le plugin Compose.",
+      "Un domaine : sur Cloudflare (la pile lance un tunnel, donc aucun port n’a besoin d’être ouvert) ou derrière votre propre proxy inverse HTTPS."
+    ],
+    "installTitle": "Installer avec une seule commande",
+    "soon": "Bientôt disponible",
+    "installNote": "Lancez-la sur votre serveur en tant que root.",
+    "todayTitle": "Aujourd’hui",
+    "today": "Clonez la dernière version et lancez son installateur. [Le guide d’installation](@installDoc) vous accompagne, de la première clé d’accès aux sauvegardes et aux mises à jour.",
+    "manualTitle": "Pas à pas",
+    "manual": "Vous préférez voir chaque étape ? Clonez la dernière version et lancez vous-même son installateur : [le guide d’installation](@installDoc) explique tout, de la première clé d’accès aux sauvegardes et aux mises à jour.",
+    "todayLink": "Ouvrir le guide d’installation"
+  },
+  "try": {
+    "title": "Essayer",
+    "lead": "Jetez un œil avant de configurer quoi que ce soit.",
+    "webTitle": "Démo web",
+    "webText": "L’app web du hub avec une famille d’exemple, directement dans votre navigateur. Rien n’est réel et rien n’est enregistré.",
+    "webCta": "Ouvrir la démo web",
+    "appTitle": "Dans l’app iPhone",
+    "appText": "Téléchargez Family Hub AI et touchez **Essayer la démo** sur son premier écran : une famille d’exemple, tous les écrans, sans avoir besoin d’un hub."
+  },
+  "faq": {
+    "title": "Questions",
+    "items": [
+      [
+        "Qui voit mes données ?",
+        "Votre hub tourne sur un serveur que vous, ou quelqu’un de confiance, contrôlez, et chaque service y garde ses données. Les familles d’un même hub ne voient pas les données des autres, et l’administrateur du hub n’a ni écran ni API pour cela. Comme sur tout serveur, quiconque a un accès root peut tout lire : utilisez donc votre propre hub ou un hub géré par quelqu’un de confiance. Le développeur de l’app n’en voit rien. Quand vous reliez un service à ChatGPT ou Claude, ce qu’il répond va à cet assistant, sous la politique de confidentialité de cet assistant."
+      ],
+      [
+        "Que voit le relais push ?",
+        "Apple ne remet des notifications à l’app qu’avec la clé de son développeur ; les hubs les envoient donc via le relais du développeur, à `push.devxpro.net`. Chaque hub scelle chaque notification avec une clé que seul votre appareil possède. Le relais, et Apple, voient un jeton d’appareil, l’adresse et la clé du hub, l’heure et des octets scellés : jamais le texte, le service ni votre nom. Le relais n’écrit rien sur disque et ne journalise que de courts hachages. Un hub peut aussi désactiver les notifications. Détails : [docs/PUSH.md](@pushDoc)."
+      ],
+      [
+        "Y a-t-il une app Android ?",
+        "Non. L’app web fonctionne dans tout navigateur moderne, y compris sur Android, avec des clés d’accès, et ChatGPT et Claude se connectent à votre hub de la même façon depuis n’importe quel appareil. Les notifications et les appels de rappel nécessitent l’app iPhone."
+      ],
+      [
+        "Combien ça coûte ?",
+        "Rien : Family Hub est gratuit et open source sous licence MIT. Vous ne payez que votre serveur et votre domaine. La possibilité d’ajouter des connecteurs dans ChatGPT ou Claude dépend de votre abonnement chez eux."
+      ],
+      [
+        "Comment sauvegarder mon hub ?",
+        "Tout ce que garde le hub se trouve dans un seul dossier. Arrêtez la pile un instant, archivez le dossier et chiffrez la copie qui quitte le serveur. La même archive déplace le hub vers un autre serveur. Voir [Sauvegarde dans le guide d’installation](@backupDoc)."
+      ],
+      [
+        "Puis-je écrire mon propre module ?",
+        "Oui. Un module est un serveur MCP dans un conteneur avec un manifeste, construit à partir d’un dépôt Git. Lisez [le contrat](@contract), copiez [l’exemple hello](@hello), vérifiez-le avec `hubctl` et installez-le depuis la page d’administration de votre hub."
+      ]
+    ]
+  },
+  "support": {
+    "title": "Assistance",
+    "lead": "De l’aide pour Family Hub et l’app Family Hub AI.",
+    "issuesTitle": "Questions et bugs",
+    "issuesText": "Ouvrez un ticket sur GitHub. Indiquez quelle version de l’app et du hub vous utilisez, et ce que vous avez fait avant le problème. Les tickets sont publics : ne publiez ni noms, ni adresses, ni liens, ni autres données personnelles. Pour tout ce qui est privé, écrivez à familyhub@devxpro.net.",
+    "issuesCta": "Ouvrir un ticket",
+    "securityTitle": "Problèmes de sécurité",
+    "securityText": "Merci de signaler les vulnérabilités en privé, via le signalement privé de vulnérabilités de GitHub, et non dans un ticket public.",
+    "securityCta": "Signaler une vulnérabilité",
+    "hubTitle": "Problèmes avec votre hub",
+    "hubText": "Votre hub est géré par son administrateur : vous, quelqu’un de votre famille ou quelqu’un de confiance. L’accès, les invitations, les services et vos données sur un hub relèvent de lui. Le développeur de l’app ne gère pas votre hub et ne peut pas le voir.",
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      [
+        "L’app n’arrive pas à se connecter à mon hub",
+        "Vérifiez l’adresse du hub, qui commence par `https://`, et ouvrez-la dans Safari sur le même iPhone : si la page ne se charge pas là, le hub est inaccessible depuis ce téléphone. Si l’app indique que le hub ou l’app est trop ancien, mettez à jour celui qu’elle nomme."
+      ],
+      [
+        "Je ne reçois ni notifications ni appels",
+        "Dans l’app, ouvrez **Famille**, puis **Notifications et appels**, et activez cet iPhone. Autorisez les notifications de Family Hub dans les Réglages de l’iPhone. L’administrateur de votre hub doit aussi avoir activé les notifications."
+      ],
+      [
+        "J’ai perdu mon téléphone",
+        "Sur la page web de votre hub, ouvrez vos clés d’accès et supprimez la clé d’accès du téléphone perdu. Cela déconnecte le téléphone et arrête ses notifications et ses appels en moins d’une minute."
+      ],
+      [
+        "Comment supprimer mon compte ?",
+        "Vous pouvez supprimer votre compte vous-même, dans l’app ou sur la page web de votre hub. Un propriétaire de la famille peut partir tant qu’un autre propriétaire reste ; le dernier propriétaire supprime toute la famille, ce qui demande à chaque service d’effacer les données de la famille."
+      ],
+      [
+        "Ai-je besoin de mon propre serveur ?",
+        "Il vous faut un hub : le vôtre, ou un hub géré par quelqu’un pour votre famille. Pour jeter un œil d’abord, [essayez la démo](@demo)."
+      ]
+    ]
+  }
+}
