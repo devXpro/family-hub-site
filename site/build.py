@@ -590,6 +590,17 @@ def main() -> None:
     for _, badge, _ in langs:
         shutil.copy(HERE / "assets" / "badges" / f"badge-{badge}.svg", out / "assets" / "badges")
 
+    # The official-modules list the installer offers (family-hub docs/INSTALL.md, "The official modules"): one
+    # allowlist entry per line, each module's main branch with its name. Only public repository roots: a module marked
+    # publicSoon, or one that lives in a subfolder (the hello example), can't be built by a hub yet.
+    names = {k: v[0] for k, v in texts["en"]["modules"]["items"].items()}
+    entries = []
+    for x in cfg["modules"]:
+        repo = re.fullmatch(r"https://github\.com/([A-Za-z0-9-]+)/([A-Za-z0-9._-]+)", x["repo"])
+        if repo and not x.get("publicSoon"):
+            entries.append(f"github.com/{repo[1]}/{repo[2]}@main # {names.get(x['id'], x['id'])}\n")
+    (out / "modules.txt").write_text("".join(entries))
+
     base = cfg["baseUrl"].rstrip("/")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /demo/\nSitemap: {base}/sitemap.xml\n")
     urls = "".join(f"<url><loc>{base}/{p}</loc></url>" for p in site.pages)

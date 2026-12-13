@@ -41,6 +41,7 @@ two switches.
 | `/privacy/` | the privacy policy of the app, English only |
 | `/demo/` | the hub's web demo, built in the family-hub repo and copied in by `publish.sh` |
 | `/install.sh` | the one-command installer, built in the family-hub repo and copied in by `publish.sh` |
+| `/modules.txt` | the official-modules list the installer offers: `config.json`'s public modules, one allowlist entry (`github.com/<owner>/<repo>@main # <name>`) per line; a module marked `publicSoon` stays out |
 | `/404.html` | the page GitHub Pages serves for a missing path |
 
 Colours are the hub web app's tokens (family-hub `docs/DESIGN.md` §3.1, MCP Gatekeeper
