@@ -216,7 +216,7 @@
     "title": "Support",
     "lead": "Help with Family Hub and the Family Hub AI app.",
     "issuesTitle": "Questions and bugs",
-    "issuesText": "Open an issue on GitHub. Say which version of the app and of the hub you use, and what you did before the problem. Issues are public: don't post names, addresses, links or other personal data.",
+    "issuesText": "Open an issue on GitHub. Say which version of the app and of the hub you use, and what you did before the problem. Issues are public: don't post names, addresses, links or other personal data. For anything private, write to familyhub@devxpro.net.",
     "issuesCta": "Open an issue",
     "securityTitle": "Security problems",
     "securityText": "Please report vulnerabilities privately, through GitHub's private vulnerability reporting, not as a public issue.",

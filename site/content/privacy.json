@@ -35,7 +35,7 @@
       "p": [
         "Apple delivers notifications to the app only from its developer's key. So every hub sends its notifications and reminder calls through the developer's push relay at push.devxpro.net, which passes them to Apple.",
         "Before a notification leaves the hub, the hub seals it with a key that your device made and gave only to that hub. The relay receives your device's push token, the hub's address and public key, the kind of notification, the time and the sealed bytes. It never sees the text, the service or your name, and it cannot open what it forwards.",
-        "The relay writes nothing to disk. It keeps a short-lived memory of recent requests to enforce rate limits and refuse replays, and logs one line per notification: the time, short hashes of the hub's key and of the device token, the kind of notification and Apple's answer. Never a whole token, a key or any content.",
+        "The relay writes nothing to disk. It keeps a short-lived memory of recent requests to enforce rate limits and refuse replays, and logs one line per notification: the time, short hashes of the hub's key and of the device token, the kind of notification and Apple's answer. Never a whole token, a key or any content. The log lines are rotated by size, at most about 30 MB of them, and then overwritten.",
         "When the app rings with a reminder call, it reads the reminder aloud with the iPhone's own voice, on the device."
       ]
     },
@@ -56,7 +56,7 @@
       "h": "Deleting your account",
       "p": [
         "You can delete your account on a hub from inside the app, and on the hub's web page. A family member deletes themselves. A family owner can leave while another owner remains; the last owner can only delete the whole family, which asks every service on the hub to erase the family's data. The hub's own administrator cannot delete their own account.",
-        "Removing a hub from the app signs you out there and deletes what the app kept for it on your iPhone, except the hub's sign-in key, which stays in your iCloud Keychain so that you can sign in again later. When your family is deleted, the app deletes that key as well."
+        "Removing a hub from the app signs you out there and deletes what the app kept for it on your iPhone, except the hub's sign-in key, which stays in your iCloud Keychain so that you can sign in again later. When your family is deleted, the app deletes that key as well. When you delete your own account, the app deletes that key too."
       ]
     },
     {
@@ -87,7 +87,7 @@
     {
       "h": "Contact",
       "p": [
-        "Questions about this policy: [open an issue on GitHub](@newIssue). Issues are public, so don't post personal data there. To report a security problem privately, use [GitHub's private vulnerability reporting](@security)."
+        "Questions about this policy: write to familyhub@devxpro.net, or [open an issue on GitHub](@newIssue). Issues are public, so don't post personal data there. To report a security problem privately, use [GitHub's private vulnerability reporting](@security)."
       ]
     }
   ]
