@@ -11,10 +11,29 @@
     "live": false
   },
   "modules": [
-    {"id": "reminders", "repo": "https://github.com/devXpro/reminders", "icon": "reminders.png", "publicSoon": true},
-    {"id": "telegram", "repo": "https://github.com/devXpro/telegram", "icon": "telegram.png"},
-    {"id": "monobank", "repo": "https://github.com/devXpro/monobank"},
-    {"id": "vault", "repo": "https://github.com/devXpro/vault", "icon": "vault.png"},
-    {"id": "hello", "repo": "https://github.com/devXpro/family-hub/tree/main/examples/hello", "icon": "hello.png"}
+    {
+      "id": "reminders",
+      "repo": "https://github.com/devXpro/reminders",
+      "icon": "reminders.png"
+    },
+    {
+      "id": "telegram",
+      "repo": "https://github.com/devXpro/telegram",
+      "icon": "telegram.png"
+    },
+    {
+      "id": "monobank",
+      "repo": "https://github.com/devXpro/monobank"
+    },
+    {
+      "id": "vault",
+      "repo": "https://github.com/devXpro/vault",
+      "icon": "vault.png"
+    },
+    {
+      "id": "hello",
+      "repo": "https://github.com/devXpro/family-hub/tree/main/examples/hello",
+      "icon": "hello.png"
+    }
   ]
 }
