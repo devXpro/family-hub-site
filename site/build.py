@@ -71,6 +71,12 @@ def esc(s: str) -> str:
     return html.escape(s, quote=True)
 
 
+def shot(root: str, name: str, attrs: str) -> str:
+    """A screenshot with its dark twin (`<name>-dark.webp`), chosen by the visitor's colour scheme."""
+    return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{root}assets/shots/{name}-dark.webp">'
+            f'<img src="{root}assets/shots/{name}.webp" {attrs}></picture>')
+
+
 def icon(name: str, cls: str = "ic") -> str:
     return (f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
             f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">{ICONS[name]}</svg>')
@@ -271,16 +277,17 @@ class Site:
     {self.badge(t, badge, root)}
   </div>
   <div class="stage" role="group" aria-label="{esc(h["stageLabel"])}">
-    <img class="web" src="{root}assets/shots/web-list.webp" alt="{esc(h["webAlt"])}" width="1440" height="900" fetchpriority="high">
-    <img class="phone" src="{root}assets/shots/app-list.webp" alt="{esc(h["appAlt"])}" width="600" height="1305">
+    {shot(root, "web-list", f'class="web" alt="{esc(h["webAlt"])}" width="1440" height="900" fetchpriority="high"')}
+    {shot(root, "app-list", f'class="phone" alt="{esc(h["appAlt"])}" width="600" height="1305"')}
   </div>
 </section>"""
 
         shots = [("app-page", 600, 1305, "is-phone"), ("app-edit", 600, 1305, "is-phone"),
                  ("web-page", 1440, 900, "is-web")]
         figs = "".join(
-            f'<li><figure class="{cls}"><img src="{root}assets/shots/{name}.webp" alt="{esc(alt)}" width="{wd}" '
-            f'height="{ht}" loading="lazy"><figcaption>{esc(cap)}</figcaption></figure></li>'
+            f'<li><figure class="{cls}">'
+            + shot(root, name, f'alt="{esc(alt)}" width="{wd}" height="{ht}" loading="lazy"')
+            + f'<figcaption>{esc(cap)}</figcaption></figure></li>'
             for (name, wd, ht, cls), (cap, alt) in zip(shots, s["items"])
         )
         screens = f"""<section class="screens" aria-labelledby="screens-title">

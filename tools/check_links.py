@@ -24,7 +24,7 @@ class Page(HTMLParser):
         a = dict(attrs)
         if "id" in a:
             self.ids.add(a["id"])
-        for key in ("href", "src"):
+        for key in ("href", "src", "srcset"):  # srcset: the screenshots' dark twins (<source>), a single URL each
             if a.get(key) and not (tag == "link" and a.get("rel") in ("canonical", "alternate")) \
                     and not (tag == "meta"):
                 self.refs.append(a[key])
