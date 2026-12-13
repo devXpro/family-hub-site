@@ -1,0 +1,112 @@
+# Family Hub website
+
+The source of https://familyhub.devxpro.net: what [Family Hub](https://github.com/devXpro/family-hub) is, how it
+works, how to run your own hub and how to try it, plus the privacy policy and the support page of the Family Hub AI
+app for iPhone and Apple Watch.
+
+It lives apart from the hub's repository because it names particular modules, and the hub stays module-agnostic.
+
+## How it is built
+
+A small generator in Python 3 (3.12 or later, standard library only) writes static HTML and copies one stylesheet and
+the images. No frameworks, no JavaScript, no web fonts, no trackers, no requests to other sites.
+
+| Path | What |
+|---|---|
+| `site/build.py` | the generator |
+| `site/config.json` | links and switches: the App Store badge, the install command, the module catalog |
+| `site/l10n/<lang>.json` | the texts of the landing and support pages, one file per language |
+| `site/content/privacy.json` | the privacy policy (English only) |
+| `site/assets/` | `site.css`, the app icon, Apple's App Store badges, the module icons, the screenshots |
+| `tools/check_links.py` | checks that every internal link, anchor and asset of a build resolves (standard library) |
+| `tools/shots.py` | Playwright screenshots of every page, desktop and phone, light and dark, and an RTL check |
+| `publish.sh` | builds into `docs/`, adds the web demo and the installer, commits and pushes (see Publishing) |
+
+```sh
+python3 -m venv .venv
+.venv/bin/python site/build.py --out build            # wipes and writes build/
+.venv/bin/python -m http.server -d build 8000          # http://localhost:8000/
+.venv/bin/python tools/check_links.py build --provided demo/
+```
+
+The build prints which languages it built, which it skipped, which keys fell back to English and the state of the
+two switches.
+
+### Pages
+
+| Path | Page |
+|---|---|
+| `/` and `/<lang>/` | the landing page: hero, screenshots, how it works, features, services, run your own, try it, FAQ |
+| `/support/` and `/<lang>/support/` | support: GitHub issues, private security reports, the hub's administrator, a short FAQ |
+| `/privacy/` | the privacy policy of the app, English only |
+| `/demo/` | the hub's web demo, built in the family-hub repo and copied in by `publish.sh` |
+| `/install.sh` | the one-command installer, built in the family-hub repo and copied in by `publish.sh` |
+| `/404.html` | the page GitHub Pages serves for a missing path |
+
+Colours are the hub web app's tokens (family-hub `docs/DESIGN.md` §3.1, MCP Gatekeeper
+`ui/src/styles/tokens.css`): accent `#0066CC` in light, `#0A84FF` in dark, the system font stack; light and dark
+follow `prefers-color-scheme`. The stylesheet uses logical properties only, so right-to-left pages need no rules of
+their own beyond flipping the diagram's arrows.
+
+### Switches (`site/config.json`)
+
+- `appStore.live`: `false` hides the App Store badge (and the Smart App Banner) and says "Coming soon to the App
+  Store"; set it to `true` once the app is live at `appStore.url`.
+- `install.live`: `false` shows the one-command install greyed out and marked "Coming soon"; `true` shows it as the
+  way to install, and `publish.sh` then refuses to run without `--installer`.
+- `modules`: the catalog's order, repositories and icons (`site/assets/modules/`); `publicSoon` marks a repository
+  that is not public yet. Their names and lines are in the l10n files.
+
+## Languages
+
+The site is built for 14 languages: en ru uk pl de es fr it pt-BR nl tr ar zh-Hans zh-Hant. English is at the root,
+every other language at `/<lang>/`. Today only `en.json` exists.
+
+- A language is built when `site/l10n/<lang>.json` exists; otherwise it is skipped, and it is missing from the
+  language switcher and from `hreflang`. The switcher shows once two languages are built.
+- A file may be partial: every key it lacks falls back to English, and the build lists those keys. Keys that
+  `en.json` does not have are listed and ignored.
+- Each file carries `langName`, the language's own name for the switcher.
+- Arabic is right to left: the pages get `dir="rtl"`.
+- Texts may use a small markup: `**bold**`, `` `code` `` and `[words](@name)`, where `@name` is one of the links
+  that `build.py` defines (`@installDoc`, `@contract`, `@demo`, …), or `[words](https://…)`.
+- The Apple badge for every language is in `site/assets/badges/`; the build copies those of the built languages.
+
+## Checking
+
+```sh
+.venv/bin/pip install -r tools/requirements.txt
+.venv/bin/python tools/shots.py --out <folder>     # add --chromium <path> without Playwright's own browser
+```
+
+`tools/shots.py` builds the site with a stub `ar.json` (every key falls back to English) in a temporary folder,
+serves it, and takes full-page screenshots of every page at 1440 and 390 px wide, light and dark, plus the Arabic
+landing page. It fails when a page scrolls sideways or makes a request that fails or leaves the local server.
+
+## Publishing
+
+GitHub Pages serves **`main:/docs`** of the public repo `devXpro/family-hub-site`, with the custom domain
+`familyhub.devxpro.net`. `docs/` holds the built site and nothing else; the generator and the texts stay outside it.
+One branch keeps the source and what is served side by side, so a review of a publish commit shows exactly what
+goes live, and Pages needs no workflow and no Actions minutes.
+
+```sh
+./publish.sh --demo <web demo build> [--installer <install.sh>] [--no-push]
+```
+
+It refuses to run with uncommitted changes outside `docs/`, then builds into `docs/` (the generator wipes it
+first), copies the web demo to `docs/demo/` and the installer to `docs/install.sh`, writes `CNAME` and `.nojekyll`,
+checks the links, commits `docs/` and pushes `main`. The first run creates the public repo with `gh`, turns Pages on
+for `main:/docs` and sets the domain; DNS (a `CNAME` record to `devxpro.github.io`) and enforcing HTTPS are steps of
+their own, printed at the end. `--no-push` stops after the check, with nothing committed.
+
+## Where the facts come from
+
+Every claim on the site follows the hub's own documents, so change them together: family-hub `README.md`,
+`docs/INSTALL.md`, `docs/SECURITY.md`, `docs/PUSH.md`, `docs/CONTRACT.md`, `ios/README.md`, and the READMEs of the
+modules.
+
+## License
+
+[MIT](LICENSE), except the App Store badges in `site/assets/badges/`, which are Apple's artwork, used as Apple's
+marketing guidelines allow, and the module icons, which come from the modules' own repositories.

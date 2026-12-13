@@ -1,0 +1,94 @@
+{
+  "title": "Privacy Policy",
+  "metaTitle": "Privacy Policy · Family Hub",
+  "description": "What the Family Hub AI app for iPhone and Apple Watch does with your data, and what the developer's push relay sees.",
+  "effective": "Effective December 13, 2026",
+  "intro": "Family Hub AI is the iPhone and Apple Watch app of Family Hub, an open-source, self-hosted hub for families. This policy says what the app does with your data. \"The developer\" means the developer named on the app's App Store page.",
+  "sections": [
+    {
+      "h": "In short",
+      "ul": [
+        "No ads, no analytics, no tracking. The app has no account with the developer.",
+        "The app talks only to the hubs you add, and to Apple's services that iOS provides.",
+        "Data on a hub belongs to that hub's operator, not to the developer.",
+        "The developer runs a push relay that forwards sealed notifications it cannot read."
+      ]
+    },
+    {
+      "h": "The hubs you add",
+      "p": [
+        "A hub is a server that you, your family or someone you trust runs. The app connects only to the hubs you add, by scanning a hub's QR code, opening an invite link or typing its address. What you do in the app (your name, your family, your services and what they show) is sent to and kept on that hub.",
+        "Each hub is run by its operator, who decides how its data is kept, backed up and protected. The developer does not run your hub and cannot see its data. For questions about data on a hub, ask its operator.",
+        "Services on a hub that you connect to ChatGPT or Claude send their answers to that assistant, under the assistant's own privacy policy. Links and buttons that open ChatGPT, Claude or a web page leave the app for your browser or for that app."
+      ]
+    },
+    {
+      "h": "What stays on your iPhone",
+      "ul": [
+        "The addresses of the hubs you added. Your session on each hub, in the iPhone's Keychain, on this device only.",
+        "The app's sign-in key for each hub, in your iCloud Keychain, so that it follows your Apple Account to your other devices as a passkey does. Apple encrypts it end to end; the developer never sees it.",
+        "A copy of what the hub last showed, so that the app opens instantly. It is excluded from backups, protected while the iPhone is locked, and deleted when you sign out or remove the hub. Tokens, passwords and secret fields are never in it."
+      ]
+    },
+    {
+      "h": "Notifications and calls",
+      "p": [
+        "Apple delivers notifications to the app only from its developer's key. So every hub sends its notifications and reminder calls through the developer's push relay at push.devxpro.net, which passes them to Apple.",
+        "Before a notification leaves the hub, the hub seals it with a key that your device made and gave only to that hub. The relay receives your device's push token, the hub's address and public key, the kind of notification, the time and the sealed bytes. It never sees the text, the service or your name, and it cannot open what it forwards.",
+        "The relay writes nothing to disk. It keeps a short-lived memory of recent requests to enforce rate limits and refuse replays, and logs one line per notification: the time, short hashes of the hub's key and of the device token, the kind of notification and Apple's answer. Never a whole token, a key or any content.",
+        "When the app rings with a reminder call, it reads the reminder aloud with the iPhone's own voice, on the device."
+      ]
+    },
+    {
+      "h": "App Attest",
+      "p": [
+        "When you connect the app to a hub that asks for it, the app uses Apple's App Attest service to prove to that hub that it is the genuine Family Hub app. The proof is bound to that hub's address and is sent only to that hub. It says nothing about who you are."
+      ]
+    },
+    {
+      "h": "Camera and Face ID",
+      "ul": [
+        "The camera is used only to scan QR codes, such as a hub's code or a pairing code, while you scan. No picture is kept or sent.",
+        "Face ID is used only to unlock the app's keys on your iPhone: to sign in to a hub, and to confirm sensitive actions that you approve. Face ID data never leaves your iPhone, and the app never sees it."
+      ]
+    },
+    {
+      "h": "Deleting your account",
+      "p": [
+        "You can delete your account on a hub from inside the app, and on the hub's web page. A family member deletes themselves. A family owner can leave while another owner remains; the last owner can only delete the whole family, which asks every service on the hub to erase the family's data. The hub's own administrator cannot delete their own account.",
+        "Removing a hub from the app signs you out there and deletes what the app kept for it on your iPhone, except the hub's sign-in key, which stays in your iCloud Keychain so that you can sign in again later. When your family is deleted, the app deletes that key as well."
+      ]
+    },
+    {
+      "h": "The demos",
+      "ul": [
+        "\"Try the demo\" in the app runs on sample data on your iPhone. It sends nothing anywhere.",
+        "For Apple's App Review, the developer runs a demo hub with made-up people and data. It is not a service for the public."
+      ]
+    },
+    {
+      "h": "Crash reports",
+      "p": [
+        "If you allow it in your iPhone's settings (Analytics & Improvements), Apple may share anonymous crash reports with the developer. They are used only to fix bugs."
+      ]
+    },
+    {
+      "h": "Children",
+      "p": [
+        "The app is not directed at children. A family on a hub may include children; their data on the hub is handled by that hub's operator."
+      ]
+    },
+    {
+      "h": "Changes",
+      "p": [
+        "If this policy changes, the new version is posted on this page with a new effective date. The history of this page is public in the site's repository."
+      ]
+    },
+    {
+      "h": "Contact",
+      "p": [
+        "Questions about this policy: [open an issue on GitHub](@newIssue). Issues are public, so don't post personal data there. To report a security problem privately, use [GitHub's private vulnerability reporting](@security)."
+      ]
+    }
+  ]
+}
