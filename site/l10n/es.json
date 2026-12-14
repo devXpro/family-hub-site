@@ -39,8 +39,6 @@
     "appAlt": "La app para iPhone: la misma pestaña de Recordatorios con un recordatorio con llamada para Bella a las 21:15."
   },
   "screens": {
-    "title": "Un vistazo, en la web y en iPhone",
-    "lead": "Cada servicio puede aportar su propia pestaña: listas, páginas y formularios que se ven nativos en ambas.",
     "label": "Capturas de pantalla",
     "cards": [
       "Organiza tu familia por voz o texto",

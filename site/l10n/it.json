@@ -39,8 +39,6 @@
     "appAlt": "L’app per iPhone: la stessa scheda Promemoria con un promemoria con chiamata per Bella alle 21:15."
   },
   "screens": {
-    "title": "Uno sguardo, sul web e su iPhone",
-    "lead": "Ogni servizio può portare una scheda tutta sua: elenchi, pagine e moduli che sembrano nativi su entrambi.",
     "label": "Schermate",
     "cards": [
       "Gestisci la famiglia a voce o per iscritto",

@@ -39,8 +39,6 @@
     "appAlt": "L’app iPhone : le même onglet Rappels avec un rappel par appel pour Bella à 21:15."
   },
   "screens": {
-    "title": "Un coup d’œil, sur le web et sur iPhone",
-    "lead": "Chaque service peut apporter son propre onglet : des listes, des pages et des formulaires qui paraissent natifs sur les deux.",
     "label": "Captures d’écran",
     "cards": [
       "Gérez la famille à la voix ou par écrit",

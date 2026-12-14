@@ -292,8 +292,7 @@ class Site:
         )
         screens = f"""<section class="screens" aria-labelledby="screens-title">
   <div class="wrap">
-    <h2 id="screens-title">{esc(s["title"])}</h2>
-    <p class="sub">{md(s["lead"], links)}</p>
+    <h2 id="screens-title">{esc(s["label"])}</h2>
   </div>
   <div class="gallery" role="region" tabindex="0" aria-label="{esc(s["label"])}"><ul>{cards}</ul></div>
 </section>"""

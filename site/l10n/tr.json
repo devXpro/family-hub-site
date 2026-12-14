@@ -39,8 +39,6 @@
     "appAlt": "iPhone uygulaması: aynı Hatırlatıcılar sekmesi; Bella için saat 21:15’te bir arama hatırlatıcısı."
   },
   "screens": {
-    "title": "Web’de ve iPhone’da tek bakışta",
-    "lead": "Her hizmet kendi sekmesini getirebilir: ikisinde de yerel görünen listeler, sayfalar ve formlar.",
     "label": "Ekran görüntüleri",
     "cards": [
       "Aile işlerini yönetin sesle ya da yazarak",
