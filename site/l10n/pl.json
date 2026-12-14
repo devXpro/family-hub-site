@@ -42,19 +42,17 @@
     "title": "Ten sam wygląd w sieci i na iPhonie",
     "lead": "Każda usługa może mieć własną kartę: listy, strony i formularze, które wyglądają natywnie w obu miejscach.",
     "label": "Zrzuty ekranu",
-    "items": [
-      [
-        "Strona przypomnienia",
-        "Aplikacja na iPhone’a: treść przypomnienia, dla kogo jest, kiedy zadzwoni, oraz przyciski Gotowe, Odłóż i Wstrzymaj."
-      ],
-      [
-        "Edycja na iPhonie",
-        "Aplikacja na iPhone’a: formularz z emoji, tekstem, datą i godziną, osobami, których dotyczy przypomnienie, i sposobem przypomnienia."
-      ],
-      [
-        "Ta sama strona w sieci",
-        "Aplikacja webowa na komputerze: strona tego samego przypomnienia w układzie z panelem bocznym."
-      ]
+    "cards": [
+      "Rodzinne sprawy głosem i tekstem",
+      "Powiedz. Twój iPhone zadzwoni.",
+      "Pytaj o wszystko, co dotyczy rodziny",
+      "Wieści ze szkoły w pigułce",
+      "Brakuje usługi? Wystarczy prompt.",
+      "Podkręć swój ChatGPT lub Claude",
+      "Ty decydujesz, kto z czego korzysta",
+      "Tylko Twój iPhone czyta powiadomienia",
+      "Logowanie przez Face ID",
+      "Jasny lub ciemny, jak wolisz"
     ]
   },
   "how": {

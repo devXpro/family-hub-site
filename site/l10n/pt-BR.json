@@ -42,19 +42,17 @@
     "title": "Um olhar, na web e no iPhone",
     "lead": "Cada serviço pode trazer uma aba própria: listas, páginas e formulários que parecem nativos nos dois.",
     "label": "Capturas de tela",
-    "items": [
-      [
-        "A página de um lembrete",
-        "O app para iPhone: o texto do lembrete, para quem é, quando toca e os botões Concluído, Adiar e Pausar."
-      ],
-      [
-        "Editando no iPhone",
-        "O app para iPhone: um formulário com um emoji, o texto, a data e a hora, as pessoas a quem se destina e como avisar."
-      ],
-      [
-        "A mesma página na web",
-        "O app web em um computador: a página do mesmo lembrete no layout com barra lateral."
-      ]
+    "cards": [
+      "Organize a família por voz ou texto",
+      "Fale. Seu iPhone toca.",
+      "Pergunte tudo sobre sua família",
+      "A escola num relance",
+      "Falta um serviço? Crie em um só prompt.",
+      "Turbine seu ChatGPT ou Claude",
+      "Você escolhe quem usa o quê",
+      "Só o seu iPhone lê os alertas",
+      "Entre com o Face ID",
+      "Claro ou escuro, do seu jeito"
     ]
   },
   "how": {

@@ -42,19 +42,17 @@
     "title": "Web’de ve iPhone’da tek bakışta",
     "lead": "Her hizmet kendi sekmesini getirebilir: ikisinde de yerel görünen listeler, sayfalar ve formlar.",
     "label": "Ekran görüntüleri",
-    "items": [
-      [
-        "Bir hatırlatıcının sayfası",
-        "iPhone uygulaması: hatırlatıcının metni, kimin için olduğu, ne zaman çalacağı ve Bitti, Ertele ile Duraklat düğmeleri."
-      ],
-      [
-        "iPhone’da düzenleme",
-        "iPhone uygulaması: emoji, metin, tarih ve saat, hatırlatıcının ilgili olduğu kişiler ve hatırlatma biçimi içeren bir form."
-      ],
-      [
-        "Aynı sayfa web’de",
-        "Masaüstündeki web uygulaması: aynı hatırlatıcının sayfası, kenar çubuklu düzende."
-      ]
+    "cards": [
+      "Aile işlerini yönetin sesle ya da yazarak",
+      "Söyleyin. iPhone’unuz çalar.",
+      "Aileniz hakkında her şeyi sorun",
+      "Okul haberleri tek bakışta",
+      "Bir hizmet mi eksik? Tek komutla yaptırın.",
+      "ChatGPT veya Claude bir üst seviyede",
+      "Kim neyi kullanacak? Karar sizin.",
+      "Yalnızca iPhone’unuz bildirimleri okur",
+      "Face ID ile oturum açın",
+      "Açık ya da koyu, nasıl isterseniz"
     ]
   },
   "how": {

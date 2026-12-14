@@ -42,19 +42,17 @@
     "title": "Ein Look, im Web und auf dem iPhone",
     "lead": "Jeder Dienst kann einen eigenen Tab mitbringen: Listen, Seiten und Formulare, die auf beiden nativ aussehen.",
     "label": "Screenshots",
-    "items": [
-      [
-        "Die Seite einer Erinnerung",
-        "Die iPhone-App: der Text der Erinnerung, für wen sie ist, wann sie klingelt, und die Tasten „Fertig“, „Später“ und „Pause“."
-      ],
-      [
-        "Bearbeiten auf dem iPhone",
-        "Die iPhone-App: ein Formular mit Emoji, Text, Datum und Uhrzeit, den Personen, für die die Erinnerung gilt, und der Art der Erinnerung."
-      ],
-      [
-        "Dieselbe Seite im Web",
-        "Die Web-App auf einem Desktop: die Seite derselben Erinnerung im Layout mit Seitenleiste."
-      ]
+    "cards": [
+      "Familienalltag? Sprich oder tippe.",
+      "Sag’s. Dein iPhone klingelt.",
+      "Frag alles über deine Familie",
+      "Die Schulwoche auf einen Blick",
+      "Ein Dienst fehlt? Ein Prompt genügt.",
+      "Mach mehr aus ChatGPT oder Claude",
+      "Du bestimmst, wer was nutzen darf",
+      "Nur dein iPhone liest Mitteilungen",
+      "Anmelden mit Face ID",
+      "Hell oder Dunkel, wie du willst"
     ]
   },
   "how": {

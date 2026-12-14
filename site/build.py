@@ -66,6 +66,8 @@ ICONS = {
 FEATURE_ICONS = [("key", "blue"), ("family", "green"), ("link", "purple"), ("bell", "pink"), ("globe", "teal"),
                  ("code", "indigo")]
 
+CARD = (660, 1434)  # the gallery's cards, as tools/gallery.py makes them
+
 
 def esc(s: str) -> str:
     return html.escape(s, quote=True)
@@ -282,20 +284,18 @@ class Site:
   </div>
 </section>"""
 
-        shots = [("app-page", 600, 1305, "is-phone"), ("app-edit", 600, 1305, "is-phone"),
-                 ("web-page", 1440, 900, "is-web")]
-        figs = "".join(
-            f'<li><figure class="{cls}">'
-            + shot(root, name, f'alt="{esc(alt)}" width="{wd}" height="{ht}" loading="lazy"')
-            + f'<figcaption>{esc(cap)}</figcaption></figure></li>'
-            for (name, wd, ht, cls), (cap, alt) in zip(shots, s["items"])
+        # The App Store gallery of the page's language (tools/gallery.py), each card's headline as its alt text.
+        cards = "".join(
+            f'<li><img src="{root}assets/gallery/{code}/{i:02}.webp" alt="{esc(alt)}" width="{CARD[0]}" '
+            f'height="{CARD[1]}" loading="lazy"></li>'
+            for i, alt in enumerate(s["cards"], 1)
         )
         screens = f"""<section class="screens" aria-labelledby="screens-title">
   <div class="wrap">
     <h2 id="screens-title">{esc(s["title"])}</h2>
     <p class="sub">{md(s["lead"], links)}</p>
   </div>
-  <ul class="strip" tabindex="0" aria-label="{esc(s["label"])}">{figs}</ul>
+  <div class="gallery" role="region" tabindex="0" aria-label="{esc(s["label"])}"><ul>{cards}</ul></div>
 </section>"""
 
         def node(ic: str, color: str, name: str, sub: str = "", img: str = "") -> str:

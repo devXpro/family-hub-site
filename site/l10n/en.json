@@ -42,19 +42,17 @@
     "title": "One look, on the web and on iPhone",
     "lead": "Every service can bring a tab of its own: lists, pages and forms that look native on both.",
     "label": "Screenshots",
-    "items": [
-      [
-        "A reminder's page",
-        "The iPhone app: the reminder's text, who it is for, when it rings, and Done, Snooze and Pause buttons."
-      ],
-      [
-        "Editing on iPhone",
-        "The iPhone app: a form with an emoji, the text, the date and time, the people it is for and how to remind."
-      ],
-      [
-        "The same page on the web",
-        "The web app on a desktop: the same reminder's page in the sidebar layout."
-      ]
+    "cards": [
+      "Run family life by voice or text",
+      "Say it. Your iPhone rings.",
+      "Ask anything about your family",
+      "School news at a glance",
+      "Missing a service? Build it in one prompt.",
+      "Level up your ChatGPT or Claude",
+      "You choose who can use what",
+      "Only your iPhone can read alerts",
+      "Sign in with Face ID",
+      "Light or dark, as you like"
     ]
   },
   "how": {

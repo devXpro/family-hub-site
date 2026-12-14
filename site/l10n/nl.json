@@ -42,19 +42,17 @@
     "title": "Eén look, op het web en op iPhone",
     "lead": "Elke dienst kan een eigen tabblad meebrengen: lijsten, pagina’s en formulieren die op beide native ogen.",
     "label": "Schermafbeeldingen",
-    "items": [
-      [
-        "De pagina van een herinnering",
-        "De iPhone-app: de tekst van de herinnering, voor wie hij is, wanneer hij overgaat, en de knoppen Gereed, Snooze en Pauze."
-      ],
-      [
-        "Bewerken op iPhone",
-        "De iPhone-app: een formulier met een emoji, de tekst, de datum en tijd, de mensen voor wie het is en hoe er herinnerd wordt."
-      ],
-      [
-        "Dezelfde pagina op het web",
-        "De web-app op een desktop: de pagina van dezelfde herinnering in de indeling met zijbalk."
-      ]
+    "cards": [
+      "Regel je gezin met stem of tekst",
+      "Zeg het. Je iPhone gaat over.",
+      "Vraag alles over je gezin",
+      "Schoolnieuws in één blik",
+      "Mist er een dienst? Eén prompt is genoeg.",
+      "Haal meer uit je ChatGPT of Claude",
+      "Jij bepaalt wie wat mag gebruiken",
+      "Alleen je iPhone kan meldingen lezen",
+      "Log in met Face ID",
+      "Licht of donker, zoals jij wilt"
     ]
   },
   "how": {

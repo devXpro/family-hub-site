@@ -42,19 +42,17 @@
     "title": "Uno sguardo, sul web e su iPhone",
     "lead": "Ogni servizio può portare una scheda tutta sua: elenchi, pagine e moduli che sembrano nativi su entrambi.",
     "label": "Schermate",
-    "items": [
-      [
-        "La pagina di un promemoria",
-        "L’app per iPhone: il testo del promemoria, per chi è, quando suona e i pulsanti Fatto, Posticipa e Pausa."
-      ],
-      [
-        "Modifica su iPhone",
-        "L’app per iPhone: un modulo con un’emoji, il testo, la data e l’ora, le persone a cui è destinato e come avvisare."
-      ],
-      [
-        "La stessa pagina sul web",
-        "L’app web su un computer: la pagina dello stesso promemoria nel layout con barra laterale."
-      ]
+    "cards": [
+      "Gestisci la famiglia a voce o per iscritto",
+      "Dillo. Ti chiama l’iPhone.",
+      "Chiedi tutto sulla tua famiglia",
+      "La scuola a colpo d’occhio",
+      "Manca un servizio? Crealo con un prompt.",
+      "Potenzia il tuo ChatGPT o Claude",
+      "Scegli tu chi usa cosa",
+      "Solo il tuo iPhone legge gli avvisi",
+      "Accedi con Face ID",
+      "Chiaro o scuro, come vuoi"
     ]
   },
   "how": {

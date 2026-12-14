@@ -42,19 +42,17 @@
     "title": "Un coup d’œil, sur le web et sur iPhone",
     "lead": "Chaque service peut apporter son propre onglet : des listes, des pages et des formulaires qui paraissent natifs sur les deux.",
     "label": "Captures d’écran",
-    "items": [
-      [
-        "La page d’un rappel",
-        "L’app iPhone : le texte du rappel, pour qui il est, quand il sonne, et les boutons Terminé, Reporter et Pause."
-      ],
-      [
-        "Modifier sur iPhone",
-        "L’app iPhone : un formulaire avec un emoji, le texte, la date et l’heure, les personnes concernées et la manière de rappeler."
-      ],
-      [
-        "La même page sur le web",
-        "L’app web sur ordinateur : la page du même rappel dans la disposition avec barre latérale."
-      ]
+    "cards": [
+      "Gérez la famille à la voix ou par écrit",
+      "Dites-le. Votre iPhone sonne.",
+      "Demandez tout sur votre famille",
+      "La vie scolaire en un coup d’œil",
+      "Il manque un service ? Un prompt suffit.",
+      "Boostez votre ChatGPT ou Claude",
+      "Vous choisissez qui utilise quoi",
+      "Seul votre iPhone lit les alertes",
+      "Connexion avec Face ID",
+      "Clair ou sombre, à votre goût"
     ]
   },
   "how": {

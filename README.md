@@ -17,7 +17,8 @@ the images. No frameworks, no JavaScript, no web fonts, no trackers, no requests
 | `site/config.json` | links and switches: the App Store badge, the install command, the module catalog |
 | `site/l10n/<lang>.json` | the texts of the landing and support pages, one file per language |
 | `site/content/privacy.json` | the privacy policy (English only) |
-| `site/assets/` | `site.css`, the app icon, Apple's App Store badges, the module icons, the screenshots |
+| `site/assets/` | `site.css`, the app icon, Apple's App Store badges, the module icons, the hero's screenshots, the App Store gallery (`gallery/<lang>/`) |
+| `tools/gallery.py` | makes the App Store gallery from the App Store screenshots (standard library and `cwebp`) |
 | `tools/check_links.py` | checks that every internal link, anchor and asset of a build resolves (standard library) |
 | `tools/shots.py` | Playwright screenshots of every page, desktop and phone, light and dark, and an RTL check |
 | `publish.sh` | builds into `docs/`, adds the web demo and the installer, commits and pushes (see Publishing) |
@@ -31,6 +32,15 @@ python3 -m venv .venv
 
 The build prints which languages it built, which it skipped, which keys fell back to English and the state of the
 two switches.
+
+The landing page's screenshots are the app's App Store gallery in the page's language: ten cards in a row that
+scrolls sideways. `tools/gallery.py` makes them from the App Store screenshots (1320 × 2868 PNG) and their captions:
+WebP copies at 660 × 1434 through `cwebp` (`brew install webp`), and each card's headline as its alt text
+(`screens.cards` in the l10n files). Run it again whenever the gallery changes:
+
+```sh
+.venv/bin/python tools/gallery.py --images '<shots>/final-{lang}' --captions '<shots>/captions-{lang}.json'
+```
 
 ### Pages
 
