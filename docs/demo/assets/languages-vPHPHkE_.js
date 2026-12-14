@@ -1,0 +1,1 @@
+var e=[`en`,`ru`,`uk`,`de`,`pl`,`es`,`fr`,`it`,`pt-BR`,`nl`,`tr`,`ar`,`zh-Hans`,`zh-Hant`],t=e,n=`fh.languages`;export{t as n,n as r,e as t};

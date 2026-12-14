@@ -1,0 +1,1 @@
+import{lt as e}from"./queries-Ddpir41O.js";import{r as t}from"./react-YQjun4zG.js";var n=t();function r({children:t}){let r=e();return(0,n.jsx)(`h1`,{ref:r,className:`pt-1 pb-5 type-large-title text-balance lg:pt-5`,children:t})}export{r as t};

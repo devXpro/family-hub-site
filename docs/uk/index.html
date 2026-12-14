@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="uk" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Family Hub: власний хаб вашої сім’ї для ШІ-асистентів</title>
+<meta name="description" content="Family Hub підключає сервіси вашої сім’ї до ChatGPT і Claude, впускає всіх за ключем допуску та зберігає дані кожної сім’ї на вашому власному сервері. Відкритий код, власний сервер, застосунок для iPhone та Apple Watch.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://familyhub.devxpro.net/uk/">
+<link rel="alternate" hreflang="en" href="https://familyhub.devxpro.net/">
+<link rel="alternate" hreflang="ru" href="https://familyhub.devxpro.net/ru/">
+<link rel="alternate" hreflang="uk" href="https://familyhub.devxpro.net/uk/">
+<link rel="alternate" hreflang="pl" href="https://familyhub.devxpro.net/pl/">
+<link rel="alternate" hreflang="de" href="https://familyhub.devxpro.net/de/">
+<link rel="alternate" hreflang="es" href="https://familyhub.devxpro.net/es/">
+<link rel="alternate" hreflang="fr" href="https://familyhub.devxpro.net/fr/">
+<link rel="alternate" hreflang="it" href="https://familyhub.devxpro.net/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://familyhub.devxpro.net/pt-BR/">
+<link rel="alternate" hreflang="nl" href="https://familyhub.devxpro.net/nl/">
+<link rel="alternate" hreflang="tr" href="https://familyhub.devxpro.net/tr/">
+<link rel="alternate" hreflang="ar" href="https://familyhub.devxpro.net/ar/">
+<link rel="alternate" hreflang="zh-Hans" href="https://familyhub.devxpro.net/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://familyhub.devxpro.net/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://familyhub.devxpro.net/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Family Hub">
+<meta property="og:title" content="Family Hub: власний хаб вашої сім’ї для ШІ-асистентів">
+<meta property="og:description" content="Family Hub підключає сервіси вашої сім’ї до ChatGPT і Claude, впускає всіх за ключем допуску та зберігає дані кожної сім’ї на вашому власному сервері. Відкритий код, власний сервер, застосунок для iPhone та Apple Watch.">
+<meta property="og:url" content="https://familyhub.devxpro.net/uk/">
+<meta property="og:image" content="https://familyhub.devxpro.net/assets/icon-512.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Family Hub", "applicationCategory": "LifestyleApplication", "operatingSystem": "Linux, iOS, watchOS", "description": "Family Hub підключає сервіси вашої сім’ї до ChatGPT і Claude, впускає всіх за ключем допуску та зберігає дані кожної сім’ї на вашому власному сервері. Відкритий код, власний сервер, застосунок для iPhone та Apple Watch.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://opensource.org/licenses/MIT", "url": "https://familyhub.devxpro.net/uk/", "image": "https://familyhub.devxpro.net/assets/icon-512.jpg", "inLanguage": "uk"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти до вмісту</a>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="../uk/" aria-label="Family Hub: головна"><img src="../assets/icon-64.png" alt="" width="32" height="32"><span>Family Hub</span></a>
+    <nav class="sections" aria-label="Розділи"><ul><li><a href="#how">Як це працює</a></li><li><a href="#features">Можливості</a></li><li><a href="#modules">Сервіси</a></li><li><a href="#run">Власний хаб</a></li><li><a href="#try">Спробувати</a></li><li><a href="#faq">Запитання</a></li></ul></nav>
+    <div class="tools">
+      <a class="gh" href="https://github.com/devXpro/family-hub">GitHub</a>
+      <details class="langs"><summary><span class="sr">Мова: </span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5S9.7 5.9 12 3.5z"/></svg><span>Українська</span></summary><ul><li><a href="../" lang="en" hreflang="en">English</a></li><li><a href="../ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="../uk/" lang="uk" hreflang="uk" aria-current="page">Українська</a></li><li><a href="../pl/" lang="pl" hreflang="pl">Polski</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../it/" lang="it" hreflang="it">Italiano</a></li><li><a href="../pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="../tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="../ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="../zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="../zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="halo"><img class="app-icon" src="../assets/icon-256.webp" alt="" width="128" height="128"></div>
+    <p class="eyebrow">Відкритий код · Власний сервер · Безкоштовно</p>
+    <h1 id="hero-title">Власний хаб вашої сім’ї для ШІ-асистентів</h1>
+    <p class="lead">Family Hub підключає сервіси вашої сім’ї до ChatGPT і Claude, впускає всіх за ключем допуску та зберігає дані кожної сім’ї на вашому власному сервері. З нативним застосунком для iPhone та Apple Watch.</p>
+    <div class="ctas">
+      <a class="btn btn-filled" href="../demo/">Спробувати демо</a>
+      <a class="btn btn-tinted" href="#run">Розгорнути власний хаб</a>
+    </div>
+    <p class="soon-pill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span>Незабаром в App Store</span></p>
+  </div>
+  <div class="stage" role="group" aria-label="Family Hub у вебі та на iPhone">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/shots/web-list-dark.webp"><img src="../assets/shots/web-list.webp" class="web" alt="Вебзастосунок: вкладка «Нагадування» з рядками на сьогодні, незабаром і пізніше, у кожного є час і люди, для яких воно призначене." width="1440" height="900" fetchpriority="high"></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/shots/app-list-dark.webp"><img src="../assets/shots/app-list.webp" class="phone" alt="Застосунок для iPhone: та сама вкладка «Нагадування» з нагадуванням-дзвінком для Белли на 21:15." width="600" height="1305"></picture>
+  </div>
+</section>
+<section class="screens" aria-labelledby="screens-title">
+  <div class="wrap">
+    <h2 id="screens-title">Знімки екрана</h2>
+  </div>
+  <div class="gallery" role="region" tabindex="0" aria-label="Знімки екрана"><ul><li><img src="../assets/gallery/uk/01.webp" alt="Сімейні справи — голосом і текстом" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/uk/02.webp" alt="Скажіть уголос. iPhone задзвонить." width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/uk/03.webp" alt="Питайте що завгодно про свою сім’ю" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/uk/04.webp" alt="Шкільні новини як на долоні" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/uk/05.webp" alt="Бракує сервісу? Промпт — і готово." width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/uk/06.webp" alt="Прокачайте свій ChatGPT або Claude" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/uk/07.webp" alt="Ви вирішуєте, кому що доступно" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/uk/08.webp" alt="Лише ваш iPhone читає сповіщення" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/uk/09.webp" alt="Вхід через Face ID" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/uk/10.webp" alt="Світлий чи темний — на ваш смак" width="660" height="1434" loading="lazy"></li></ul></div>
+</section>
+<section id="how" class="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <h2 id="how-title">Як це працює</h2>
+    <p class="sub">Ваші асистенти та застосунок спілкуються з одним хабом. Хаб входить у систему за людей, запитує згоду й передає кожен виклик потрібному сервісу, який працює у власній пісочниці.</p>
+    <figure class="flow" aria-label="Схема: застосунок, ChatGPT, Claude і браузер підключаються до вашого хаба, а він пересилає підписані виклики сервісам, кожен із яких працює у своїй пісочниці.">
+      <div class="col">
+        <p class="col-title">Ви та ваша сім’я</p>
+        <ul class="nodes">
+          <li class="node"><span class="tile tile-blue"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span><span><strong>Застосунок Family Hub</strong><small>iPhone і Apple Watch</small></span></li>
+          <li class="node"><span class="tile tile-green"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4.5" y="8" width="15" height="11" rx="3"/><path d="M12 8V4.5M10 4.5h4"/><circle cx="9.5" cy="13.2" r="1.1" fill="currentColor" stroke="none"/><circle cx="14.5" cy="13.2" r="1.1" fill="currentColor" stroke="none"/></svg></span><span><strong>ChatGPT</strong></span></li>
+          <li class="node"><span class="tile tile-orange"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 3.5l1.7 5 5 1.7-5 1.7-1.7 5-1.7-5-5-1.7 5-1.7z"/><path d="M18 14.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span><span><strong>Claude</strong></span></li>
+          <li class="node"><span class="tile tile-gray"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5S9.7 5.9 12 3.5z"/></svg></span><span><strong>Браузер</strong><small>на будь-якому пристрої</small></span></li>
+        </ul>
+      </div>
+      <div class="link"><span class="line" aria-hidden="true"></span><span class="link-label">окремий конектор на кожен сервіс</span></div>
+      <div class="hub">
+        <img src="../assets/icon-256.webp" alt="" width="72" height="72">
+        <p class="hub-title">Ваш хаб</p>
+        <p class="hub-sub">на вашому сервері</p>
+        <ul class="points"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Ключі допуску</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Згода</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Окремий конектор на кожен сервіс</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Кожна сім’я окремо</li></ul>
+      </div>
+      <div class="link"><span class="line" aria-hidden="true"></span><span class="link-label">підписані виклики</span></div>
+      <div class="col">
+        <p class="col-title">Сервіси <small>кожен у своїй пісочниці</small></p>
+        <ul class="nodes">
+          <li class="node"><img class="tile" src="../assets/modules/reminders.png" alt="" width="40" height="40"><span><strong>Нагадування</strong></span></li>
+          <li class="node"><img class="tile" src="../assets/modules/telegram.png" alt="" width="40" height="40"><span><strong>Telegram</strong></span></li>
+          <li class="node"><img class="tile" src="../assets/modules/vault.png" alt="" width="40" height="40"><span><strong>Vault</strong></span></li>
+          <li class="node"><span class="tile tile-gray"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span><span><strong>Ваш власний модуль</strong></span></li>
+        </ul>
+      </div>
+    </figure>
+    <ol class="steps"><li><span class="num" aria-hidden="true">1</span><h3>Встановіть хаб</h3><p>Один стек Docker Compose на вашому сервері. Відкрийте перше посилання для входу та створіть ключ допуску.</p></li><li><span class="num" aria-hidden="true">2</span><h3>Додайте сервіси</h3><p>Встановлюйте модулі з Git-репозиторіїв, які ви дозволили. Кожен працює в закритому контейнері з власною мережею.</p></li><li><span class="num" aria-hidden="true">3</span><h3>Запросіть сім’ю</h3><p>Кожен входить зі своїм ключем допуску, потім підключає сервіси до ChatGPT або Claude чи користується ними в застосунку.</p></li></ol>
+  </div>
+</section>
+<section id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <h2 id="features-title">Створений для сімей</h2>
+    <ul class="grid features"><li class="card"><span class="tile tile-blue"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="15.5" r="3.8"/><path d="M10.8 12.7 19 4.5M16 7.5l2.5 2.5M13.8 9.7l2 2"/></svg></span><h3>Ключі допуску замість паролів</h3><p>Кожен входить за ключем допуску: Face ID, Touch ID або апаратним ключем безпеки. Пароль не можна ні вкрасти, ні забути, а для ризикованих дій ключ запитується знову.</p></li><li class="card"><span class="tile tile-green"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3"/><path d="M3.5 19.5c.6-3.3 2.8-5.2 5.5-5.2s4.9 1.9 5.5 5.2"/><circle cx="17" cy="9.5" r="2.3"/><path d="M15.6 14.4c2.5-.4 4.4 1.2 4.9 4.3"/></svg></span><h3>Кожна сім’я бачить лише своє</h3><p>Один хаб може обслуговувати кілька сімей. Кожна бачить лише своїх людей і свої дані, а в адміністратора хаба немає ні екрана, ні API, які показували б чужі.</p></li><li class="card"><span class="tile tile-purple"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><h3>Окремий конектор на кожен сервіс</h3><p>Кожен сервіс має власну адресу для ChatGPT або Claude. Ви підтверджуєте кожне підключення на екрані згоди й можете в будь-який момент його скасувати.</p></li><li class="card"><span class="tile tile-pink"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></span><h3>Нативний застосунок для iPhone</h3><p>Вкладки сервісів, сповіщення та нагадування, які дзвонять, як телефонний дзвінок, на iPhone і Apple Watch. Сповіщення запечатані так, що прочитати їх може лише ваш пристрій.</p></li><li class="card"><span class="tile tile-teal"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5S9.7 5.9 12 3.5z"/></svg></span><h3>14 мов</h3><p>Вебзастосунок і застосунок для iPhone спілкуються англійською, російською, українською, польською, німецькою, іспанською, французькою, італійською, португальською, нідерландською, турецькою, арабською та китайською.</p></li><li class="card"><span class="tile tile-indigo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5"/></svg></span><h3>Відкритий код, власний сервер</h3><p>Ліцензія MIT, безкоштовно. Хаб працює на вашому власному сервері з Docker, і дані вашої сім’ї залишаються там.</p></li></ul>
+  </div>
+</section>
+<section id="modules" aria-labelledby="modules-title">
+  <div class="wrap">
+    <h2 id="modules-title">Сервіси, які можна додати</h2>
+    <p class="sub">Сервіс — це модуль: контейнер, зібраний із Git-репозиторію. Встановіть його на сторінці «Адміністрування» вашого хаба, увімкніть для своєї сім’ї та підключіть до асистента.</p>
+    <ul class="grid mods"><li class="card mod"><img class="mod-icon" src="../assets/modules/reminders.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/reminders">Нагадування</a></h3><p>Нагадування, які дзвонять на iPhone і Apple Watch, як виклик: для вас або спільні для сім’ї, з вкладкою «Нагадування» в застосунку й у вебі.</p><span class="src" aria-hidden="true">Вихідний код <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><img class="mod-icon" src="../assets/modules/telegram.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/telegram">Telegram</a></h3><p>Ваш особистий акаунт Telegram у вашому асистенті: читати, шукати й надсилати. Кожен підключає свій, і нічого не надсилається без його «так».</p><span class="src" aria-hidden="true">Вихідний код <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><span class="mod-icon tile tile-indigo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg></span><h3><a class="stretch" href="https://github.com/devXpro/monobank">monobank</a></h3><p>Баланс однієї картки monobank для сім’ї, лише читання, у перерахунку на злоті.</p><span class="src" aria-hidden="true">Вихідний код <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><img class="mod-icon" src="../assets/modules/vault.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/vault">Vault</a></h3><p>Дозволяє асистентові входити на сайти за вас, жодного разу не бачачи пароля. Кожен вхід ви підтверджуєте на iPhone через Face ID.</p><span class="src" aria-hidden="true">Вихідний код <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><img class="mod-icon" src="../assets/modules/hello.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/family-hub/tree/main/examples/hello">Hello</a></h3><p>Невеликий приклад модуля: з інструментами, вкладкою, формою та сповіщеннями. Скопіюйте його, щоб почати власний.</p><span class="src" aria-hidden="true">Вихідний код <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod own"><span class="mod-icon tile tile-gray"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span><h3><a class="stretch" href="https://github.com/devXpro/family-hub/blob/main/docs/CONTRACT.md">Напишіть власний</a></h3><p>Модуль — це MCP-сервер у контейнері з невеликим маніфестом. Хаб бере на себе вхід, згоду та пісочницю, а ваш модуль виконує роботу.</p><span class="src" aria-hidden="true">Читати контракт модуля <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li></ul>
+  </div>
+</section>
+<section id="run" aria-labelledby="run-title">
+  <div class="wrap">
+    <h2 id="run-title">Розгорніть власний хаб</h2>
+    <p class="sub">Хаб — це один стек Docker Compose в одній теці: його можна зберегти в резервну копію й перенести на інший сервер одним архівом.</p>
+    <div class="split">
+      <div class="card">
+        <h3>Що знадобиться</h3>
+        <ul class="checks"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Linux-сервер приблизно з 4 ГБ оперативної пам’яті.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Docker 28.0.2 або новіший із плагіном Compose.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Домен: у Cloudflare (стек запускає тунель, тож відкривати порти не потрібно) або за вашим власним HTTPS-зворотним проксі.</span></li></ul>
+      </div>
+      <div class="card">
+        <h3>Встановлення однією командою <span class="pill">Незабаром</span></h3>
+        <pre class="cmd is-soon" dir="ltr"><code>curl -fsSL https://familyhub.devxpro.net/install.sh | sudo bash</code></pre>
+        <p class="note">Виконайте її на сервері від імені root.</p>
+        <h3 class="today">Сьогодні</h3>
+        <p>Склонуйте останній реліз і запустіть його інсталятор. <a href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Посібник зі встановлення</a> проведе вас усіма кроками: від першого ключа допуску до резервних копій і оновлень.</p>
+        <a class="btn btn-tinted" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Відкрити посібник зі встановлення</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="try" aria-labelledby="try-title">
+  <div class="wrap">
+    <h2 id="try-title">Спробувати</h2>
+    <p class="sub">Роззирніться, перш ніж щось налаштовувати.</p>
+    <div class="split">
+      <div class="card try">
+        <span class="tile tile-blue"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5S9.7 5.9 12 3.5z"/></svg></span>
+        <h3>Вебдемо</h3>
+        <p>Вебзастосунок хаба зі зразковою сім’єю просто у вашому браузері. Усе несправжнє, і нічого не зберігається.</p>
+        <a class="btn btn-filled" href="../demo/">Відкрити вебдемо</a>
+      </div>
+      <div class="card try">
+        <span class="tile tile-indigo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
+        <h3>У застосунку для iPhone</h3>
+        <p>Встановіть Family Hub AI і торкніться <strong>Спробувати демо</strong> на першому екрані: зразкова сім’я, усі екрани, хаб не потрібен.</p>
+        <p class="soon-pill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span>Незабаром в App Store</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <h2 id="faq-title">Запитання</h2>
+    <div class="faq"><details><summary><span>Хто бачить мої дані?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary><p>Ваш хаб працює на сервері, який контролюєте ви або той, кому ви довіряєте, і кожен сервіс зберігає свої дані там-таки. Сім’ї на одному хабі не бачать даних одна одної, а в адміністратора хаба для цього немає ні екрана, ні API. Як і на будь-якому сервері, той, у кого є root, може прочитати все, тому розгортайте свій хаб або користуйтеся хабом того, кому довіряєте. Розробник застосунку не бачить нічого. Коли ви підключаєте сервіс до ChatGPT або Claude, відповіді сервісу йдуть цьому асистентові й підпадають під його власну політику конфіденційності.</p></details><details><summary><span>Що бачить push-релей?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary><p>Apple доставляє сповіщення в застосунок лише за ключем його розробника, тому хаби надсилають їх через релей розробника за адресою <code>push.devxpro.net</code>. Кожен хаб запечатує кожне сповіщення ключем, який є лише у вашого пристрою. Релей і Apple бачать токен пристрою, адресу й ключ хаба, час і запечатані байти, але ніколи не бачать ні тексту, ні сервісу, ні вашого імені. Релей нічого не пише на диск і веде журнал лише з коротких гешів. Хаб також може вимкнути сповіщення. Подробиці: <a href="https://github.com/devXpro/family-hub/blob/main/docs/PUSH.md">docs/PUSH.md</a>.</p></details><details><summary><span>Чи є застосунок для Android?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary><p>Ні. Вебзастосунок працює в будь-якому сучасному браузері, зокрема на Android, з ключами допуску, а ChatGPT і Claude підключаються до вашого хаба однаково з будь-якого пристрою. Для сповіщень і дзвінків-нагадувань потрібен застосунок для iPhone.</p></details><details><summary><span>Скільки це коштує?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary><p>Нічого: Family Hub безкоштовний і має відкритий код за ліцензією MIT. Ви платите лише за сервер і домен. Чи можна додавати конектори в ChatGPT або Claude, залежить від вашого тарифу там.</p></details><details><summary><span>Як зробити резервну копію хаба?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary><p>Усе, що зберігає хаб, лежить в одній теці. Ненадовго зупиніть стек, заархівуйте теку й зашифруйте копію, яка залишає сервер. Той самий архів переносить хаб на інший сервер. Дивіться <a href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md#backup">розділ про резервні копії в посібнику зі встановлення</a>.</p></details><details><summary><span>Чи можу я написати власний модуль?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary><p>Так. Модуль — це MCP-сервер у контейнері з маніфестом, зібраний із Git-репозиторію. Прочитайте <a href="https://github.com/devXpro/family-hub/blob/main/docs/CONTRACT.md">контракт</a>, скопіюйте <a href="https://github.com/devXpro/family-hub/tree/main/examples/hello">приклад hello</a>, перевірте його за допомогою <code>hubctl</code> і встановіть на сторінці «Адміністрування» вашого хаба.</p></details></div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav aria-label="Family Hub">
+      <a href="https://github.com/devXpro/family-hub">GitHub</a>
+      <a href="../privacy/">Конфіденційність</a>
+      <a href="../uk/support/">Підтримка</a>
+      <a href="https://github.com/devXpro/family-hub/blob/main/LICENSE">Ліцензія</a>
+    </nav>
+    <p>© 2026 Учасники Family Hub. Поширюється за ліцензією MIT.</p>
+    <p class="fine">Apple, iPhone, Apple Watch, Face ID і App Store є торговельними марками Apple Inc. ChatGPT, Claude, Telegram і monobank є торговельними марками їхніх власників; Family Hub не пов’язаний із ними.</p>
+  </div>
+</footer>
+</body>
+</html>

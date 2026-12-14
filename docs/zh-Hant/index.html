@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Family Hub：專屬於你家庭的 AI 助理中樞</title>
+<meta name="description" content="Family Hub 將你的家庭使用的服務連接到 ChatGPT 和 Claude，讓每個人以通行密鑰登入，並把每個家庭的資料保存在你自己的伺服器上。開放原始碼、自行代管，並提供適用於 iPhone 和 Apple Watch 的 App。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://familyhub.devxpro.net/zh-Hant/">
+<link rel="alternate" hreflang="en" href="https://familyhub.devxpro.net/">
+<link rel="alternate" hreflang="ru" href="https://familyhub.devxpro.net/ru/">
+<link rel="alternate" hreflang="uk" href="https://familyhub.devxpro.net/uk/">
+<link rel="alternate" hreflang="pl" href="https://familyhub.devxpro.net/pl/">
+<link rel="alternate" hreflang="de" href="https://familyhub.devxpro.net/de/">
+<link rel="alternate" hreflang="es" href="https://familyhub.devxpro.net/es/">
+<link rel="alternate" hreflang="fr" href="https://familyhub.devxpro.net/fr/">
+<link rel="alternate" hreflang="it" href="https://familyhub.devxpro.net/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://familyhub.devxpro.net/pt-BR/">
+<link rel="alternate" hreflang="nl" href="https://familyhub.devxpro.net/nl/">
+<link rel="alternate" hreflang="tr" href="https://familyhub.devxpro.net/tr/">
+<link rel="alternate" hreflang="ar" href="https://familyhub.devxpro.net/ar/">
+<link rel="alternate" hreflang="zh-Hans" href="https://familyhub.devxpro.net/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://familyhub.devxpro.net/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://familyhub.devxpro.net/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Family Hub">
+<meta property="og:title" content="Family Hub：專屬於你家庭的 AI 助理中樞">
+<meta property="og:description" content="Family Hub 將你的家庭使用的服務連接到 ChatGPT 和 Claude，讓每個人以通行密鑰登入，並把每個家庭的資料保存在你自己的伺服器上。開放原始碼、自行代管，並提供適用於 iPhone 和 Apple Watch 的 App。">
+<meta property="og:url" content="https://familyhub.devxpro.net/zh-Hant/">
+<meta property="og:image" content="https://familyhub.devxpro.net/assets/icon-512.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Family Hub", "applicationCategory": "LifestyleApplication", "operatingSystem": "Linux, iOS, watchOS", "description": "Family Hub 將你的家庭使用的服務連接到 ChatGPT 和 Claude，讓每個人以通行密鑰登入，並把每個家庭的資料保存在你自己的伺服器上。開放原始碼、自行代管，並提供適用於 iPhone 和 Apple Watch 的 App。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://opensource.org/licenses/MIT", "url": "https://familyhub.devxpro.net/zh-Hant/", "image": "https://familyhub.devxpro.net/assets/icon-512.jpg", "inLanguage": "zh-Hant"}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="../zh-Hant/" aria-label="Family Hub 首頁"><img src="../assets/icon-64.png" alt="" width="32" height="32"><span>Family Hub</span></a>
+    <nav class="sections" aria-label="章節"><ul><li><a href="#how">運作方式</a></li><li><a href="#features">特色</a></li><li><a href="#modules">服務</a></li><li><a href="#run">自行架設</a></li><li><a href="#try">試試看</a></li><li><a href="#faq">常見問題</a></li></ul></nav>
+    <div class="tools">
+      <a class="gh" href="https://github.com/devXpro/family-hub">GitHub</a>
+      <details class="langs"><summary><span class="sr">語言: </span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5S9.7 5.9 12 3.5z"/></svg><span>繁體中文</span></summary><ul><li><a href="../" lang="en" hreflang="en">English</a></li><li><a href="../ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="../uk/" lang="uk" hreflang="uk">Українська</a></li><li><a href="../pl/" lang="pl" hreflang="pl">Polski</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../it/" lang="it" hreflang="it">Italiano</a></li><li><a href="../pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="../tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="../ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="../zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="../zh-Hant/" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a></li></ul></details>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="halo"><img class="app-icon" src="../assets/icon-256.webp" alt="" width="128" height="128"></div>
+    <p class="eyebrow">開放原始碼 · 自行代管 · 免費</p>
+    <h1 id="hero-title">專屬於你家庭的 AI 助理中樞</h1>
+    <p class="lead">Family Hub 將你的家庭使用的服務連接到 ChatGPT 和 Claude，讓每個人以通行密鑰登入，並把每個家庭的資料保存在你自己的伺服器上。並提供適用於 iPhone 和 Apple Watch 的原生 App。</p>
+    <div class="ctas">
+      <a class="btn btn-filled" href="../demo/">試用示範</a>
+      <a class="btn btn-tinted" href="#run">架設你自己的中樞</a>
+    </div>
+    <p class="soon-pill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span>即將登陸 App Store</span></p>
+  </div>
+  <div class="stage" role="group" aria-label="網頁版和 iPhone 上的 Family Hub">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/shots/web-list-dark.webp"><img src="../assets/shots/web-list.webp" class="web" alt="網頁版 App：提醒事項分頁，分為今天、即將到來和稍後的幾列，每列都有時間和相關的人。" width="1440" height="900" fetchpriority="high"></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/shots/app-list-dark.webp"><img src="../assets/shots/app-list.webp" class="phone" alt="iPhone App：同一個提醒事項分頁，其中有一則在 21:15 提醒 Bella 的來電提醒。" width="600" height="1305"></picture>
+  </div>
+</section>
+<section class="screens" aria-labelledby="screens-title">
+  <div class="wrap">
+    <h2 id="screens-title">螢幕截圖</h2>
+  </div>
+  <div class="gallery" role="region" tabindex="0" aria-label="螢幕截圖"><ul><li><img src="../assets/gallery/zh-Hant/01.webp" alt="打理家庭生活 用語音或文字" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/zh-Hant/02.webp" alt="說一聲，iPhone 來電提醒你" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/zh-Hant/03.webp" alt="關於你的家庭，儘管問" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/zh-Hant/04.webp" alt="學校動態，一目了然" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/zh-Hant/05.webp" alt="缺少某項服務？一個提示詞就能做出來" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/zh-Hant/06.webp" alt="升級你的 ChatGPT 或 Claude" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/zh-Hant/07.webp" alt="由你決定 誰能用什麼" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/zh-Hant/08.webp" alt="只有你的 iPhone 能讀取通知" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/zh-Hant/09.webp" alt="登入只需 Face ID" width="660" height="1434" loading="lazy"></li><li><img src="../assets/gallery/zh-Hant/10.webp" alt="淺色或深色，隨你喜歡" width="660" height="1434" loading="lazy"></li></ul></div>
+</section>
+<section id="how" class="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <h2 id="how-title">運作方式</h2>
+    <p class="sub">你的助理和 App 都與同一個中樞對話。中樞負責登入、徵求同意，並把每次呼叫轉交給對應的服務，而每項服務都在自己的沙箱中執行。</p>
+    <figure class="flow" aria-label="示意圖：App、ChatGPT、Claude 和瀏覽器連接到你的中樞，中樞再把已簽署的呼叫轉發給各自在沙箱中執行的服務。">
+      <div class="col">
+        <p class="col-title">你和你的家人</p>
+        <ul class="nodes">
+          <li class="node"><span class="tile tile-blue"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span><span><strong>Family Hub App</strong><small>iPhone 和 Apple Watch</small></span></li>
+          <li class="node"><span class="tile tile-green"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4.5" y="8" width="15" height="11" rx="3"/><path d="M12 8V4.5M10 4.5h4"/><circle cx="9.5" cy="13.2" r="1.1" fill="currentColor" stroke="none"/><circle cx="14.5" cy="13.2" r="1.1" fill="currentColor" stroke="none"/></svg></span><span><strong>ChatGPT</strong></span></li>
+          <li class="node"><span class="tile tile-orange"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 3.5l1.7 5 5 1.7-5 1.7-1.7 5-1.7-5-5-1.7 5-1.7z"/><path d="M18 14.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span><span><strong>Claude</strong></span></li>
+          <li class="node"><span class="tile tile-gray"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5S9.7 5.9 12 3.5z"/></svg></span><span><strong>網頁瀏覽器</strong><small>任何裝置</small></span></li>
+        </ul>
+      </div>
+      <div class="link"><span class="line" aria-hidden="true"></span><span class="link-label">每項服務一個連接器</span></div>
+      <div class="hub">
+        <img src="../assets/icon-256.webp" alt="" width="72" height="72">
+        <p class="hub-title">你的中樞</p>
+        <p class="hub-sub">在你的伺服器上</p>
+        <ul class="points"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>通行密鑰</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>同意</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>每項服務一個連接器</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>每個家庭互相獨立</li></ul>
+      </div>
+      <div class="link"><span class="line" aria-hidden="true"></span><span class="link-label">已簽署的呼叫</span></div>
+      <div class="col">
+        <p class="col-title">服務 <small>各自在獨立的沙箱中</small></p>
+        <ul class="nodes">
+          <li class="node"><img class="tile" src="../assets/modules/reminders.png" alt="" width="40" height="40"><span><strong>提醒事項</strong></span></li>
+          <li class="node"><img class="tile" src="../assets/modules/telegram.png" alt="" width="40" height="40"><span><strong>Telegram</strong></span></li>
+          <li class="node"><img class="tile" src="../assets/modules/vault.png" alt="" width="40" height="40"><span><strong>Vault</strong></span></li>
+          <li class="node"><span class="tile tile-gray"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span><span><strong>你自己的模組</strong></span></li>
+        </ul>
+      </div>
+    </figure>
+    <ol class="steps"><li><span class="num" aria-hidden="true">1</span><h3>安裝中樞</h3><p>在你的伺服器上執行一個 Docker Compose 堆疊。打開第一個登入連結，建立你的通行密鑰。</p></li><li><span class="num" aria-hidden="true">2</span><h3>新增服務</h3><p>從你允許的 Git 儲存庫安裝模組。每個模組都在鎖定的容器中執行，並擁有自己的網路。</p></li><li><span class="num" aria-hidden="true">3</span><h3>邀請你的家人</h3><p>每個人以自己的通行密鑰登入，然後把服務連接到 ChatGPT 或 Claude，或者直接在 App 中使用。</p></li></ol>
+  </div>
+</section>
+<section id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <h2 id="features-title">為家庭而做</h2>
+    <ul class="grid features"><li class="card"><span class="tile tile-blue"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="15.5" r="3.8"/><path d="M10.8 12.7 19 4.5M16 7.5l2.5 2.5M13.8 9.7l2 2"/></svg></span><h3>通行密鑰，不需密碼</h3><p>每個人都以通行密鑰登入：Face ID、Touch ID 或安全密鑰。沒有會被盜或被忘記的密碼，高風險操作還會再次要求使用通行密鑰。</p></li><li class="card"><span class="tile tile-green"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3"/><path d="M3.5 19.5c.6-3.3 2.8-5.2 5.5-5.2s4.9 1.9 5.5 5.2"/><circle cx="17" cy="9.5" r="2.3"/><path d="M15.6 14.4c2.5-.4 4.4 1.2 4.9 4.3"/></svg></span><h3>每個家庭只能看到自己的內容</h3><p>一個中樞可以服務多個家庭。每個家庭只能看到自己的成員和資料，中樞管理員也沒有任何畫面或 API 可以查看其他家庭的資料。</p></li><li class="card"><span class="tile tile-purple"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><h3>每項服務一個連接器</h3><p>每項服務都有自己專屬於 ChatGPT 或 Claude 的位址。你在同意畫面核准每一個連線，並可隨時撤銷。</p></li><li class="card"><span class="tile tile-pink"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></span><h3>原生 iPhone App</h3><p>服務分頁、通知，以及在 iPhone 和 Apple Watch 上像電話一樣響鈴的提醒。通知經過加密封裝，只有你的裝置才能讀取。</p></li><li class="card"><span class="tile tile-teal"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5S9.7 5.9 12 3.5z"/></svg></span><h3>14 種語言</h3><p>網頁版和 iPhone App 支援英文、俄文、烏克蘭文、波蘭文、德文、西班牙文、法文、義大利文、葡萄牙文、荷蘭文、土耳其文、阿拉伯文和中文。</p></li><li class="card"><span class="tile tile-indigo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5"/></svg></span><h3>開放原始碼，自行代管</h3><p>採用 MIT 授權，免費。中樞使用 Docker 執行在你自己的伺服器上，你家庭的資料也保存在那裡。</p></li></ul>
+  </div>
+</section>
+<section id="modules" aria-labelledby="modules-title">
+  <div class="wrap">
+    <h2 id="modules-title">可新增的服務</h2>
+    <p class="sub">服務就是一個模組：由 Git 儲存庫建置的容器。在你的中樞的「管理」頁面安裝它，為你的家庭啟用，並連接到你的助理。</p>
+    <ul class="grid mods"><li class="card mod"><img class="mod-icon" src="../assets/modules/reminders.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/reminders">提醒事項</a></h3><p>像來電一樣讓 iPhone 和 Apple Watch 響鈴的提醒，可以只給你自己，也可以與家人共享，在 App 和網頁上都有「提醒事項」分頁。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><img class="mod-icon" src="../assets/modules/telegram.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/telegram">Telegram</a></h3><p>把你自己的 Telegram 帳號帶進助理：閱讀、搜尋和傳送。每個人連接自己的帳號，未經本人同意不會傳送任何內容。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><span class="mod-icon tile tile-indigo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg></span><h3><a class="stretch" href="https://github.com/devXpro/monobank">monobank</a></h3><p>家庭一張 monobank 卡的餘額，唯讀，並換算為茲羅提。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><img class="mod-icon" src="../assets/modules/vault.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/vault">Vault</a></h3><p>讓助理代你登入網站，卻始終看不到密碼。每次登入都由你在 iPhone 上以 Face ID 核准。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><img class="mod-icon" src="../assets/modules/hello.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/family-hub/tree/main/examples/hello">Hello</a></h3><p>小巧的範例模組，包含工具、一個分頁、一個表單和通知。複製它，開始寫你自己的模組。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod own"><span class="mod-icon tile tile-gray"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span><h3><a class="stretch" href="https://github.com/devXpro/family-hub/blob/main/docs/CONTRACT.md">編寫你自己的模組</a></h3><p>模組是容器中的一個 MCP 伺服器，附帶一個小型資訊清單檔。中樞負責登入、同意和沙箱，你的模組負責做事。</p><span class="src" aria-hidden="true">閱讀模組規範 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li></ul>
+  </div>
+</section>
+<section id="run" aria-labelledby="run-title">
+  <div class="wrap">
+    <h2 id="run-title">架設你自己的中樞</h2>
+    <p class="sub">中樞是一個資料夾裡的一個 Docker Compose 堆疊，你可以備份它，並用一個壓縮檔把它遷移到另一台伺服器。</p>
+    <div class="split">
+      <div class="card">
+        <h3>你需要準備</h3>
+        <ul class="checks"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>一台約 4 GB 記憶體的 Linux 伺服器。</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Docker 28.0.2 或更新版本，並安裝 Compose 外掛程式。</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>一個網域：託管在 Cloudflare（堆疊會執行通道，因此無需開放任何連接埠），或位於你自己的 HTTPS 反向代理之後。</span></li></ul>
+      </div>
+      <div class="card">
+        <h3>一個指令安裝 <span class="pill">即將推出</span></h3>
+        <pre class="cmd is-soon" dir="ltr"><code>curl -fsSL https://familyhub.devxpro.net/install.sh | sudo bash</code></pre>
+        <p class="note">在你的伺服器上以 root 身分執行。</p>
+        <h3 class="today">目前</h3>
+        <p>複製最新版本並執行其安裝程式。<a href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">安裝指南</a>會一步步帶你完成，從第一個通行密鑰到備份和升級。</p>
+        <a class="btn btn-tinted" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">打開安裝指南</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="try" aria-labelledby="try-title">
+  <div class="wrap">
+    <h2 id="try-title">試試看</h2>
+    <p class="sub">在設定任何東西之前，先看看。</p>
+    <div class="split">
+      <div class="card try">
+        <span class="tile tile-blue"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5S9.7 5.9 12 3.5z"/></svg></span>
+        <h3>網頁示範</h3>
+        <p>中樞的網頁版 App，附帶一個範例家庭，直接在瀏覽器中開啟。一切都是虛擬的，也不會儲存任何內容。</p>
+        <a class="btn btn-filled" href="../demo/">打開網頁示範</a>
+      </div>
+      <div class="card try">
+        <span class="tile tile-indigo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
+        <h3>在 iPhone App 中</h3>
+        <p>取得 Family Hub AI，並在第一個畫面點一下<strong>試用示範</strong>：一個範例家庭，所有畫面，不需要中樞。</p>
+        <p class="soon-pill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span>即將登陸 App Store</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <h2 id="faq-title">常見問題</h2>
+    <div class="faq"><details><summary><span>誰能看到我的資料？</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary><p>你的中樞執行在由你或你信任的人控制的伺服器上，每項服務的資料都保存在那裡。同一個中樞上的家庭看不到彼此的資料，中樞管理員也沒有任何畫面或 API 可以查看。與任何伺服器一樣，擁有其 root 權限的人可以讀取一切，所以請自己執行中樞，或使用由你信任的人執行的中樞。App 的開發者看不到其中任何內容。當你把服務連接到 ChatGPT 或 Claude 時，服務的回答會傳送給該助理，並適用該助理自己的隱私權政策。</p></details><details><summary><span>推播中繼能看到什麼？</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary><p>Apple 只接受來自 App 開發者金鑰的通知投遞，所以中樞透過開發者位於 <code>push.devxpro.net</code> 的中繼傳送通知。每個中樞都會用只有你的裝置才擁有的密鑰封裝每一則通知。中繼和 Apple 能看到的是裝置權杖、中樞的位址和密鑰、時間以及已封裝的位元組：絕不包括文字、服務或你的姓名。中繼不向磁碟寫入任何內容，只記錄簡短的雜湊值。中樞也可以關閉通知。詳情：<a href="https://github.com/devXpro/family-hub/blob/main/docs/PUSH.md">docs/PUSH.md</a>。</p></details><details><summary><span>有 Android App 嗎？</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary><p>沒有。網頁版 App 可在任何現代瀏覽器中使用，包括 Android，並支援通行密鑰；ChatGPT 和 Claude 在任何裝置上都以同樣的方式連接你的中樞。通知和提醒來電需要 iPhone App。</p></details><details><summary><span>費用是多少？</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary><p>免費：Family Hub 依據 MIT 授權條款開放原始碼且免費。你只需為伺服器和網域付費。能否在 ChatGPT 或 Claude 中新增連接器，取決於你在那裡的方案。</p></details><details><summary><span>如何備份我的中樞？</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary><p>中樞保存的所有內容都在一個資料夾裡。讓堆疊短暫停止，壓縮該資料夾，並對離開伺服器的副本加密。同一個壓縮檔也可以把中樞遷移到另一台伺服器。請參閱<a href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md#backup">安裝指南中的「備份」</a>。</p></details><details><summary><span>我可以編寫自己的模組嗎？</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9.5l6 6 6-6"/></svg></summary><p>可以。模組是容器中的一個 MCP 伺服器，附帶資訊清單檔，由 Git 儲存庫建置。閱讀<a href="https://github.com/devXpro/family-hub/blob/main/docs/CONTRACT.md">規範</a>，複製 <a href="https://github.com/devXpro/family-hub/tree/main/examples/hello">hello 範例</a>，用 <code>hubctl</code> 檢查，然後在你的中樞的「管理」頁面安裝。</p></details></div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav aria-label="Family Hub">
+      <a href="https://github.com/devXpro/family-hub">GitHub</a>
+      <a href="../privacy/">隱私權</a>
+      <a href="../zh-Hant/support/">支援</a>
+      <a href="https://github.com/devXpro/family-hub/blob/main/LICENSE">授權</a>
+    </nav>
+    <p>© 2026 Family Hub 貢獻者。依據 MIT 授權條款發布。</p>
+    <p class="fine">Apple、iPhone、Apple Watch、Face ID 和 App Store 是 Apple Inc. 的商標。ChatGPT、Claude、Telegram 和 monobank 是其各自擁有者的商標；Family Hub 與它們沒有任何關聯。</p>
+  </div>
+</footer>
+</body>
+</html>

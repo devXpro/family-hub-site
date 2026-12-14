@@ -1,0 +1,1 @@
+function e(e,t){return(e?.confirms??[]).filter(e=>new Date(e.expires_at).getTime()>t)}var t=e=>e.web&&e.requires===`any`;export{e as n,t};

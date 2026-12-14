@@ -1,0 +1,4 @@
+github.com/devXpro/reminders@main # Reminders
+github.com/devXpro/telegram@main # Telegram
+github.com/devXpro/monobank@main # monobank
+github.com/devXpro/vault@main # Vault
