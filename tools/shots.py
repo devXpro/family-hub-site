@@ -115,6 +115,9 @@ CHECKS = r"""() => {
     if (!t.textContent.trim() || !p || hidden(p)) continue;
     const box = p.closest(BOX);
     if (!box || !shown(box)) continue;
+    let scroller = false;  // text inside a box of its own that scrolls or clips it (the install command) is fine
+    for (let e = p; e && e !== box; e = e.parentElement) if (getComputedStyle(e).overflowX !== 'visible') scroller = true;
+    if (scroller) continue;
     const br = box.getBoundingClientRect(), cs = getComputedStyle(box);
     const left = br.left + parseFloat(cs.borderLeftWidth) + parseFloat(cs.paddingLeft) - 1.5;
     const right = br.right - parseFloat(cs.borderRightWidth) - parseFloat(cs.paddingRight) + 1.5;
