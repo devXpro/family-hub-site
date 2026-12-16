@@ -214,8 +214,10 @@ class Site:
             f'{" aria-current=\"page\"" if c == code else ""}>{esc(self.texts[c]["langName"])}</a></li>'
             for c, *_ in self.langs
         )
-        return (f'<details class="langs"><summary><span class="sr">{esc(t["common"]["language"])}: </span>'
-                f'{icon("globe")}<span>{esc(t["langShort"])}</span></summary><ul>{items}</ul></details>')
+        # A popover: it closes on Esc and on a tap outside without any script (site.css has the fallback)
+        return (f'<div class="langs"><button class="langs-btn" type="button" popovertarget="langs">'
+                f'<span class="sr">{esc(t["common"]["language"])}: </span>{icon("globe")}<span>{esc(t["langShort"])}</span>'
+                f'</button><ul class="langs-menu" id="langs" popover>{items}</ul></div>')
 
     def footer(self, t: dict, code: str, root: str) -> str:
         c = t["common"]
@@ -475,7 +477,7 @@ class Site:
 </section>"""
 
         faq = self.faq_section("faq", q["title"], q["items"], links)
-        main = f'<main id="main">\n{hero}\n{screens}\n{how}\n{features}\n{modules}\n{run}\n{try_it}\n{faq}\n</main>'
+        main = f'<main id="main" tabindex="-1">\n{hero}\n{screens}\n{how}\n{features}\n{modules}\n{run}\n{try_it}\n{faq}\n</main>'
         body = self.header(t, code, root, "landing", True) + "\n" + main + "\n" + self.footer(t, code, root)
         free = {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
         graph = [{
@@ -522,7 +524,7 @@ class Site:
         root = "../../" if code != "en" else "../"
         links = self.links(root, code)
         s = t["support"]
-        main = f"""<main id="main" class="doc">
+        main = f"""<main id="main" tabindex="-1" class="doc">
 <section class="page-head">
   <div class="wrap narrow">
     <h1>{esc(s["title"])}</h1>
@@ -560,7 +562,7 @@ class Site:
             parts += [f"<p>{md(x, links)}</p>" for x in sec.get("p", [])]
             if sec.get("ul"):
                 parts.append("<ul>" + "".join(f"<li>{md(x, links)}</li>" for x in sec["ul"]) + "</ul>")
-        main = f"""<main id="main" class="doc">
+        main = f"""<main id="main" tabindex="-1" class="doc">
 <section class="page-head">
   <div class="wrap narrow">
     <h1>{esc(p["title"])}</h1>
@@ -591,7 +593,7 @@ class Site:
             f'<span>{md(self.texts[c]["notFound"]["line"], {"home": root + lang_path(c)})}</span></li>'
             for c, _, rtl in self.langs if c != "en"
         )
-        main = f"""<main id="main" class="doc">
+        main = f"""<main id="main" tabindex="-1" class="doc">
 <section class="page-head">
   <div class="wrap narrow">
     <p class="eyebrow">404</p>
