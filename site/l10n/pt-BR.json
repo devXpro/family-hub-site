@@ -3,7 +3,7 @@
   "langShort": "Português",
   "meta": {
     "title": "Family Hub: o hub da sua família para assistentes de IA",
-    "description": "O Family Hub conecta os serviços que sua família usa ao ChatGPT e ao Claude, entra com uma chave‑senha e guarda os dados de cada família no seu próprio servidor. Código aberto, auto-hospedado, com um app para iPhone e Apple Watch.",
+    "description": "O Family Hub conecta os serviços da sua família ao ChatGPT e ao Claude, com chaves de acesso e os dados no seu servidor. Código aberto, app para iPhone.",
     "supportTitle": "Suporte · Family Hub",
     "supportDescription": "Ajuda com o Family Hub e o app Family Hub AI: dúvidas, relatos de bugs e relatos de segurança."
   },
@@ -11,7 +11,7 @@
     "skip": "Ir para o conteúdo",
     "language": "Idioma",
     "github": "GitHub",
-    "privacy": "Privacidade",
+    "privacy": "Privacidade (em inglês)",
     "support": "Suporte",
     "license": "Licença",
     "home": "Página inicial do Family Hub",
@@ -32,7 +32,7 @@
   "hero": {
     "eyebrow": "Código aberto · Auto-hospedado · Grátis",
     "title": "O hub da sua família para assistentes de IA",
-    "lead": "O Family Hub conecta os serviços que sua família usa ao ChatGPT e ao Claude, entra com uma chave‑senha e guarda os dados de cada família no seu próprio servidor. Com um app nativo para iPhone e Apple Watch.",
+    "lead": "O Family Hub conecta os serviços que sua família usa ao ChatGPT e ao Claude, entra com uma chave de acesso e guarda os dados de cada família no seu próprio servidor. Com um app nativo para iPhone e Apple Watch.",
     "ctaDemo": "Experimentar a demo",
     "ctaRun": "Monte o seu hub",
     "appLine": "O **Family Hub AI** para iPhone e Apple Watch se conecta ao hub da sua família, e a demo integrada funciona mesmo sem hub.",
@@ -70,7 +70,7 @@
     "hub": "Seu hub",
     "hubSub": "no seu servidor",
     "hubPoints": [
-      "Chaves‑senha",
+      "Chaves de acesso",
       "Consentimento",
       "Cada família separada"
     ],
@@ -81,7 +81,7 @@
     "steps": [
       [
         "Instale o hub",
-        "Uma única stack do Docker Compose no seu servidor. Abra o primeiro link de login e crie sua chave‑senha."
+        "Uma única stack do Docker Compose no seu servidor. Abra o primeiro link de login e crie sua chave de acesso."
       ],
       [
         "Adicione serviços",
@@ -89,7 +89,7 @@
       ],
       [
         "Convide sua família",
-        "Cada pessoa entra com a própria chave‑senha e depois conecta os serviços ao ChatGPT ou ao Claude, ou os usa no app."
+        "Cada pessoa entra com a própria chave de acesso e depois conecta os serviços ao ChatGPT ou ao Claude, ou os usa no app."
       ]
     ]
   },
@@ -97,8 +97,8 @@
     "title": "Feito para famílias",
     "items": [
       [
-        "Chaves‑senha, sem senhas",
-        "Todos entram com uma chave‑senha: Face ID, Touch ID ou uma chave de segurança. Não há senha para roubar nem para esquecer, e as ações de risco pedem a chave‑senha de novo."
+        "Chaves de acesso, sem senhas",
+        "Todos entram com uma chave de acesso: Face ID, Touch ID ou uma chave de segurança. Não há senha para roubar nem para esquecer, e as ações de risco pedem a chave de acesso de novo."
       ],
       [
         "Cada família vê só o que é seu",
@@ -114,7 +114,7 @@
       ],
       [
         "14 idiomas",
-        "O app web e o app para iPhone falam inglês, russo, ucraniano, polonês, alemão, espanhol, francês, italiano, português, holandês, turco, árabe e chinês."
+        "O app web e o app para iPhone estão disponíveis em inglês, russo, ucraniano, polonês, alemão, espanhol, francês, italiano, português, holandês, turco, árabe, chinês simplificado e chinês tradicional."
       ],
       [
         "Código aberto, auto-hospedado",
@@ -165,9 +165,9 @@
     "guideTitle": "Instalação",
     "installTitle": "Instale com um único comando",
     "installNote": "Execute no seu servidor como root.",
-    "today": "Clone a versão mais recente e execute o instalador dela. [O guia de instalação](@installDoc) acompanha você, da primeira chave‑senha aos backups e às atualizações.",
+    "today": "Clone a versão mais recente e execute o instalador dela. [O guia de instalação](@installDoc) acompanha você, da primeira chave de acesso aos backups e às atualizações.",
     "manualTitle": "Passo a passo",
-    "manual": "Prefere ver cada passo? Clone a versão mais recente e execute você mesmo o instalador: [o guia de instalação](@installDoc) cobre tudo, da primeira chave‑senha aos backups e às atualizações.",
+    "manual": "Prefere ver cada passo? Clone a versão mais recente e execute você mesmo o instalador: [o guia de instalação](@installDoc) cobre tudo, da primeira chave de acesso aos backups e às atualizações.",
     "todayLink": "Abrir o guia de instalação"
   },
   "try": {
@@ -193,7 +193,7 @@
       ],
       [
         "Existe um app para Android?",
-        "Não. O app web funciona em qualquer navegador moderno, inclusive no Android, com chaves‑senha, e o ChatGPT e o Claude se conectam ao seu hub da mesma forma em qualquer dispositivo. Notificações e chamadas de lembrete exigem o app para iPhone."
+        "Não. O app web funciona em qualquer navegador moderno, inclusive no Android, com chaves de acesso, e o ChatGPT e o Claude se conectam ao seu hub da mesma forma em qualquer dispositivo. Notificações e chamadas de lembrete exigem o app para iPhone."
       ],
       [
         "Quanto custa?",
@@ -213,7 +213,7 @@
     "title": "Suporte",
     "lead": "Ajuda com o Family Hub e o app Family Hub AI.",
     "issuesTitle": "Dúvidas e bugs",
-    "issuesText": "Abra uma issue no GitHub. Diga qual versão do app e do hub você usa e o que fez antes do problema. As issues são públicas: não publique nomes, endereços, links nem outros dados pessoais. Para algo privado, escreva para familyhub@devxpro.net.",
+    "issuesText": "Abra uma issue no GitHub. Diga qual versão do app e do hub você usa e o que fez antes do problema. As issues são públicas: não publique nomes, endereços, links nem outros dados pessoais. Para algo privado, escreva para [familyhub@devxpro.net](@mail).",
     "issuesCta": "Abrir uma issue",
     "securityTitle": "Problemas de segurança",
     "securityText": "Relate vulnerabilidades em particular, pelo relato privado de vulnerabilidades do GitHub, e não como uma issue pública.",
@@ -232,7 +232,7 @@
       ],
       [
         "Perdi o meu celular",
-        "Na página web do seu hub, abra suas chaves‑senha e apague a chave‑senha do celular perdido. Isso desconecta o celular e interrompe as notificações e chamadas dele em até um minuto."
+        "Na página web do seu hub, abra suas chaves de acesso e apague a chave de acesso do celular perdido. Isso desconecta o celular e interrompe as notificações e chamadas dele em até um minuto."
       ],
       [
         "Como excluo a minha conta?",

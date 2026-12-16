@@ -3,7 +3,7 @@
   "langShort": "Polski",
   "meta": {
     "title": "Family Hub: Twój rodzinny hub dla asystentów AI",
-    "description": "Family Hub łączy usługi, z których korzysta Twoja rodzina, z ChatGPT i Claude, loguje wszystkich kluczem i trzyma dane każdej rodziny na Twoim własnym serwerze. Otwarty kod, własny serwer, aplikacja na iPhone’a i Apple Watch.",
+    "description": "Family Hub łączy usługi Twojej rodziny z ChatGPT i Claude, loguje wszystkich kluczem i trzyma dane na Twoim serwerze. Otwarty kod, aplikacja na iPhone’a.",
     "supportTitle": "Pomoc · Family Hub",
     "supportDescription": "Pomoc w sprawie Family Hub i aplikacji Family Hub AI: pytania, zgłoszenia błędów i problemów z bezpieczeństwem."
   },
@@ -11,7 +11,7 @@
     "skip": "Przejdź do treści",
     "language": "Język",
     "github": "GitHub",
-    "privacy": "Prywatność",
+    "privacy": "Prywatność (po angielsku)",
     "support": "Pomoc",
     "license": "Licencja",
     "home": "Family Hub: strona główna",
@@ -114,7 +114,7 @@
       ],
       [
         "14 języków",
-        "Aplikacja webowa i aplikacja na iPhone’a mówią po angielsku, rosyjsku, ukraińsku, polsku, niemiecku, hiszpańsku, francusku, włosku, portugalsku, niderlandzku, turecku, arabsku i chińsku."
+        "Aplikacja webowa i aplikacja na iPhone’a są dostępne w językach: angielskim, rosyjskim, ukraińskim, polskim, niemieckim, hiszpańskim, francuskim, włoskim, portugalskim, niderlandzkim, tureckim, arabskim, chińskim uproszczonym i chińskim tradycyjnym."
       ],
       [
         "Otwarty kod, własny serwer",
@@ -185,7 +185,7 @@
     "items": [
       [
         "Kto widzi moje dane?",
-        "Twój hub działa na serwerze, który kontrolujesz Ty albo ktoś, komu ufasz, a każda usługa trzyma tam swoje dane. Rodziny na jednym hubie nie widzą nawzajem swoich danych, a administrator huba nie ma do tego ani ekranu, ani API. Jak na każdym serwerze, kto ma root, może odczytać wszystko, więc uruchom własny hub albo korzystaj z huba kogoś, komu ufasz. Twórca aplikacji nie widzi niczego. Gdy łączysz usługę z ChatGPT lub Claude, jej odpowiedzi trafiają do tego asystenta i podlegają jego własnej polityce prywatności."
+        "Twój hub działa na serwerze, który kontrolujesz Ty albo ktoś, komu ufasz, a każda usługa trzyma tam swoje dane. Rodziny na jednym hubie nie widzą nawzajem swoich danych, a administrator huba nie ma do tego ani ekranu, ani API. Jak na każdym serwerze, kto ma root, może odczytać wszystko, więc uruchom własny hub albo korzystaj z huba kogoś, komu ufasz. Twórca aplikacji nie ma wglądu w nic z tego. Gdy łączysz usługę z ChatGPT lub Claude, jej odpowiedzi trafiają do tego asystenta i podlegają jego własnej polityce prywatności."
       ],
       [
         "Co widzi przekaźnik powiadomień?",
@@ -197,7 +197,7 @@
       ],
       [
         "Ile to kosztuje?",
-        "Nic: Family Hub jest darmowy i ma otwarty kod na licencji MIT. Płacisz tylko za serwer i domenę. To, czy możesz dodawać konektory w ChatGPT lub Claude, zależy od Twojego planu tam."
+        "Nic: Family Hub jest darmowy i ma otwarty kod na licencji MIT. Płacisz tylko za serwer i domenę. To, czy możesz dodawać konektory w ChatGPT lub Claude, zależy od Twojego planu w tych usługach."
       ],
       [
         "Jak zrobić kopię zapasową huba?",
@@ -213,7 +213,7 @@
     "title": "Pomoc",
     "lead": "Pomoc w sprawie Family Hub i aplikacji Family Hub AI.",
     "issuesTitle": "Pytania i błędy",
-    "issuesText": "Otwórz zgłoszenie (issue) na GitHubie. Napisz, której wersji aplikacji i huba używasz i co działo się przed wystąpieniem problemu. Zgłoszenia są publiczne: nie zamieszczaj imion, adresów, linków ani innych danych osobowych. W sprawach prywatnych pisz na familyhub@devxpro.net.",
+    "issuesText": "Otwórz zgłoszenie (issue) na GitHubie. Napisz, której wersji aplikacji i huba używasz i co działo się przed wystąpieniem problemu. Zgłoszenia są publiczne: nie zamieszczaj imion, adresów, linków ani innych danych osobowych. W sprawach prywatnych pisz na [familyhub@devxpro.net](@mail).",
     "issuesCta": "Otwórz zgłoszenie",
     "securityTitle": "Problemy z bezpieczeństwem",
     "securityText": "Luki w zabezpieczeniach zgłaszaj prywatnie, przez prywatne zgłaszanie luk w GitHubie, a nie jako publiczne zgłoszenie.",

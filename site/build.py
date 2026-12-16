@@ -212,7 +212,7 @@ class Site:
   <div class="wrap">
     <nav aria-label="Family Hub">
       <a href="{self.gh["repo"]}">{esc(c["github"])}</a>
-      <a href="{links["privacy"]}">{esc(c["privacy"])}</a>
+      <a href="{links["privacy"]}"{"" if code == "en" else ' hreflang="en"'}>{esc(c["privacy"])}</a>
       <a href="{links["support"]}">{esc(c["support"])}</a>
       <a href="{self.gh["license"]}">{esc(c["license"])}</a>
     </nav>

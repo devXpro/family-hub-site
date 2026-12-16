@@ -3,7 +3,7 @@
   "langShort": "Italiano",
   "meta": {
     "title": "Family Hub: l’hub della tua famiglia per gli assistenti IA",
-    "description": "Family Hub collega i servizi che usa la tua famiglia a ChatGPT e Claude, fa accedere ognuno con una passkey e tiene i dati di ogni famiglia sul tuo server. Open source, self-hosted, con un’app per iPhone e Apple Watch.",
+    "description": "Family Hub collega i servizi della tua famiglia a ChatGPT e Claude, con accesso tramite passkey e i dati sul tuo server. Open source, con app per iPhone.",
     "supportTitle": "Assistenza · Family Hub",
     "supportDescription": "Aiuto per Family Hub e per l’app Family Hub AI: domande, segnalazioni di bug e segnalazioni di sicurezza."
   },
@@ -11,7 +11,7 @@
     "skip": "Vai al contenuto",
     "language": "Lingua",
     "github": "GitHub",
-    "privacy": "Privacy",
+    "privacy": "Privacy (in inglese)",
     "support": "Assistenza",
     "license": "Licenza",
     "home": "Home di Family Hub",
@@ -114,7 +114,7 @@
       ],
       [
         "14 lingue",
-        "L’app web e l’app per iPhone parlano inglese, russo, ucraino, polacco, tedesco, spagnolo, francese, italiano, portoghese, olandese, turco, arabo e cinese."
+        "L’app web e l’app per iPhone sono disponibili in inglese, russo, ucraino, polacco, tedesco, spagnolo, francese, italiano, portoghese, olandese, turco, arabo, cinese semplificato e cinese tradizionale."
       ],
       [
         "Open source, self-hosted",
@@ -213,7 +213,7 @@
     "title": "Assistenza",
     "lead": "Aiuto per Family Hub e per l’app Family Hub AI.",
     "issuesTitle": "Domande e bug",
-    "issuesText": "Apri una issue su GitHub. Indica quale versione dell’app e dell’hub usi e cosa hai fatto prima del problema. Le issue sono pubbliche: non pubblicare nomi, indirizzi, link o altri dati personali. Per qualsiasi cosa privata, scrivi a familyhub@devxpro.net.",
+    "issuesText": "Apri una issue su GitHub. Indica quale versione dell’app e dell’hub usi e cosa hai fatto prima del problema. Le issue sono pubbliche: non pubblicare nomi, indirizzi, link o altri dati personali. Per qualsiasi cosa privata, scrivi a [familyhub@devxpro.net](@mail).",
     "issuesCta": "Apri una issue",
     "securityTitle": "Problemi di sicurezza",
     "securityText": "Segnala le vulnerabilità in privato, tramite la segnalazione privata delle vulnerabilità di GitHub, non come issue pubblica.",

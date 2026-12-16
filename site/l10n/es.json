@@ -2,8 +2,8 @@
   "langName": "Español",
   "langShort": "Español",
   "meta": {
-    "title": "Family Hub: el hub propio de tu familia para asistentes de IA",
-    "description": "Family Hub conecta los servicios que usa tu familia con ChatGPT y Claude, inicia sesión con una llave de acceso y guarda los datos de cada familia en tu propio servidor. Código abierto, autoalojado, con una app para iPhone y Apple Watch.",
+    "title": "Family Hub: el hub de tu familia para asistentes de IA",
+    "description": "Family Hub conecta los servicios de tu familia con ChatGPT y Claude, inicia sesión con llaves de acceso y guarda los datos en tu servidor. Código abierto.",
     "supportTitle": "Soporte · Family Hub",
     "supportDescription": "Ayuda con Family Hub y la app Family Hub AI: preguntas, informes de errores e informes de seguridad."
   },
@@ -11,7 +11,7 @@
     "skip": "Saltar al contenido",
     "language": "Idioma",
     "github": "GitHub",
-    "privacy": "Privacidad",
+    "privacy": "Privacidad (en inglés)",
     "support": "Soporte",
     "license": "Licencia",
     "home": "Inicio de Family Hub",
@@ -114,7 +114,7 @@
       ],
       [
         "14 idiomas",
-        "La app web y la app para iPhone hablan inglés, ruso, ucraniano, polaco, alemán, español, francés, italiano, portugués, neerlandés, turco, árabe y chino."
+        "La app web y la app para iPhone están disponibles en inglés, ruso, ucraniano, polaco, alemán, español, francés, italiano, portugués, neerlandés, turco, árabe, chino simplificado y chino tradicional."
       ],
       [
         "Código abierto, autoalojado",
@@ -213,7 +213,7 @@
     "title": "Soporte",
     "lead": "Ayuda con Family Hub y la app Family Hub AI.",
     "issuesTitle": "Preguntas y errores",
-    "issuesText": "Abre una incidencia en GitHub. Indica qué versión de la app y del hub usas y qué hiciste antes del problema. Las incidencias son públicas: no publiques nombres, direcciones, enlaces ni otros datos personales. Para algo privado, escribe a familyhub@devxpro.net.",
+    "issuesText": "Abre una incidencia en GitHub. Indica qué versión de la app y del hub usas y qué hiciste antes del problema. Las incidencias son públicas: no publiques nombres, direcciones, enlaces ni otros datos personales. Para algo privado, escribe a [familyhub@devxpro.net](@mail).",
     "issuesCta": "Abrir una incidencia",
     "securityTitle": "Problemas de seguridad",
     "securityText": "Informa de las vulnerabilidades en privado, mediante el informe privado de vulnerabilidades de GitHub, no como una incidencia pública.",

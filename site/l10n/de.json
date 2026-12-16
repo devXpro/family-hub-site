@@ -3,7 +3,7 @@
   "langShort": "Deutsch",
   "meta": {
     "title": "Family Hub: der eigene Hub deiner Familie für KI-Assistenten",
-    "description": "Family Hub verbindet die Dienste deiner Familie mit ChatGPT und Claude, meldet alle mit einem Passkey an und hält die Daten jeder Familie auf deinem eigenen Server. Open Source, selbst gehostet, mit einer App für iPhone und Apple Watch.",
+    "description": "Family Hub verbindet die Dienste deiner Familie mit ChatGPT und Claude – Anmeldung per Passkey, Daten auf deinem Server. Open Source, mit iPhone-App.",
     "supportTitle": "Support · Family Hub",
     "supportDescription": "Hilfe zu Family Hub und zur App Family Hub AI: Fragen, Fehlermeldungen und Sicherheitsmeldungen."
   },
@@ -11,7 +11,7 @@
     "skip": "Zum Inhalt springen",
     "language": "Sprache",
     "github": "GitHub",
-    "privacy": "Datenschutz",
+    "privacy": "Datenschutz (auf Englisch)",
     "support": "Support",
     "license": "Lizenz",
     "home": "Family Hub: Startseite",
@@ -114,7 +114,7 @@
       ],
       [
         "14 Sprachen",
-        "Die Web-App und die iPhone-App sprechen Englisch, Russisch, Ukrainisch, Polnisch, Deutsch, Spanisch, Französisch, Italienisch, Portugiesisch, Niederländisch, Türkisch, Arabisch und Chinesisch."
+        "Die Web-App und die iPhone-App gibt es auf Englisch, Russisch, Ukrainisch, Polnisch, Deutsch, Spanisch, Französisch, Italienisch, Portugiesisch, Niederländisch, Türkisch, Arabisch, Chinesisch (vereinfacht) und Chinesisch (traditionell)."
       ],
       [
         "Open Source, selbst gehostet",
@@ -185,7 +185,7 @@
     "items": [
       [
         "Wer sieht meine Daten?",
-        "Dein Hub läuft auf einem Server, den du oder jemand, dem du vertraust, kontrollierst, und jeder Dienst speichert dort seine Daten. Familien auf einem Hub sehen die Daten der anderen nicht, und der Administrator des Hubs hat dafür weder einen Bildschirm noch eine API. Wie auf jedem Server kann, wer root darauf hat, alles lesen. Betreibe also deinen eigenen Hub oder nutze einen, den jemand betreibt, dem du vertraust. Der Entwickler der App sieht nichts davon. Wenn du einen Dienst mit ChatGPT oder Claude verbindest, gehen seine Antworten an diesen Assistenten, unter dessen eigener Datenschutzerklärung."
+        "Dein Hub läuft auf einem Server, den du selbst oder jemand, dem du vertraust, kontrolliert, und jeder Dienst speichert dort seine Daten. Familien auf einem Hub sehen die Daten der anderen nicht, und der Administrator des Hubs hat dafür weder einen Bildschirm noch eine API. Wie auf jedem Server kann, wer root darauf hat, alles lesen. Betreibe also deinen eigenen Hub oder nutze einen, den jemand betreibt, dem du vertraust. Der Entwickler der App sieht nichts davon. Wenn du einen Dienst mit ChatGPT oder Claude verbindest, gehen seine Antworten an diesen Assistenten, unter dessen eigener Datenschutzerklärung."
       ],
       [
         "Was sieht das Push-Relay?",
@@ -201,7 +201,7 @@
       ],
       [
         "Wie sichere ich meinen Hub?",
-        "Alles, was der Hub speichert, liegt in einem Ordner. Halte den Stack kurz an, archiviere den Ordner und verschlüssele die Kopie, die den Server verlässt. Dasselbe Archiv zieht den Hub auf einen anderen Server um. Siehe [Backup in der Installationsanleitung](@backupDoc)."
+        "Alles, was der Hub speichert, liegt in einem Ordner. Halte den Stack kurz an, archiviere den Ordner und verschlüssele die Kopie, die den Server verlässt. Mit demselben Archiv ziehst du den Hub auf einen anderen Server um. Siehe [Backup in der Installationsanleitung](@backupDoc)."
       ],
       [
         "Kann ich ein eigenes Modul schreiben?",
@@ -213,7 +213,7 @@
     "title": "Support",
     "lead": "Hilfe zu Family Hub und zur App Family Hub AI.",
     "issuesTitle": "Fragen und Fehler",
-    "issuesText": "Eröffne ein Issue auf GitHub. Nenne die Version der App und des Hubs, die du nutzt, und was du vor dem Problem getan hast. Issues sind öffentlich: Poste keine Namen, Adressen, Links oder andere persönliche Daten. Für alles Private schreib an familyhub@devxpro.net.",
+    "issuesText": "Eröffne ein Issue auf GitHub. Nenne die Version der App und des Hubs, die du nutzt, und was du vor dem Problem getan hast. Issues sind öffentlich: Poste keine Namen, Adressen, Links oder andere persönliche Daten. Für alles Private schreib an [familyhub@devxpro.net](@mail).",
     "issuesCta": "Issue eröffnen",
     "securityTitle": "Sicherheitsprobleme",
     "securityText": "Bitte melde Schwachstellen privat über die private Schwachstellenmeldung von GitHub, nicht als öffentliches Issue.",

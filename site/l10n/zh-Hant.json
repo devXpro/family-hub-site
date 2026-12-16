@@ -11,7 +11,7 @@
     "skip": "跳到內容",
     "language": "語言",
     "github": "GitHub",
-    "privacy": "隱私權",
+    "privacy": "隱私權（英文）",
     "support": "支援",
     "license": "授權",
     "home": "Family Hub 首頁",
@@ -114,7 +114,7 @@
       ],
       [
         "14 種語言",
-        "網頁版和 iPhone App 支援英文、俄文、烏克蘭文、波蘭文、德文、西班牙文、法文、義大利文、葡萄牙文、荷蘭文、土耳其文、阿拉伯文和中文。"
+        "網頁版和 iPhone App 支援英文、俄文、烏克蘭文、波蘭文、德文、西班牙文、法文、義大利文、葡萄牙文、荷蘭文、土耳其文、阿拉伯文、簡體中文和繁體中文。"
       ],
       [
         "開放原始碼，自行代管",
@@ -213,7 +213,7 @@
     "title": "支援",
     "lead": "取得 Family Hub 和 Family Hub AI App 的協助。",
     "issuesTitle": "問題和錯誤",
-    "issuesText": "在 GitHub 上提交一個 issue。請說明你使用的 App 版本和中樞版本，以及問題出現之前你做了什麼。issue 是公開的：請勿張貼姓名、地址、連結或其他個人資料。如有私密事項，請寫信至 familyhub@devxpro.net。",
+    "issuesText": "在 GitHub 上提交一個 issue。請說明你使用的 App 版本和中樞版本，以及問題出現之前你做了什麼。issue 是公開的：請勿張貼姓名、地址、連結或其他個人資料。如有私密事項，請寫信至 [familyhub@devxpro.net](@mail)。",
     "issuesCta": "提交 issue",
     "securityTitle": "安全性問題",
     "securityText": "請透過 GitHub 的私密漏洞回報功能私下回報漏洞，不要作為公開 issue 提交。",

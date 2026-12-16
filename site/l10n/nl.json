@@ -3,7 +3,7 @@
   "langShort": "Nederlands",
   "meta": {
     "title": "Family Hub: de eigen hub van je gezin voor AI-assistenten",
-    "description": "Family Hub koppelt de diensten die je gezin gebruikt aan ChatGPT en Claude, logt iedereen in met een passkey en bewaart de gegevens van elk gezin op je eigen server. Open source, zelf gehost, met een app voor iPhone en Apple Watch.",
+    "description": "Family Hub koppelt de diensten van je gezin aan ChatGPT en Claude, met inloggen via passkeys en de gegevens op je server. Open source, met iPhone-app.",
     "supportTitle": "Support · Family Hub",
     "supportDescription": "Hulp bij Family Hub en de app Family Hub AI: vragen, bugmeldingen en beveiligingsmeldingen."
   },
@@ -11,7 +11,7 @@
     "skip": "Ga naar de inhoud",
     "language": "Taal",
     "github": "GitHub",
-    "privacy": "Privacy",
+    "privacy": "Privacy (in het Engels)",
     "support": "Support",
     "license": "Licentie",
     "home": "Family Hub: startpagina",
@@ -114,7 +114,7 @@
       ],
       [
         "14 talen",
-        "De web-app en de iPhone-app spreken Engels, Russisch, Oekraïens, Pools, Duits, Spaans, Frans, Italiaans, Portugees, Nederlands, Turks, Arabisch en Chinees."
+        "De web-app en de iPhone-app zijn beschikbaar in het Engels, Russisch, Oekraïens, Pools, Duits, Spaans, Frans, Italiaans, Portugees, Nederlands, Turks, Arabisch, vereenvoudigd Chinees en traditioneel Chinees."
       ],
       [
         "Open source, zelf gehost",
@@ -213,7 +213,7 @@
     "title": "Support",
     "lead": "Hulp bij Family Hub en de app Family Hub AI.",
     "issuesTitle": "Vragen en bugs",
-    "issuesText": "Open een issue op GitHub. Zeg welke versie van de app en van de hub je gebruikt, en wat je deed voordat het probleem ontstond. Issues zijn openbaar: plaats geen namen, adressen, links of andere persoonlijke gegevens. Voor alles wat privé is, schrijf je naar familyhub@devxpro.net.",
+    "issuesText": "Open een issue op GitHub. Zeg welke versie van de app en van de hub je gebruikt, en wat je deed voordat het probleem ontstond. Issues zijn openbaar: plaats geen namen, adressen, links of andere persoonlijke gegevens. Voor alles wat privé is, schrijf je naar [familyhub@devxpro.net](@mail).",
     "issuesCta": "Open een issue",
     "securityTitle": "Beveiligingsproblemen",
     "securityText": "Meld kwetsbaarheden privé, via de privémelding van kwetsbaarheden van GitHub, niet als openbaar issue.",

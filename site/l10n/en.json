@@ -3,7 +3,7 @@
   "langShort": "English",
   "meta": {
     "title": "Family Hub: your family's own hub for AI assistants",
-    "description": "Family Hub connects the services your family uses to ChatGPT and Claude, signs everyone in with a passkey and keeps each family's data on your own server. Open source, self-hosted, with an app for iPhone and Apple Watch.",
+    "description": "Family Hub connects your family's services to ChatGPT and Claude, with passkey sign-in and the data on your own server. Open source, with an iPhone app.",
     "supportTitle": "Support · Family Hub",
     "supportDescription": "Get help with Family Hub and the Family Hub AI app: questions, bug reports and security reports."
   },
@@ -114,7 +114,7 @@
       ],
       [
         "14 languages",
-        "The web app and the iPhone app speak English, Russian, Ukrainian, Polish, German, Spanish, French, Italian, Portuguese, Dutch, Turkish, Arabic and Chinese."
+        "The web app and the iPhone app are available in English, Russian, Ukrainian, Polish, German, Spanish, French, Italian, Portuguese, Dutch, Turkish, Arabic, Chinese (Simplified) and Chinese (Traditional)."
       ],
       [
         "Open source, self-hosted",
@@ -213,7 +213,7 @@
     "title": "Support",
     "lead": "Help with Family Hub and the Family Hub AI app.",
     "issuesTitle": "Questions and bugs",
-    "issuesText": "Open an issue on GitHub. Say which version of the app and of the hub you use, and what you did before the problem. Issues are public: don't post names, addresses, links or other personal data. For anything private, write to familyhub@devxpro.net.",
+    "issuesText": "Open an issue on GitHub. Say which version of the app and of the hub you use, and what you did before the problem. Issues are public: don't post names, addresses, links or other personal data. For anything private, write to [familyhub@devxpro.net](@mail).",
     "issuesCta": "Open an issue",
     "securityTitle": "Security problems",
     "securityText": "Please report vulnerabilities privately, through GitHub's private vulnerability reporting, not as a public issue.",

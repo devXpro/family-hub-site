@@ -3,7 +3,7 @@
   "langShort": "Français",
   "meta": {
     "title": "Family Hub : le hub de votre famille pour les assistants IA",
-    "description": "Family Hub relie les services qu’utilise votre famille à ChatGPT et Claude, connecte chacun avec une clé d’accès et garde les données de chaque famille sur votre propre serveur. Open source, auto-hébergé, avec une app pour iPhone et Apple Watch.",
+    "description": "Family Hub relie les services de votre famille à ChatGPT et Claude, avec des clés d’accès et vos données sur votre serveur. Open source, app pour iPhone.",
     "supportTitle": "Assistance · Family Hub",
     "supportDescription": "De l’aide pour Family Hub et l’app Family Hub AI : questions, signalements de bugs et signalements de sécurité."
   },
@@ -11,7 +11,7 @@
     "skip": "Aller au contenu",
     "language": "Langue",
     "github": "GitHub",
-    "privacy": "Confidentialité",
+    "privacy": "Confidentialité (en anglais)",
     "support": "Assistance",
     "license": "Licence",
     "home": "Accueil de Family Hub",
@@ -114,7 +114,7 @@
       ],
       [
         "14 langues",
-        "L’app web et l’app iPhone parlent anglais, russe, ukrainien, polonais, allemand, espagnol, français, italien, portugais, néerlandais, turc, arabe et chinois."
+        "L’app web et l’app iPhone sont disponibles en anglais, russe, ukrainien, polonais, allemand, espagnol, français, italien, portugais, néerlandais, turc, arabe, chinois simplifié et chinois traditionnel."
       ],
       [
         "Open source, auto-hébergé",
@@ -213,7 +213,7 @@
     "title": "Assistance",
     "lead": "De l’aide pour Family Hub et l’app Family Hub AI.",
     "issuesTitle": "Questions et bugs",
-    "issuesText": "Ouvrez un ticket sur GitHub. Indiquez quelle version de l’app et du hub vous utilisez, et ce que vous avez fait avant le problème. Les tickets sont publics : ne publiez ni noms, ni adresses, ni liens, ni autres données personnelles. Pour tout ce qui est privé, écrivez à familyhub@devxpro.net.",
+    "issuesText": "Ouvrez un ticket sur GitHub. Indiquez quelle version de l’app et du hub vous utilisez, et ce que vous avez fait avant le problème. Les tickets sont publics : ne publiez ni noms, ni adresses, ni liens, ni autres données personnelles. Pour tout ce qui est privé, écrivez à [familyhub@devxpro.net](@mail).",
     "issuesCta": "Ouvrir un ticket",
     "securityTitle": "Problèmes de sécurité",
     "securityText": "Merci de signaler les vulnérabilités en privé, via le signalement privé de vulnérabilités de GitHub, et non dans un ticket public.",

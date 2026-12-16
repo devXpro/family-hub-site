@@ -2,8 +2,8 @@
   "langName": "Türkçe",
   "langShort": "Türkçe",
   "meta": {
-    "title": "Family Hub: ailenizin yapay zekâ asistanları için kendi hub’ı",
-    "description": "Family Hub, ailenizin kullandığı hizmetleri ChatGPT ve Claude’a bağlar, herkesin oturumunu geçiş anahtarıyla açar ve her ailenin verisini kendi sunucunuzda tutar. Açık kaynak, kendi sunucunuzda çalışır, iPhone ve Apple Watch için uygulamasıyla.",
+    "title": "Family Hub: yapay zekâ asistanları için ailenizin hub’ı",
+    "description": "Family Hub, ailenizin hizmetlerini ChatGPT ve Claude’a bağlar; giriş geçiş anahtarıyla, veriler kendi sunucunuzda. Açık kaynak, iPhone uygulamalı.",
     "supportTitle": "Destek · Family Hub",
     "supportDescription": "Family Hub ve Family Hub AI uygulaması için yardım: sorular, hata bildirimleri ve güvenlik bildirimleri."
   },
@@ -11,7 +11,7 @@
     "skip": "İçeriğe geç",
     "language": "Dil",
     "github": "GitHub",
-    "privacy": "Gizlilik",
+    "privacy": "Gizlilik (İngilizce)",
     "support": "Destek",
     "license": "Lisans",
     "home": "Family Hub ana sayfası",
@@ -114,7 +114,7 @@
       ],
       [
         "14 dil",
-        "Web uygulaması ve iPhone uygulaması İngilizce, Rusça, Ukraynaca, Lehçe, Almanca, İspanyolca, Fransızca, İtalyanca, Portekizce, Felemenkçe, Türkçe, Arapça ve Çince konuşur."
+        "Web uygulaması ve iPhone uygulaması İngilizce, Rusça, Ukraynaca, Lehçe, Almanca, İspanyolca, Fransızca, İtalyanca, Portekizce, Felemenkçe, Türkçe, Arapça, Basitleştirilmiş Çince ve Geleneksel Çince olarak kullanılabilir."
       ],
       [
         "Açık kaynak, kendi sunucunuzda",
@@ -213,7 +213,7 @@
     "title": "Destek",
     "lead": "Family Hub ve Family Hub AI uygulaması için yardım.",
     "issuesTitle": "Sorular ve hatalar",
-    "issuesText": "GitHub’da bir sorun açın. Kullandığınız uygulama ve hub sürümünü, ayrıca sorundan önce ne yaptığınızı yazın. Sorunlar herkese açıktır: ad, adres, bağlantı veya başka kişisel veri paylaşmayın. Özel konular için familyhub@devxpro.net adresine yazın.",
+    "issuesText": "GitHub’da bir sorun açın. Kullandığınız uygulama ve hub sürümünü, ayrıca sorundan önce ne yaptığınızı yazın. Sorunlar herkese açıktır: ad, adres, bağlantı veya başka kişisel veri paylaşmayın. Özel konular için [familyhub@devxpro.net](@mail) adresine yazın.",
     "issuesCta": "Sorun açın",
     "securityTitle": "Güvenlik sorunları",
     "securityText": "Lütfen güvenlik açıklarını herkese açık bir sorun olarak değil, GitHub’ın özel güvenlik açığı bildirimi üzerinden gizlice bildirin.",
