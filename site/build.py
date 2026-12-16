@@ -397,8 +397,21 @@ class Site:
 </section>"""
 
         need = "".join(f"<li>{icon('check')}<span>{md(x, links)}</span></li>" for x in r["need"])
-        live = self.cfg["install"]["live"]
-        soon = "" if live else f'<span class="pill">{esc(r["soon"])}</span>'
+        if self.cfg["install"]["live"]:
+            install = f"""<div class="card">
+        <h3>{esc(r["installTitle"])}</h3>
+        <pre class="cmd" dir="ltr"><code>{esc(self.cfg["install"]["command"])}</code></pre>
+        <p class="note">{md(r["installNote"], links)}</p>
+        <h3 class="today">{esc(r["manualTitle"])}</h3>
+        <p>{md(r["manual"], links)}</p>
+        <a class="btn btn-tinted" href="{self.gh["installDoc"]}">{esc(r["todayLink"])}</a>
+      </div>"""
+        else:  # until the one-command install is live, the install guide is the way in
+            install = f"""<div class="card install">
+        <h3>{esc(r["guideTitle"])}</h3>
+        <p>{md(r["today"], links)}</p>
+        <a class="btn btn-filled" href="{self.gh["installDoc"]}">{esc(r["todayLink"])}</a>
+      </div>"""
         run = f"""<section id="run" aria-labelledby="run-title">
   <div class="wrap">
     <h2 id="run-title">{esc(r["title"])}</h2>
@@ -408,14 +421,7 @@ class Site:
         <h3>{esc(r["needTitle"])}</h3>
         <ul class="checks">{need}</ul>
       </div>
-      <div class="card">
-        <h3>{esc(r["installTitle"])} {soon}</h3>
-        <pre class="cmd{"" if live else " is-soon"}" dir="ltr"><code>{esc(self.cfg["install"]["command"])}</code></pre>
-        <p class="note">{md(r["installNote"], links)}</p>
-        <h3 class="today">{esc(r["manualTitle"] if live else r["todayTitle"])}</h3>
-        <p>{md(r["manual"] if live else r["today"], links)}</p>
-        <a class="btn btn-tinted" href="{self.gh["installDoc"]}">{esc(r["todayLink"])}</a>
-      </div>
+      {install}
     </div>
   </div>
 </section>"""
@@ -634,7 +640,7 @@ def main() -> None:
         "</urlset>\n"
     )
     flags = [f"App Store badge {'shown' if cfg['appStore']['live'] else 'hidden (appStore.live = false)'}",
-             f"install command {'live' if cfg['install']['live'] else 'marked coming soon (install.live = false)'}"]
+             f"install command {'live' if cfg['install']['live'] else 'hidden, the install guide instead (install.live = false)'}"]
     print("; ".join(flags))
     print(f"built {len(site.pages)} pages into {out}")
 

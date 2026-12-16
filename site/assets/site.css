@@ -20,6 +20,7 @@
   --shadow-sheet: 0 10px 40px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.06);
   --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05);
   --hover-ring: color-mix(in srgb, var(--accent) 45%, transparent);
+  --cmd-bg: #1d1d1f;
   --tile-blue: #0a84ff;
   --tile-indigo: #5e5ce6;
   --tile-purple: #bf5af2;
@@ -60,6 +61,7 @@ body [lang="zh-Hant"] { font-family: var(--font-hant); } /* its name in the lang
     --shadow-sheet: 0 10px 40px rgba(0, 0, 0, 0.6);
     --card-shadow: 0 0 #0000; /* a shadow, not none: other shadows are added to it */
     --hover-ring: color-mix(in srgb, var(--accent) 80%, transparent);
+    --cmd-bg: #000000;
   }
 }
 
@@ -386,14 +388,15 @@ img.mod-icon { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
 .checks .ic { color: var(--tile-green); margin-block-start: 3px; }
 .cmd {
   margin: 16px 0 0; padding: 16px 18px; border-radius: 14px; overflow-x: auto;
-  background: #000000; color: #ffffff; font: 15px/1.5 var(--mono); text-align: start;
-  white-space: pre-wrap; overflow-wrap: anywhere;
+  background: var(--cmd-bg); color: #ffffff; font: 15px/1.5 var(--mono); text-align: start;
+  white-space: pre; /* one line that scrolls sideways on a phone: a wrapped command is easy to copy wrong */
 }
 .cmd code { background: none; padding: 0; font-size: inherit; user-select: all; }
-.cmd.is-soon { color: rgba(235, 235, 245, 0.6); }
 .note { font-size: 15px; }
 .today { margin-block-start: 26px; }
-.try { display: flex; flex-direction: column; align-items: flex-start; }
+.try, .install { display: flex; flex-direction: column; align-items: flex-start; }
+.install .btn { margin-block-start: auto; }
+.install p { margin-block-end: 20px; }
 .try .btn, .try .badge, .try .soon-pill, .try .store-link { margin-block-start: auto; }
 .try .store-link { min-height: 50px; } /* level with the web demo's button beside it */
 .try p { margin-block-end: 20px; }

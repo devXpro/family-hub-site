@@ -162,10 +162,9 @@
       "Docker 28.0.2 o successivo, con il plugin Compose.",
       "Un dominio: su Cloudflare (lo stack avvia un tunnel, quindi non serve aprire porte) oppure dietro il tuo reverse proxy HTTPS."
     ],
+    "guideTitle": "Installazione",
     "installTitle": "Installa con un solo comando",
-    "soon": "Presto disponibile",
     "installNote": "Eseguilo sul tuo server come root.",
-    "todayTitle": "Oggi",
     "today": "Clona l’ultima versione ed esegui il suo installer. [La guida all’installazione](@installDoc) ti accompagna, dalla prima passkey ai backup e agli aggiornamenti.",
     "manualTitle": "Passo dopo passo",
     "manual": "Preferisci vedere ogni passaggio? Clona l’ultima versione ed esegui tu stesso il suo installer: [la guida all’installazione](@installDoc) lo spiega, dalla prima passkey ai backup e agli aggiornamenti.",

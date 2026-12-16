@@ -162,10 +162,9 @@
       "Docker 28.0.2 或更新版本，並安裝 Compose 外掛程式。",
       "一個網域：託管在 Cloudflare（堆疊會執行通道，因此無需開放任何連接埠），或位於你自己的 HTTPS 反向代理之後。"
     ],
+    "guideTitle": "安裝",
     "installTitle": "一個指令安裝",
-    "soon": "即將推出",
     "installNote": "在你的伺服器上以 root 身分執行。",
-    "todayTitle": "目前",
     "today": "複製最新版本並執行其安裝程式。[安裝指南](@installDoc)會一步步帶你完成，從第一個通行密鑰到備份和升級。",
     "manualTitle": "分步驟",
     "manual": "想看到每一步？複製最新版本，自己執行它的安裝程式：[安裝指南](@installDoc)涵蓋了全部內容，從第一個通行密鑰到備份和升級。",

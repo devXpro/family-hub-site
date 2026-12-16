@@ -162,10 +162,9 @@
       "Docker 28.0.2 veya üzeri, Compose eklentisiyle.",
       "Bir alan adı: Cloudflare’de (yığın bir tünel çalıştırır, bu yüzden hiçbir portun açık olması gerekmez) ya da kendi HTTPS ters proxy’nizin arkasında."
     ],
+    "guideTitle": "Kurulum",
     "installTitle": "Tek komutla kurun",
-    "soon": "Yakında",
     "installNote": "Sunucunuzda root olarak çalıştırın.",
-    "todayTitle": "Bugün",
     "today": "Son sürümü klonlayın ve kurulum betiğini çalıştırın. [Kurulum kılavuzu](@installDoc) ilk geçiş anahtarından yedeklere ve yükseltmelere kadar size yol gösterir.",
     "manualTitle": "Adım adım",
     "manual": "Her adımı görmek mi istiyorsunuz? Son sürümü klonlayın ve kurulum betiğini kendiniz çalıştırın: [kurulum kılavuzu](@installDoc) ilk geçiş anahtarından yedeklere ve yükseltmelere kadar her şeyi anlatır.",

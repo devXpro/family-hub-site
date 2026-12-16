@@ -162,10 +162,9 @@
       "Docker 28.0.2 lub nowszy z wtyczką Compose.",
       "Domena: w Cloudflare (stos uruchamia tunel, więc nie trzeba otwierać portów) lub za własnym zwrotnym proxy HTTPS."
     ],
+    "guideTitle": "Instalacja",
     "installTitle": "Instalacja jednym poleceniem",
-    "soon": "Wkrótce",
     "installNote": "Uruchom je na swoim serwerze jako root.",
-    "todayTitle": "Dziś",
     "today": "Sklonuj najnowsze wydanie i uruchom jego instalator. [Poradnik instalacji](@installDoc) przeprowadzi Cię przez wszystko: od pierwszego klucza po kopie zapasowe i aktualizacje.",
     "manualTitle": "Krok po kroku",
     "manual": "Wolisz widzieć każdy krok? Sklonuj najnowsze wydanie i uruchom jego instalator samodzielnie: [poradnik instalacji](@installDoc) opisuje wszystko, od pierwszego klucza po kopie zapasowe i aktualizacje.",

@@ -162,10 +162,9 @@
       "Docker 28.0.2 或更高版本，并带有 Compose 插件。",
       "一个域名：托管在 Cloudflare（堆栈会运行隧道，因此无需开放任何端口），或位于你自己的 HTTPS 反向代理之后。"
     ],
+    "guideTitle": "安装",
     "installTitle": "一条命令安装",
-    "soon": "即将推出",
     "installNote": "在你的服务器上以 root 身份运行。",
-    "todayTitle": "目前",
     "today": "克隆最新版本并运行其安装程序。[安装指南](@installDoc)会一步步带你完成，从第一个通行密钥到备份和升级。",
     "manualTitle": "分步骤",
     "manual": "想看到每一步？克隆最新版本，自己运行它的安装程序：[安装指南](@installDoc)涵盖了全部内容，从第一个通行密钥到备份和升级。",
