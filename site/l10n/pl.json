@@ -3,7 +3,7 @@
   "langShort": "Polski",
   "meta": {
     "title": "Family Hub: Twój rodzinny hub dla asystentów AI",
-    "description": "Family Hub łączy usługi Twojej rodziny z ChatGPT i Claude, loguje wszystkich kluczem i trzyma dane na Twoim serwerze. Otwarty kod, aplikacja na iPhone’a.",
+    "description": "Family Hub łączy usługi Twojej rodziny z ChatGPT i Claude, loguje kluczem dostępu i trzyma dane na Twoim serwerze. Otwarty kod, aplikacja na iPhone’a.",
     "supportTitle": "Pomoc · Family Hub",
     "supportDescription": "Pomoc w sprawie Family Hub i aplikacji Family Hub AI: pytania, zgłoszenia błędów i problemów z bezpieczeństwem."
   },
@@ -32,7 +32,7 @@
   "hero": {
     "eyebrow": "Otwarty kod · Własny serwer · Za darmo",
     "title": "Twój rodzinny hub dla asystentów AI",
-    "lead": "Family Hub łączy usługi, z których korzysta Twoja rodzina, z ChatGPT i Claude, loguje wszystkich kluczem i trzyma dane każdej rodziny na Twoim własnym serwerze. Z natywną aplikacją na iPhone’a i Apple Watch.",
+    "lead": "Family Hub łączy usługi, z których korzysta Twoja rodzina, z ChatGPT i Claude, loguje wszystkich kluczem dostępu i trzyma dane każdej rodziny na Twoim własnym serwerze. Z natywną aplikacją na iPhone’a i Apple Watch.",
     "ctaDemo": "Wypróbuj wersję demo",
     "ctaRun": "Uruchom własny hub",
     "appLine": "**Family Hub AI** na iPhone’a i Apple Watch łączy się z hubem Twojej rodziny, a wbudowana wersja demo działa także bez niego.",
@@ -70,7 +70,7 @@
     "hub": "Twój hub",
     "hubSub": "na Twoim serwerze",
     "hubPoints": [
-      "Klucze",
+      "Klucze dostępu",
       "Zgoda",
       "Każda rodzina osobno"
     ],
@@ -81,7 +81,7 @@
     "steps": [
       [
         "Zainstaluj hub",
-        "Jeden stos Docker Compose na Twoim serwerze. Otwórz pierwszy link do logowania i utwórz swój klucz."
+        "Jeden stos Docker Compose na Twoim serwerze. Otwórz pierwszy link do logowania i utwórz swój klucz dostępu."
       ],
       [
         "Dodaj usługi",
@@ -89,7 +89,7 @@
       ],
       [
         "Zaproś rodzinę",
-        "Każdy loguje się własnym kluczem, a potem łączy usługi z ChatGPT lub Claude albo korzysta z nich w aplikacji."
+        "Każdy loguje się własnym kluczem dostępu, a potem łączy usługi z ChatGPT lub Claude albo korzysta z nich w aplikacji."
       ]
     ]
   },
@@ -97,8 +97,8 @@
     "title": "Stworzony dla rodzin",
     "items": [
       [
-        "Klucze zamiast haseł",
-        "Każdy loguje się kluczem: Face ID, Touch ID albo kluczem bezpieczeństwa. Nie ma hasła, które można ukraść lub zapomnieć, a przy ryzykownych działaniach klucz jest wymagany ponownie."
+        "Klucze dostępu zamiast haseł",
+        "Każdy loguje się kluczem dostępu: Face ID, Touch ID albo kluczem bezpieczeństwa. Nie ma hasła, które można ukraść lub zapomnieć, a przy ryzykownych działaniach klucz dostępu jest wymagany ponownie."
       ],
       [
         "Każda rodzina widzi tylko swoje",
@@ -165,9 +165,9 @@
     "guideTitle": "Instalacja",
     "installTitle": "Instalacja jednym poleceniem",
     "installNote": "Uruchom je na swoim serwerze jako root.",
-    "today": "Sklonuj najnowsze wydanie i uruchom jego instalator. [Poradnik instalacji](@installDoc) przeprowadzi Cię przez wszystko: od pierwszego klucza po kopie zapasowe i aktualizacje.",
+    "today": "Sklonuj najnowsze wydanie i uruchom jego instalator. [Poradnik instalacji](@installDoc) przeprowadzi Cię przez wszystko: od pierwszego klucza dostępu po kopie zapasowe i aktualizacje.",
     "manualTitle": "Krok po kroku",
-    "manual": "Wolisz widzieć każdy krok? Sklonuj najnowsze wydanie i uruchom jego instalator samodzielnie: [poradnik instalacji](@installDoc) opisuje wszystko, od pierwszego klucza po kopie zapasowe i aktualizacje.",
+    "manual": "Wolisz widzieć każdy krok? Sklonuj najnowsze wydanie i uruchom jego instalator samodzielnie: [poradnik instalacji](@installDoc) opisuje wszystko, od pierwszego klucza dostępu po kopie zapasowe i aktualizacje.",
     "todayLink": "Otwórz poradnik instalacji"
   },
   "try": {
@@ -193,7 +193,7 @@
       ],
       [
         "Czy jest aplikacja na Androida?",
-        "Nie. Aplikacja webowa działa w każdej nowoczesnej przeglądarce, także na Androidzie, z kluczami, a ChatGPT i Claude łączą się z Twoim hubem tak samo z każdego urządzenia. Powiadomienia i przypomnienia z dzwonkiem wymagają aplikacji na iPhone’a."
+        "Nie. Aplikacja webowa działa w każdej nowoczesnej przeglądarce, także na Androidzie, z kluczami dostępu, a ChatGPT i Claude łączą się z Twoim hubem tak samo z każdego urządzenia. Powiadomienia i przypomnienia z dzwonkiem wymagają aplikacji na iPhone’a."
       ],
       [
         "Ile to kosztuje?",
@@ -232,7 +232,7 @@
       ],
       [
         "Zgubiony telefon",
-        "Na stronie swojego huba otwórz swoje klucze i usuń klucz zgubionego telefonu. To wyloguje telefon i w ciągu minuty zatrzyma jego powiadomienia i połączenia."
+        "Na stronie swojego huba otwórz swoje klucze dostępu i usuń klucz zgubionego telefonu. To wyloguje telefon i w ciągu minuty zatrzyma jego powiadomienia i połączenia."
       ],
       [
         "Jak usunąć swoje konto?",
