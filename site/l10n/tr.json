@@ -1,5 +1,6 @@
 {
   "langName": "Türkçe",
+  "langShort": "Türkçe",
   "meta": {
     "title": "Family Hub: ailenizin yapay zekâ asistanları için kendi hub’ı",
     "description": "Family Hub, ailenizin kullandığı hizmetleri ChatGPT ve Claude’a bağlar, herkesin oturumunu geçiş anahtarıyla açar ve her ailenin verisini kendi sunucunuzda tutar. Açık kaynak, kendi sunucunuzda çalışır, iPhone ve Apple Watch için uygulamasıyla.",

@@ -1,5 +1,6 @@
 {
   "langName": "Português (Brasil)",
+  "langShort": "Português",
   "meta": {
     "title": "Family Hub: o hub da sua família para assistentes de IA",
     "description": "O Family Hub conecta os serviços que sua família usa ao ChatGPT e ao Claude, entra com uma chave‑senha e guarda os dados de cada família no seu próprio servidor. Código aberto, auto-hospedado, com um app para iPhone e Apple Watch.",

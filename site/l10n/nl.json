@@ -1,5 +1,6 @@
 {
   "langName": "Nederlands",
+  "langShort": "Nederlands",
   "meta": {
     "title": "Family Hub: de eigen hub van je gezin voor AI-assistenten",
     "description": "Family Hub koppelt de diensten die je gezin gebruikt aan ChatGPT en Claude, logt iedereen in met een passkey en bewaart de gegevens van elk gezin op je eigen server. Open source, zelf gehost, met een app voor iPhone en Apple Watch.",
@@ -26,7 +27,7 @@
     "modules": "Diensten",
     "run": "Je eigen hub",
     "try": "Probeer het",
-    "faq": "Veelgestelde vragen"
+    "faq": "FAQ"
   },
   "hero": {
     "eyebrow": "Open source · Zelf gehost · Gratis",

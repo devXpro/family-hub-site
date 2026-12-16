@@ -108,22 +108,25 @@ p { margin: 0; }
   max-width: 1120px; margin-inline: auto; padding-inline: var(--gutter);
   height: 56px; display: flex; align-items: center; gap: 24px;
 }
-.brand { display: flex; align-items: center; gap: 10px; color: var(--label); text-decoration: none; font-weight: 600; font-size: 18px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--label); text-decoration: none; font-weight: 600; font-size: 18px; white-space: nowrap; }
 .brand img { border-radius: 8px; }
-.sections { flex: 1; }
-.sections ul { display: flex; justify-content: center; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.sections { flex: 1; min-width: 0; overflow-x: clip; }
+.sections ul { display: flex; justify-content: safe center; gap: 4px; margin: 0; padding: 0; list-style: none; }
 .sections a, .gh {
-  display: block; padding: 6px 12px; border-radius: 999px;
+  display: block; padding: 6px 12px; border-radius: 999px; white-space: nowrap;
   color: var(--label-2); text-decoration: none; font-size: 15px;
 }
+.sections a { padding-inline: 10px; }
 .sections a:hover, .gh:hover { color: var(--label); background: var(--fill); }
 .tools { display: flex; align-items: center; gap: 4px; margin-inline-start: auto; }
-.sections + .tools { margin-inline-start: 0; }
-@media (width < 920px) { .sections { display: none; } }
+/* The section links show only where they fit on one line in every language: the longest (uk, ru) need about
+   1090 px with the system fonts of macOS; 1180 leaves room for wider fonts elsewhere */
+@media (width < 1180px) { .sections { display: none; } }
+@media (width >= 1180px) { .sections + .tools { margin-inline-start: 0; } }
 
 .langs { position: relative; }
 .langs summary {
-  display: flex; align-items: center; gap: 6px; list-style: none; cursor: pointer;
+  display: flex; align-items: center; gap: 6px; list-style: none; cursor: pointer; white-space: nowrap;
   padding: 6px 12px; border-radius: 999px; color: var(--label-2); font-size: 15px;
 }
 .langs summary::-webkit-details-marker { display: none; }
@@ -139,7 +142,7 @@ p { margin: 0; }
 
 /* Hero */
 .hero {
-  text-align: center; overflow: hidden;
+  text-align: center; overflow-x: clip; /* not hidden: the mockups' shadows and the phone's frame may pass the hero's bottom */
   background: radial-gradient(70% 60% at 50% 0%, color-mix(in srgb, var(--accent) var(--halo-mix), transparent), transparent 70%);
 }
 main > section.hero { padding-block-start: clamp(48px, 8vw, 96px); }
@@ -392,7 +395,7 @@ img.mod-icon { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
   body { font-size: 16px; }
   .card { padding: 22px; }
   .stage .web { width: 100%; }
-  .stage .phone { width: 30%; bottom: -4px; border-width: 3px; }
+  .stage .phone { width: 30%; border-width: 3px; }
   .stage { padding-block-end: 56px; }
   .faq summary { padding: 18px 20px; font-size: 17px; }
   .faq details p { padding: 0 20px 20px; }

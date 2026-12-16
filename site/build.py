@@ -191,7 +191,7 @@ class Site:
             for c, *_ in self.langs
         )
         return (f'<details class="langs"><summary><span class="sr">{esc(t["common"]["language"])}: </span>'
-                f'{icon("globe")}<span>{esc(t["langName"])}</span></summary><ul>{items}</ul></details>')
+                f'{icon("globe")}<span>{esc(t["langShort"])}</span></summary><ul>{items}</ul></details>')
 
     def footer(self, t: dict, code: str, root: str) -> str:
         c = t["common"]
