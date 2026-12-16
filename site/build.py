@@ -294,7 +294,7 @@ class Site:
   <div class="wrap">
     <h2 id="screens-title">{esc(s["label"])}</h2>
   </div>
-  <div class="gallery" role="region" tabindex="0" aria-label="{esc(s["label"])}"><ul>{cards}</ul></div>
+  <div class="reel"><div class="gallery" role="region" tabindex="0" aria-label="{esc(s["label"])}"><ul>{cards}</ul></div></div>
 </section>"""
 
         def node(ic: str, color: str, name: str, sub: str = "", img: str = "") -> str:
