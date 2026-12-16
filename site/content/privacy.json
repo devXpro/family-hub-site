@@ -48,6 +48,12 @@
       ]
     },
     {
+      "h": "Legal basis",
+      "p": [
+        "Delivering the notifications and calls you turned on is the service you asked for: the developer handles the data above for it under GDPR Article 6(1)(b). The relay's limits against abuse and its one-line log rest on the developer's legitimate interest in a relay that works and is not abused, under Article 6(1)(f)."
+      ]
+    },
+    {
       "h": "App Attest",
       "p": [
         "When you connect the app to a hub that asks for it, the app uses Apple's App Attest service to prove to that hub that it is the genuine Family Hub app. The proof is bound to that hub's address and is sent only to that hub. It says nothing about who you are."
