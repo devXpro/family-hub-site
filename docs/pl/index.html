@@ -147,15 +147,19 @@
     <h2 id="run-title">Uruchom własny hub</h2>
     <p class="sub">Hub to jeden stos Docker Compose w jednym folderze, który możesz zarchiwizować i przenieść na inny serwer jednym archiwum.</p>
     <div class="split">
-      
+      <div class="card wide">
+        <h3>Instalacja jednym poleceniem</h3>
+        <pre class="cmd" dir="ltr"><code>curl -fsSL https://familyhub.devxpro.net/install.sh | sudo bash</code></pre>
+        <p class="note">Uruchom je na swoim serwerze jako root.</p>
+      </div>
       <div class="card">
         <h3>Czego potrzebujesz</h3>
         <ul class="checks"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Serwer z Linuksem i około 4 GB pamięci RAM.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Docker 28.0.2 lub nowszy z wtyczką Compose.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Domena: w Cloudflare (stos uruchamia tunel, więc nie trzeba otwierać portów) lub za własnym zwrotnym proxy HTTPS.</span></li></ul>
       </div>
       <div class="card install">
-        <h3>Instalacja</h3>
-        <p>Sklonuj najnowsze wydanie i uruchom jego instalator. Poradnik instalacji przeprowadzi Cię przez wszystko: od pierwszego klucza po kopie zapasowe i aktualizacje.</p>
-        <a class="btn btn-filled" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Otwórz poradnik instalacji</a>
+        <h3>Krok po kroku</h3>
+        <p>Wolisz widzieć każdy krok? Sklonuj najnowsze wydanie i uruchom jego instalator samodzielnie: poradnik instalacji opisuje wszystko, od pierwszego klucza po kopie zapasowe i aktualizacje.</p>
+        <a class="btn btn-tinted" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Otwórz poradnik instalacji</a>
       </div>
     </div>
   </div>

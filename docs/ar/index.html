@@ -147,15 +147,19 @@
     <h2 id="run-title">شغّل مركزك الخاص</h2>
     <p class="sub">المركز حزمة Docker Compose واحدة في مجلد واحد، ويمكنك أخذ نسخة احتياطية منه ونقله إلى خادم آخر بأرشيف واحد.</p>
     <div class="split">
-      
+      <div class="card wide">
+        <h3>ثبّت بأمر واحد</h3>
+        <pre class="cmd" dir="ltr"><code>curl -fsSL https://familyhub.devxpro.net/install.sh | sudo bash</code></pre>
+        <p class="note">شغّله على خادمك بصلاحية root.</p>
+      </div>
       <div class="card">
         <h3>ما تحتاج إليه</h3>
         <ul class="checks"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>خادم Linux بذاكرة وصول عشوائي تبلغ نحو 4 غيغابايت.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Docker الإصدار 28.0.2 أو أحدث، مع إضافة Compose.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نطاق: على Cloudflare (تشغّل الحزمة نفقًا، فلا حاجة إلى فتح أي منفذ) أو خلف وكيل عكسي HTTPS خاص بك.</span></li></ul>
       </div>
       <div class="card install">
-        <h3>التثبيت</h3>
-        <p>انسخ أحدث إصدار وشغّل مثبّته. يرشدك دليل التثبيت خطوة بخطوة، من مفتاح المرور الأول إلى النسخ الاحتياطية والترقيات.</p>
-        <a class="btn btn-filled" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">افتح دليل التثبيت</a>
+        <h3>خطوة بخطوة</h3>
+        <p>هل تفضّل أن ترى كل خطوة؟ انسخ أحدث إصدار وشغّل مثبّته بنفسك: يغطي دليل التثبيت ذلك كله، من مفتاح المرور الأول إلى النسخ الاحتياطية والترقيات.</p>
+        <a class="btn btn-tinted" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">افتح دليل التثبيت</a>
       </div>
     </div>
   </div>

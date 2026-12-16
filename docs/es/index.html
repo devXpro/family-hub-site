@@ -147,15 +147,19 @@
     <h2 id="run-title">Monta tu propio hub</h2>
     <p class="sub">El hub es un único stack de Docker Compose en una sola carpeta, que puedes copiar y llevar a otro servidor con un único archivo comprimido.</p>
     <div class="split">
-      
+      <div class="card wide">
+        <h3>Instala con un solo comando</h3>
+        <pre class="cmd" dir="ltr"><code>curl -fsSL https://familyhub.devxpro.net/install.sh | sudo bash</code></pre>
+        <p class="note">Ejecútalo en tu servidor como root.</p>
+      </div>
       <div class="card">
         <h3>Qué necesitas</h3>
         <ul class="checks"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Un servidor Linux con unos 4 GB de RAM.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Docker 28.0.2 o posterior, con el plugin Compose.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Un dominio: en Cloudflare (el stack ejecuta un túnel, así que no hace falta abrir puertos) o detrás de tu propio proxy inverso con HTTPS.</span></li></ul>
       </div>
       <div class="card install">
-        <h3>Instalación</h3>
-        <p>Clona la última versión y ejecuta su instalador. La guía de instalación te acompaña, desde la primera llave de acceso hasta las copias de seguridad y las actualizaciones.</p>
-        <a class="btn btn-filled" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Abrir la guía de instalación</a>
+        <h3>Paso a paso</h3>
+        <p>¿Prefieres ver cada paso? Clona la última versión y ejecuta tú mismo su instalador: la guía de instalación lo cubre, desde la primera llave de acceso hasta las copias de seguridad y las actualizaciones.</p>
+        <a class="btn btn-tinted" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Abrir la guía de instalación</a>
       </div>
     </div>
   </div>

@@ -147,15 +147,19 @@
     <h2 id="run-title">搭建你自己的中枢</h2>
     <p class="sub">中枢是一个文件夹里的一个 Docker Compose 堆栈，你可以备份它，并用一个压缩包把它迁移到另一台服务器。</p>
     <div class="split">
-      
+      <div class="card wide">
+        <h3>一条命令安装</h3>
+        <pre class="cmd" dir="ltr"><code>curl -fsSL https://familyhub.devxpro.net/install.sh | sudo bash</code></pre>
+        <p class="note">在你的服务器上以 root 身份运行。</p>
+      </div>
       <div class="card">
         <h3>你需要准备</h3>
         <ul class="checks"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>一台约 4 GB 内存的 Linux 服务器。</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Docker 28.0.2 或更高版本，并带有 Compose 插件。</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>一个域名：托管在 Cloudflare（堆栈会运行隧道，因此无需开放任何端口），或位于你自己的 HTTPS 反向代理之后。</span></li></ul>
       </div>
       <div class="card install">
-        <h3>安装</h3>
-        <p>克隆最新版本并运行其安装程序。安装指南会一步步带你完成，从第一个通行密钥到备份和升级。</p>
-        <a class="btn btn-filled" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">打开安装指南</a>
+        <h3>分步骤</h3>
+        <p>想看到每一步？克隆最新版本，自己运行它的安装程序：安装指南涵盖了全部内容，从第一个通行密钥到备份和升级。</p>
+        <a class="btn btn-tinted" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">打开安装指南</a>
       </div>
     </div>
   </div>

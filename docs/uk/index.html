@@ -147,15 +147,19 @@
     <h2 id="run-title">Розгорніть власний хаб</h2>
     <p class="sub">Хаб — це один стек Docker Compose в одній теці: його можна зберегти в резервну копію й перенести на інший сервер одним архівом.</p>
     <div class="split">
-      
+      <div class="card wide">
+        <h3>Встановлення однією командою</h3>
+        <pre class="cmd" dir="ltr"><code>curl -fsSL https://familyhub.devxpro.net/install.sh | sudo bash</code></pre>
+        <p class="note">Виконайте її на сервері від імені root.</p>
+      </div>
       <div class="card">
         <h3>Що знадобиться</h3>
         <ul class="checks"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Linux-сервер приблизно з 4 ГБ оперативної пам’яті.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Docker 28.0.2 або новіший із плагіном Compose.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Домен: у Cloudflare (стек запускає тунель, тож відкривати порти не потрібно) або за вашим власним HTTPS-зворотним проксі.</span></li></ul>
       </div>
       <div class="card install">
-        <h3>Встановлення</h3>
-        <p>Клонуйте останній реліз і запустіть його інсталятор. Посібник зі встановлення проведе вас усіма кроками: від першого ключа допуску до резервних копій і оновлень.</p>
-        <a class="btn btn-filled" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Відкрити посібник зі встановлення</a>
+        <h3>Крок за кроком</h3>
+        <p>Хочете бачити кожен крок? Клонуйте останній реліз і запустіть його інсталятор самі: посібник зі встановлення описує все від першого ключа допуску до резервних копій і оновлень.</p>
+        <a class="btn btn-tinted" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Відкрити посібник зі встановлення</a>
       </div>
     </div>
   </div>

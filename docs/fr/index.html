@@ -147,15 +147,19 @@
     <h2 id="run-title">Installer votre propre hub</h2>
     <p class="sub">Le hub est une seule pile Docker Compose dans un seul dossier, que vous pouvez sauvegarder et déplacer vers un autre serveur avec une seule archive.</p>
     <div class="split">
-      
+      <div class="card wide">
+        <h3>Installer avec une seule commande</h3>
+        <pre class="cmd" dir="ltr"><code>curl -fsSL https://familyhub.devxpro.net/install.sh | sudo bash</code></pre>
+        <p class="note">Lancez-la sur votre serveur en tant que root.</p>
+      </div>
       <div class="card">
         <h3>Ce qu’il vous faut</h3>
         <ul class="checks"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Un serveur Linux avec environ 4 Go de RAM.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Docker 28.0.2 ou plus récent, avec le plugin Compose.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Un domaine : sur Cloudflare (la pile lance un tunnel, donc aucun port n’a besoin d’être ouvert) ou derrière votre propre proxy inverse HTTPS.</span></li></ul>
       </div>
       <div class="card install">
-        <h3>Installation</h3>
-        <p>Clonez la dernière version et lancez son installateur. Le guide d’installation vous accompagne, de la première clé d’accès aux sauvegardes et aux mises à jour.</p>
-        <a class="btn btn-filled" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Ouvrir le guide d’installation</a>
+        <h3>Pas à pas</h3>
+        <p>Vous préférez voir chaque étape ? Clonez la dernière version et lancez vous-même son installateur : le guide d’installation explique tout, de la première clé d’accès aux sauvegardes et aux mises à jour.</p>
+        <a class="btn btn-tinted" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Ouvrir le guide d’installation</a>
       </div>
     </div>
   </div>

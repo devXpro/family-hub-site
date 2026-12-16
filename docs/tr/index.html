@@ -147,15 +147,19 @@
     <h2 id="run-title">Kendi hub’ınızı kurun</h2>
     <p class="sub">Hub, tek klasördeki tek bir Docker Compose yığınıdır; yedeğini alabilir ve tek bir arşivle başka bir sunucuya taşıyabilirsiniz.</p>
     <div class="split">
-      
+      <div class="card wide">
+        <h3>Tek komutla kurun</h3>
+        <pre class="cmd" dir="ltr"><code>curl -fsSL https://familyhub.devxpro.net/install.sh | sudo bash</code></pre>
+        <p class="note">Sunucunuzda root olarak çalıştırın.</p>
+      </div>
       <div class="card">
         <h3>Neye ihtiyacınız var</h3>
         <ul class="checks"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Yaklaşık 4 GB RAM’li bir Linux sunucusu.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Docker 28.0.2 veya üzeri, Compose eklentisiyle.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Bir alan adı: Cloudflare’de (yığın bir tünel çalıştırır, bu yüzden hiçbir portun açık olması gerekmez) ya da kendi HTTPS ters proxy’nizin arkasında.</span></li></ul>
       </div>
       <div class="card install">
-        <h3>Kurulum</h3>
-        <p>Son sürümü klonlayın ve kurulum betiğini çalıştırın. Kurulum kılavuzu ilk geçiş anahtarından yedeklere ve yükseltmelere kadar size yol gösterir.</p>
-        <a class="btn btn-filled" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Kurulum kılavuzunu açın</a>
+        <h3>Adım adım</h3>
+        <p>Her adımı görmek mi istiyorsunuz? Son sürümü klonlayın ve kurulum betiğini kendiniz çalıştırın: kurulum kılavuzu ilk geçiş anahtarından yedeklere ve yükseltmelere kadar her şeyi anlatır.</p>
+        <a class="btn btn-tinted" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Kurulum kılavuzunu açın</a>
       </div>
     </div>
   </div>

@@ -147,15 +147,19 @@
     <h2 id="run-title">架設你自己的中樞</h2>
     <p class="sub">中樞是一個資料夾裡的一個 Docker Compose 堆疊，你可以備份它，並用一個壓縮檔把它遷移到另一台伺服器。</p>
     <div class="split">
-      
+      <div class="card wide">
+        <h3>一個指令安裝</h3>
+        <pre class="cmd" dir="ltr"><code>curl -fsSL https://familyhub.devxpro.net/install.sh | sudo bash</code></pre>
+        <p class="note">在你的伺服器上以 root 身分執行。</p>
+      </div>
       <div class="card">
         <h3>你需要準備</h3>
         <ul class="checks"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>一台約 4 GB 記憶體的 Linux 伺服器。</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Docker 28.0.2 或更新版本，並安裝 Compose 外掛程式。</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>一個網域：託管在 Cloudflare（堆疊會執行通道，因此無需開放任何連接埠），或位於你自己的 HTTPS 反向代理之後。</span></li></ul>
       </div>
       <div class="card install">
-        <h3>安裝</h3>
-        <p>複製最新版本並執行其安裝程式。安裝指南會一步步帶你完成，從第一個通行密鑰到備份和升級。</p>
-        <a class="btn btn-filled" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">打開安裝指南</a>
+        <h3>分步驟</h3>
+        <p>想看到每一步？複製最新版本，自己執行它的安裝程式：安裝指南涵蓋了全部內容，從第一個通行密鑰到備份和升級。</p>
+        <a class="btn btn-tinted" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">打開安裝指南</a>
       </div>
     </div>
   </div>

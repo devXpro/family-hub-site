@@ -147,15 +147,19 @@
     <h2 id="run-title">Run your own hub</h2>
     <p class="sub">The hub is one Docker Compose stack in one folder, which you can back up and move to another server with a single archive.</p>
     <div class="split">
-      
+      <div class="card wide">
+        <h3>Install with one command</h3>
+        <pre class="cmd" dir="ltr"><code>curl -fsSL https://familyhub.devxpro.net/install.sh | sudo bash</code></pre>
+        <p class="note">Run it on your server as root.</p>
+      </div>
       <div class="card">
         <h3>What you need</h3>
         <ul class="checks"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>A Linux server with about 4 GB of RAM.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Docker 28.0.2 or later, with the Compose plugin.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>A domain: on Cloudflare (the stack runs a tunnel, so no ports need to be open) or behind your own HTTPS reverse proxy.</span></li></ul>
       </div>
       <div class="card install">
-        <h3>Install</h3>
-        <p>Clone the latest release and run its installer. The install guide walks you through it, from the first passkey to backups and upgrades.</p>
-        <a class="btn btn-filled" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Open the install guide</a>
+        <h3>Step by step</h3>
+        <p>Prefer to see every step? Clone the latest release and run its installer yourself: the install guide covers it, from the first passkey to backups and upgrades.</p>
+        <a class="btn btn-tinted" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Open the install guide</a>
       </div>
     </div>
   </div>

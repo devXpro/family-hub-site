@@ -147,15 +147,19 @@
     <h2 id="run-title">Monte o seu hub</h2>
     <p class="sub">O hub é uma única stack do Docker Compose em uma única pasta, que você pode copiar e levar para outro servidor com um só arquivo compactado.</p>
     <div class="split">
-      
+      <div class="card wide">
+        <h3>Instale com um único comando</h3>
+        <pre class="cmd" dir="ltr"><code>curl -fsSL https://familyhub.devxpro.net/install.sh | sudo bash</code></pre>
+        <p class="note">Execute no seu servidor como root.</p>
+      </div>
       <div class="card">
         <h3>O que você precisa</h3>
         <ul class="checks"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Um servidor Linux com cerca de 4 GB de RAM.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Docker 28.0.2 ou posterior, com o plugin Compose.</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Um domínio: no Cloudflare (a stack executa um túnel, então nenhuma porta precisa ser aberta) ou atrás do seu próprio proxy reverso HTTPS.</span></li></ul>
       </div>
       <div class="card install">
-        <h3>Instalação</h3>
-        <p>Clone a versão mais recente e execute o instalador dela. O guia de instalação acompanha você, da primeira chave de acesso aos backups e às atualizações.</p>
-        <a class="btn btn-filled" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Abrir o guia de instalação</a>
+        <h3>Passo a passo</h3>
+        <p>Prefere ver cada passo? Clone a versão mais recente e execute você mesmo o instalador: o guia de instalação cobre tudo, da primeira chave de acesso aos backups e às atualizações.</p>
+        <a class="btn btn-tinted" href="https://github.com/devXpro/family-hub/blob/main/docs/INSTALL.md">Abrir o guia de instalação</a>
       </div>
     </div>
   </div>
