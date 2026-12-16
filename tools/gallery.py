@@ -4,8 +4,9 @@
 
 For every language of the site (each site/l10n/<lang>.json; {lang} in both arguments stands for its code), the PNG
 cards of the --images folder, in name order (01.png … 10.png, 1320 × 2868), become
-site/assets/gallery/<lang>/01.webp … at 660 × 1434, twice a 330 px wide card, through cwebp (libwebp,
-`brew install webp`) like the site's other WebP images. A card's headline, the "title" of its entry in the --captions
+site/assets/gallery/<lang>/01.webp … at 660 × 1434, twice a 330 px wide card, and 01-2x.webp … at their full
+1320 × 2868 for phones with 3x screens (the page's srcset), through cwebp (libwebp, `brew install webp`) like the
+site's other WebP images. A card's headline, the "title" of its entry in the --captions
 file (a JSON list, one entry per card, in the same order) without the {…} highlight marks and the line breaks, becomes
 its alt text: "screens.cards" in the language's l10n file. Re-run it whenever the gallery changes; the old cards of a
 language are removed first.
@@ -26,6 +27,7 @@ OUT = REPO / "site" / "assets" / "gallery"
 SOURCE = (1320, 2868)  # the App Store's 6.9-inch iPhone size
 SIZE = (660, 1434)  # site/build.py writes these as the cards' width and height
 QUALITY = 90  # about 45 to 100 KB a card
+QUALITY_2X = 75  # the full-size copies: about 100 KB a card, as sharp as 90 once a 3x screen scales them down
 CJK_PUNCT = "，。、？！：；"  # a line break right after one of these joins without a space
 
 
@@ -69,12 +71,15 @@ def main() -> None:
             subprocess.run(["cwebp", "-quiet", "-q", str(QUALITY), "-m", "6", "-sharp_yuv", "-metadata", "none",
                             "-resize", str(SIZE[0]), str(SIZE[1]), str(card), "-o", str(out / f"{i:02}.webp")],
                            check=True)
+            subprocess.run(["cwebp", "-quiet", "-q", str(QUALITY_2X), "-m", "6", "-sharp_yuv", "-metadata", "none",
+                            str(card), "-o", str(out / f"{i:02}-2x.webp")], check=True)
 
         texts = json.loads(l10n.read_text())
         texts["screens"]["cards"] = titles
         l10n.write_text(json.dumps(texts, ensure_ascii=False, indent=2) + "\n")
-        kb = [f.stat().st_size // 1024 for f in sorted(out.glob("*.webp"))]
-        print(f"{lang}: {len(kb)} cards, {min(kb)} to {max(kb)} KB, {sum(kb)} KB in all")
+        kb = [f.stat().st_size // 1024 for f in sorted(out.glob("[0-9][0-9].webp"))]
+        kb2 = [f.stat().st_size // 1024 for f in sorted(out.glob("*-2x.webp"))]
+        print(f"{lang}: {len(kb)} cards, {min(kb)} to {max(kb)} KB, {sum(kb)} KB in all; full size {sum(kb2)} KB")
 
 
 if __name__ == "__main__":

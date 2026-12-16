@@ -66,7 +66,8 @@ ICONS = {
 FEATURE_ICONS = [("key", "blue"), ("family", "green"), ("link", "purple"), ("bell", "pink"), ("globe", "teal"),
                  ("code", "indigo")]
 
-CARD = (660, 1434)  # the gallery's cards, as tools/gallery.py makes them
+CARD = (660, 1434)  # the gallery's cards, as tools/gallery.py makes them; NN-2x.webp twice as large, for 3x screens
+CARD_SIZES = "(min-width: 1024px) 250px, (min-width: 422px) 300px, calc((100vw - 32px) / 1.3)"  # as site.css --card
 # Open Graph locales (language_TERRITORY), for og:locale and og:locale:alternate
 OG_LOCALES = {"en": "en_US", "ru": "ru_RU", "uk": "uk_UA", "pl": "pl_PL", "de": "de_DE", "es": "es_ES", "fr": "fr_FR",
               "it": "it_IT", "pt-BR": "pt_BR", "nl": "nl_NL", "tr": "tr_TR", "ar": "ar_AR", "zh-Hans": "zh_CN",
@@ -79,10 +80,16 @@ def esc(s: str) -> str:
     return html.escape(s, quote=True)
 
 
-def shot(root: str, name: str, attrs: str) -> str:
-    """A screenshot with its dark twin (`<name>-dark.webp`), chosen by the visitor's colour scheme."""
-    return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{root}assets/shots/{name}-dark.webp">'
-            f'<img src="{root}assets/shots/{name}.webp" {attrs}></picture>')
+def shot(root: str, name: str, attrs: str, width: int = 0, sizes: str = "") -> str:
+    """A screenshot with its dark twin (`<name>-dark.webp`), chosen by the visitor's colour scheme. With sizes, each also
+    has a copy twice as wide (`-2x.webp`) for sharp 2x screens; width is the 1x copy's."""
+    def srcset(n: str) -> str:
+        base = f"{root}assets/shots/{n}"
+        return f"{base}.webp {width}w, {base}-2x.webp {width * 2}w" if sizes else f"{base}.webp"
+    s = f' sizes="{sizes}"' if sizes else ""
+    img_set = f' srcset="{srcset(name)}"{s}' if sizes else ""
+    return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{srcset(name + "-dark")}"{s}>'
+            f'<img src="{root}assets/shots/{name}.webp"{img_set} {attrs}></picture>')
 
 
 def icon(name: str, cls: str = "ic") -> str:
@@ -314,15 +321,19 @@ class Site:
     <p class="app-line">{md(h["appLine"], links)}</p>
   </div>
   <div class="stage" role="group" aria-label="{esc(h["stageLabel"])}">
-    {shot(root, "web-list", f'class="web" alt="{esc(h["webAlt"])}" width="1440" height="900" fetchpriority="high"')}
+    {shot(root, "web-list", f'class="web" alt="{esc(h["webAlt"])}" width="1440" height="900" fetchpriority="high"',
+          1440, "(min-width: 1040px) 859px, (min-width: 600px) calc(88vw - 36px), calc(100vw - 40px)")}
     {shot(root, "app-list", f'class="phone" alt="{esc(h["appAlt"])}" width="600" height="1305"')}
   </div>
 </section>"""
 
         # The App Store gallery of the page's language (tools/gallery.py), each card's headline as its alt text.
+        # Full-size copies for 3x phones; the cards past the first screenful wait for everything else
+        gallery = f"{root}assets/gallery/{code}"
         cards = "".join(
-            f'<li><img src="{root}assets/gallery/{code}/{i:02}.webp" alt="{esc(alt)}" width="{CARD[0]}" '
-            f'height="{CARD[1]}" loading="lazy"></li>'
+            f'<li><img src="{gallery}/{i:02}.webp" srcset="{gallery}/{i:02}.webp {CARD[0]}w, '
+            f'{gallery}/{i:02}-2x.webp {CARD[0] * 2}w" sizes="{CARD_SIZES}" alt="{esc(alt)}" width="{CARD[0]}" '
+            f'height="{CARD[1]}" loading="lazy"{" fetchpriority=\"low\"" if i >= 4 else ""}></li>'
             for i, alt in enumerate(s["cards"], 1)
         )
         screens = f"""<section class="screens" aria-labelledby="screens-title">
