@@ -36,7 +36,7 @@
     "lead": "Family Hub koppelt de diensten die je gezin gebruikt aan ChatGPT en Claude, logt iedereen in met een passkey en bewaart de gegevens van elk gezin op je eigen server. Met een native app voor iPhone en Apple Watch.",
     "ctaDemo": "Probeer de demo",
     "ctaRun": "Draai je eigen hub",
-    "appLine": "**Family Hub AI** voor iPhone en Apple Watch maakt verbinding met de hub van je gezin; de ingebouwde demo werkt ook zonder hub.",
+    "appLine": "**Family Hub AI** voor iPhone en Apple Watch maakt verbinding met de hub van je gezin; de ingebouwde demo werkt ook zonder hub.",
     "stageLabel": "Family Hub op het web en op iPhone",
     "webAlt": "De web-app: een tabblad Herinneringen met rijen voor vandaag, binnenkort en later, elk met een tijd en de mensen voor wie het is.",
     "appAlt": "De iPhone-app: hetzelfde tabblad Herinneringen met een belherinnering voor Bella om 21:15."
@@ -166,9 +166,9 @@
     "guideTitle": "Installatie",
     "installTitle": "Installeer met één opdracht",
     "installNote": "Voer hem als root uit op je server.",
-    "today": "Kloon de nieuwste release en start de installer. [De installatiegids](@installDoc) loopt alles met je door, van de eerste passkey tot back-ups en upgrades.",
+    "today": "Kloon de nieuwste release en start de installer. De installatiegids loopt alles met je door, van de eerste passkey tot back-ups en upgrades.",
     "manualTitle": "Stap voor stap",
-    "manual": "Wil je elke stap zien? Kloon de nieuwste release en start de installer zelf: [de installatiegids](@installDoc) behandelt alles, van de eerste passkey tot back-ups en upgrades.",
+    "manual": "Wil je elke stap zien? Kloon de nieuwste release en start de installer zelf: de installatiegids behandelt alles, van de eerste passkey tot back-ups en upgrades.",
     "todayLink": "Open de installatiegids"
   },
   "try": {

@@ -36,7 +36,7 @@
     "lead": "O Family Hub conecta os serviços que sua família usa ao ChatGPT e ao Claude, faz o login de todos com uma chave de acesso e guarda os dados de cada família no seu próprio servidor. Com um app nativo para iPhone e Apple Watch.",
     "ctaDemo": "Experimentar a demo",
     "ctaRun": "Monte o seu hub",
-    "appLine": "O **Family Hub AI** para iPhone e Apple Watch se conecta ao hub da sua família, e a demo integrada funciona mesmo sem hub.",
+    "appLine": "O **Family Hub AI** para iPhone e Apple Watch se conecta ao hub da sua família, e a demo integrada funciona mesmo sem hub.",
     "stageLabel": "O Family Hub na web e no iPhone",
     "webAlt": "O app web: uma aba Lembretes com linhas para hoje, em breve e mais tarde, cada uma com um horário e as pessoas a quem se destina.",
     "appAlt": "O app para iPhone: a mesma aba Lembretes com um lembrete com chamada para a Bella às 21:15."
@@ -166,9 +166,9 @@
     "guideTitle": "Instalação",
     "installTitle": "Instale com um único comando",
     "installNote": "Execute no seu servidor como root.",
-    "today": "Clone a versão mais recente e execute o instalador dela. [O guia de instalação](@installDoc) acompanha você, da primeira chave de acesso aos backups e às atualizações.",
+    "today": "Clone a versão mais recente e execute o instalador dela. O guia de instalação acompanha você, da primeira chave de acesso aos backups e às atualizações.",
     "manualTitle": "Passo a passo",
-    "manual": "Prefere ver cada passo? Clone a versão mais recente e execute você mesmo o instalador: [o guia de instalação](@installDoc) cobre tudo, da primeira chave de acesso aos backups e às atualizações.",
+    "manual": "Prefere ver cada passo? Clone a versão mais recente e execute você mesmo o instalador: o guia de instalação cobre tudo, da primeira chave de acesso aos backups e às atualizações.",
     "todayLink": "Abrir o guia de instalação"
   },
   "try": {

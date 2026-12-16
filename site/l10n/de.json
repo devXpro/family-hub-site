@@ -36,7 +36,7 @@
     "lead": "Family Hub verbindet die Dienste deiner Familie mit ChatGPT und Claude, meldet alle mit einem Passkey an und hält die Daten jeder Familie auf deinem eigenen Server. Mit einer nativen App für iPhone und Apple Watch.",
     "ctaDemo": "Demo ausprobieren",
     "ctaRun": "Eigenen Hub betreiben",
-    "appLine": "**Family Hub AI** für iPhone und Apple Watch verbindet sich mit dem Hub deiner Familie; die eingebaute Demo funktioniert auch ohne Hub.",
+    "appLine": "**Family Hub AI** für iPhone und Apple Watch verbindet sich mit dem Hub deiner Familie; die eingebaute Demo funktioniert auch ohne Hub.",
     "stageLabel": "Family Hub im Web und auf dem iPhone",
     "webAlt": "Die Web-App: ein Tab „Erinnerungen“ mit Zeilen für heute, bald und später, jede mit einer Uhrzeit und den Personen, für die sie gilt.",
     "appAlt": "Die iPhone-App: derselbe Tab „Erinnerungen“ mit einer Anruf-Erinnerung für Bella um 21:15 Uhr."
@@ -166,9 +166,9 @@
     "guideTitle": "Installation",
     "installTitle": "Mit einem Befehl installieren",
     "installNote": "Führe ihn als root auf deinem Server aus.",
-    "today": "Klone das neueste Release und starte seinen Installer. [Die Installationsanleitung](@installDoc) führt dich durch alles, vom ersten Passkey bis zu Backups und Upgrades.",
+    "today": "Klone das neueste Release und starte seinen Installer. Die Installationsanleitung führt dich durch alles, vom ersten Passkey bis zu Backups und Upgrades.",
     "manualTitle": "Schritt für Schritt",
-    "manual": "Du willst jeden Schritt sehen? Klone das neueste Release und starte seinen Installer selbst: [die Installationsanleitung](@installDoc) deckt alles ab, vom ersten Passkey bis zu Backups und Upgrades.",
+    "manual": "Du willst jeden Schritt sehen? Klone das neueste Release und starte seinen Installer selbst: die Installationsanleitung deckt alles ab, vom ersten Passkey bis zu Backups und Upgrades.",
     "todayLink": "Installationsanleitung öffnen"
   },
   "try": {

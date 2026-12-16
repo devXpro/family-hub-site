@@ -36,7 +36,7 @@
     "lead": "Family Hub 将你的家庭使用的服务连接到 ChatGPT 和 Claude，让每个人用通行密钥登录，并把每个家庭的数据保存在你自己的服务器上。并提供适用于 iPhone 和 Apple Watch 的原生 App。",
     "ctaDemo": "试用演示",
     "ctaRun": "搭建你自己的中枢",
-    "appLine": "**Family Hub AI** 适用于 iPhone 和 Apple Watch，可连接你家庭的中枢；内置演示无需中枢也能使用。",
+    "appLine": "**Family Hub AI** 适用于 iPhone 和 Apple Watch，可连接你家庭的中枢；内置演示无需中枢也能使用。",
     "stageLabel": "网页版和 iPhone 上的 Family Hub",
     "webAlt": "网页版 App：提醒事项标签页，分为今天、即将到来和稍后的几行，每行都有时间和相关的人。",
     "appAlt": "iPhone App：同一个提醒事项标签页，其中有一条在 21:15 提醒 Bella 的来电提醒。"
@@ -166,9 +166,9 @@
     "guideTitle": "安装",
     "installTitle": "一条命令安装",
     "installNote": "在你的服务器上以 root 身份运行。",
-    "today": "克隆最新版本并运行其安装程序。[安装指南](@installDoc)会一步步带你完成，从第一个通行密钥到备份和升级。",
+    "today": "克隆最新版本并运行其安装程序。安装指南会一步步带你完成，从第一个通行密钥到备份和升级。",
     "manualTitle": "分步骤",
-    "manual": "想看到每一步？克隆最新版本，自己运行它的安装程序：[安装指南](@installDoc)涵盖了全部内容，从第一个通行密钥到备份和升级。",
+    "manual": "想看到每一步？克隆最新版本，自己运行它的安装程序：安装指南涵盖了全部内容，从第一个通行密钥到备份和升级。",
     "todayLink": "打开安装指南"
   },
   "try": {

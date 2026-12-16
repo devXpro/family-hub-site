@@ -36,7 +36,7 @@
     "lead": "Family Hub łączy usługi, z których korzysta Twoja rodzina, z ChatGPT i Claude, loguje wszystkich kluczem dostępu i trzyma dane każdej rodziny na Twoim własnym serwerze. Z natywną aplikacją na iPhone’a i Apple Watch.",
     "ctaDemo": "Wypróbuj wersję demo",
     "ctaRun": "Uruchom własny hub",
-    "appLine": "**Family Hub AI** na iPhone’a i Apple Watch łączy się z hubem Twojej rodziny, a wbudowana wersja demo działa także bez niego.",
+    "appLine": "**Family Hub AI** na iPhone’a i Apple Watch łączy się z hubem Twojej rodziny, a wbudowana wersja demo działa także bez niego.",
     "stageLabel": "Family Hub w sieci i na iPhonie",
     "webAlt": "Aplikacja webowa: karta Przypomnienia z wierszami na dziś, wkrótce i później, każdy z godziną i osobami, których dotyczy.",
     "appAlt": "Aplikacja na iPhone’a: ta sama karta Przypomnienia z przypomnieniem z dzwonkiem dla Belli na 21:15."
@@ -166,9 +166,9 @@
     "guideTitle": "Instalacja",
     "installTitle": "Instalacja jednym poleceniem",
     "installNote": "Uruchom je na swoim serwerze jako root.",
-    "today": "Sklonuj najnowsze wydanie i uruchom jego instalator. [Poradnik instalacji](@installDoc) przeprowadzi Cię przez wszystko: od pierwszego klucza dostępu po kopie zapasowe i aktualizacje.",
+    "today": "Sklonuj najnowsze wydanie i uruchom jego instalator. Poradnik instalacji przeprowadzi Cię przez wszystko: od pierwszego klucza dostępu po kopie zapasowe i aktualizacje.",
     "manualTitle": "Krok po kroku",
-    "manual": "Wolisz widzieć każdy krok? Sklonuj najnowsze wydanie i uruchom jego instalator samodzielnie: [poradnik instalacji](@installDoc) opisuje wszystko, od pierwszego klucza dostępu po kopie zapasowe i aktualizacje.",
+    "manual": "Wolisz widzieć każdy krok? Sklonuj najnowsze wydanie i uruchom jego instalator samodzielnie: poradnik instalacji opisuje wszystko, od pierwszego klucza dostępu po kopie zapasowe i aktualizacje.",
     "todayLink": "Otwórz poradnik instalacji"
   },
   "try": {

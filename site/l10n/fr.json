@@ -36,7 +36,7 @@
     "lead": "Family Hub relie les services qu’utilise votre famille à ChatGPT et Claude, connecte chacun avec une clé d’accès et garde les données de chaque famille sur votre propre serveur. Avec une app native pour iPhone et Apple Watch.",
     "ctaDemo": "Essayer la démo",
     "ctaRun": "Installer votre propre hub",
-    "appLine": "**Family Hub AI** pour iPhone et Apple Watch se connecte au hub de votre famille, et sa démo intégrée fonctionne même sans hub.",
+    "appLine": "**Family Hub AI** pour iPhone et Apple Watch se connecte au hub de votre famille, et sa démo intégrée fonctionne même sans hub.",
     "stageLabel": "Family Hub sur le web et sur iPhone",
     "webAlt": "L’app web : un onglet Rappels avec des lignes pour aujourd’hui, bientôt et plus tard, chacune avec une heure et les personnes concernées.",
     "appAlt": "L’app iPhone : le même onglet Rappels avec un rappel par appel pour Bella à 21:15."
@@ -166,9 +166,9 @@
     "guideTitle": "Installation",
     "installTitle": "Installer avec une seule commande",
     "installNote": "Lancez-la sur votre serveur en tant que root.",
-    "today": "Clonez la dernière version et lancez son installateur. [Le guide d’installation](@installDoc) vous accompagne, de la première clé d’accès aux sauvegardes et aux mises à jour.",
+    "today": "Clonez la dernière version et lancez son installateur. Le guide d’installation vous accompagne, de la première clé d’accès aux sauvegardes et aux mises à jour.",
     "manualTitle": "Pas à pas",
-    "manual": "Vous préférez voir chaque étape ? Clonez la dernière version et lancez vous-même son installateur : [le guide d’installation](@installDoc) explique tout, de la première clé d’accès aux sauvegardes et aux mises à jour.",
+    "manual": "Vous préférez voir chaque étape ? Clonez la dernière version et lancez vous-même son installateur : le guide d’installation explique tout, de la première clé d’accès aux sauvegardes et aux mises à jour.",
     "todayLink": "Ouvrir le guide d’installation"
   },
   "try": {

@@ -195,7 +195,7 @@ class Site:
             nav = f'<nav class="sections" aria-label="{esc(n["label"])}"><ul>{items}</ul></nav>'
         return f"""<a class="skip" href="#main">{esc(t["common"]["skip"])}</a>
 <header class="top">
-  <div class="bar">
+  <div class="bar{" has-nav" if nav else ""}">
     <a class="brand" href="{home}" aria-label="{esc(t["common"]["home"])}"><img src="{root}assets/icon-64.png" alt="" width="32" height="32"><span>Family Hub</span></a>
     {nav}
     <div class="tools">
@@ -427,15 +427,20 @@ class Site:
 
         need = "".join(f"<li>{icon('check')}<span>{md(x, links)}</span></li>" for x in r["need"])
         if self.cfg["install"]["live"]:
-            install = f"""<div class="card">
+            # The command first, on a row of its own so that it fits on one line on a desktop; the guide beside the
+            # needs, for those who want to see every step
+            command = f"""<div class="card wide">
         <h3>{esc(r["installTitle"])}</h3>
         <pre class="cmd" dir="ltr"><code>{esc(self.cfg["install"]["command"])}</code></pre>
         <p class="note">{md(r["installNote"], links)}</p>
-        <h3 class="today">{esc(r["manualTitle"])}</h3>
+      </div>"""
+            install = f"""<div class="card install">
+        <h3>{esc(r["manualTitle"])}</h3>
         <p>{md(r["manual"], links)}</p>
         <a class="btn btn-tinted" href="{self.gh["installDoc"]}">{esc(r["todayLink"])}</a>
       </div>"""
         else:  # until the one-command install is live, the install guide is the way in
+            command = ""
             install = f"""<div class="card install">
         <h3>{esc(r["guideTitle"])}</h3>
         <p>{md(r["today"], links)}</p>
@@ -446,6 +451,7 @@ class Site:
     <h2 id="run-title">{esc(r["title"])}</h2>
     <p class="sub">{md(r["lead"], links)}</p>
     <div class="split">
+      {command}
       <div class="card">
         <h3>{esc(r["needTitle"])}</h3>
         <ul class="checks">{need}</ul>
