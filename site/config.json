@@ -9,7 +9,7 @@
   },
   "install": {
     "command": "curl -fsSL https://familyhub.devxpro.net/install.sh | sudo bash",
-    "live": false
+    "live": true
   },
   "modules": [
     {
