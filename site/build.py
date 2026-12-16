@@ -67,6 +67,11 @@ FEATURE_ICONS = [("key", "blue"), ("family", "green"), ("link", "purple"), ("bel
                  ("code", "indigo")]
 
 CARD = (660, 1434)  # the gallery's cards, as tools/gallery.py makes them
+# Open Graph locales (language_TERRITORY), for og:locale and og:locale:alternate
+OG_LOCALES = {"en": "en_US", "ru": "ru_RU", "uk": "uk_UA", "pl": "pl_PL", "de": "de_DE", "es": "es_ES", "fr": "fr_FR",
+              "it": "it_IT", "pt-BR": "pt_BR", "nl": "nl_NL", "tr": "tr_TR", "ar": "ar_AR", "zh-Hans": "zh_CN",
+              "zh-Hant": "zh_TW"}
+OG_IMAGE = ("assets/og-image.jpg", 1200, 630)  # the link preview: the app icon and name over the gallery's landscape
 BADGE_H = 50  # the App Store badge's height on the page, in CSS pixels (Apple's minimum is 40)
 
 
@@ -227,6 +232,9 @@ class Site:
         if len(alternates) > 1:
             alt = "\n".join(f'<link rel="alternate" hreflang="{c}" href="{self.url(p)}">' for c, p in alternates)
             alt += f'\n<link rel="alternate" hreflang="x-default" href="{self.url(alternates[0][1])}">'
+        image_alt = esc(self.texts[code]["meta"]["imageAlt"])
+        locales = f'<meta property="og:locale" content="{OG_LOCALES[code]}">' + "".join(
+            f'\n<meta property="og:locale:alternate" content="{OG_LOCALES[c]}">' for c, _ in alternates if c != code)
         smart = ""
         if self.cfg["appStore"]["live"]:
             smart = f'<meta name="apple-itunes-app" content="app-id={esc(self.cfg["appStore"]["id"])}">'
@@ -250,9 +258,16 @@ class Site:
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{self.url(path)}">
-<meta property="og:image" content="{self.url("assets/icon-512.jpg")}">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="{root}assets/icon-32.png" sizes="32x32">
+{locales}
+<meta property="og:image" content="{self.url(OG_IMAGE[0])}">
+<meta property="og:image:width" content="{OG_IMAGE[1]}">
+<meta property="og:image:height" content="{OG_IMAGE[2]}">
+<meta property="og:image:alt" content="{image_alt}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="{image_alt}">
+<link rel="icon" href="{root}favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="{root}assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="{root}assets/icon-512.png" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" href="{root}assets/icon-180.png">
 <link rel="stylesheet" href="{root}assets/site.css">
 {extra_head}
@@ -451,19 +466,26 @@ class Site:
         faq = self.faq_section("faq", q["title"], q["items"], links)
         main = f'<main id="main">\n{hero}\n{screens}\n{how}\n{features}\n{modules}\n{run}\n{try_it}\n{faq}\n</main>'
         body = self.header(t, code, root, "landing", True) + "\n" + main + "\n" + self.footer(t, code, root)
-        jsonld = json.dumps({
-            "@context": "https://schema.org",
+        free = {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+        graph = [{
             "@type": "SoftwareApplication",
             "name": "Family Hub",
             "applicationCategory": "LifestyleApplication",
             "operatingSystem": "Linux, iOS, watchOS",
             "description": t["meta"]["description"],
-            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+            "offers": free,
             "license": "https://opensource.org/licenses/MIT",
             "url": self.url(lang_path(code)),
-            "image": self.url("assets/icon-512.jpg"),
+            "image": self.url("assets/icon-512.png"),
             "inLanguage": code,
-        }, ensure_ascii=False).replace("</", "<\\/")
+        }]
+        if self.cfg["appStore"]["live"]:  # the app itself, on the App Store
+            store = self.cfg["appStore"]["url"]
+            graph.append({"@type": "MobileApplication", "name": "Family Hub AI", "applicationCategory":
+                          "LifestyleApplication", "operatingSystem": "iOS, watchOS", "offers": free, "url": store,
+                          "installUrl": store, "downloadUrl": store, "image": self.url("assets/icon-512.png")})
+        jsonld = json.dumps({"@context": "https://schema.org", "@graph": graph},
+                            ensure_ascii=False).replace("</", "<\\/")
         return self.document(
             code=code, rtl=rtl, root=root, path=lang_path(code), title=t["meta"]["title"],
             description=t["meta"]["description"], body=body,
@@ -628,7 +650,8 @@ def main() -> None:
     (out / "privacy" / "index.html").write_text(site.privacy_page())
     (out / "404.html").write_text(site.not_found())
 
-    shutil.copytree(HERE / "assets", out / "assets", ignore=shutil.ignore_patterns("badges", ".*"))
+    shutil.copytree(HERE / "assets", out / "assets", ignore=shutil.ignore_patterns("badges", "favicon.ico", ".*"))
+    shutil.copy(HERE / "assets" / "favicon.ico", out / "favicon.ico")  # browsers ask the root for it
     (out / "assets" / "badges").mkdir()
     for _, badge, _ in langs:
         shutil.copy(HERE / "assets" / "badges" / f"badge-{badge}.svg", out / "assets" / "badges")

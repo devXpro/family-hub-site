@@ -4,6 +4,7 @@
   "meta": {
     "title": "Family Hub : le hub de votre famille pour les assistants IA",
     "description": "Family Hub relie les services de votre famille à ChatGPT et Claude, avec des clés d’accès et vos données sur votre serveur. Open source, app pour iPhone.",
+    "imageAlt": "L’icône et le nom de Family Hub au-dessus d’un paysage nocturne : des maisonnettes sur des collines vertes, reliées par un chemin sinueux.",
     "supportTitle": "Assistance · Family Hub",
     "supportDescription": "De l’aide pour Family Hub et l’app Family Hub AI : questions, signalements de bugs et signalements de sécurité."
   },

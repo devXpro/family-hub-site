@@ -4,6 +4,7 @@
   "meta": {
     "title": "Family Hub：專屬於你家庭的 AI 助理中樞",
     "description": "Family Hub 將你的家庭使用的服務連接到 ChatGPT 和 Claude，讓每個人以通行密鑰登入，並把每個家庭的資料保存在你自己的伺服器上。開放原始碼、自行代管，並提供適用於 iPhone 和 Apple Watch 的 App。",
+    "imageAlt": "Family Hub 的圖示和名稱，下方是夜色中的風景：綠色山丘上的小房子，由一條蜿蜒的小路相連。",
     "supportTitle": "支援 · Family Hub",
     "supportDescription": "取得 Family Hub 和 Family Hub AI App 的協助：問題、錯誤回報和安全性回報。"
   },
