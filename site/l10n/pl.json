@@ -190,7 +190,7 @@
       ],
       [
         "Co widzi przekaźnik powiadomień?",
-        "Apple dostarcza powiadomienia do aplikacji tylko na podstawie klucza jej twórcy, więc huby wysyłają je przez przekaźnik twórcy pod adresem `push.devxpro.net`. Każdy hub pieczętuje każde powiadomienie kluczem, który ma tylko Twoje urządzenie. Przekaźnik i Apple widzą token urządzenia, adres i klucz huba, czas oraz zapieczętowane bajty: nigdy treści, usługi ani Twojego imienia. Przekaźnik niczego nie zapisuje na dysku i loguje tylko krótkie skróty. Hub może też wyłączyć powiadomienia. Szczegóły: [docs/PUSH.md](@pushDoc)."
+        "Apple dostarcza powiadomienia do aplikacji tylko na podstawie klucza jej twórcy, więc huby wysyłają je przez przekaźnik twórcy pod adresem `push.devxpro.net`. Każdy hub pieczętuje każde powiadomienie kluczem, który ma tylko Twoje urządzenie. Przekaźnik widzi token urządzenia, adres i klucz huba, czas oraz zapieczętowane bajty, a Apple jeszcze mniej: nigdy treści, usługi ani Twojego imienia. To, co przekaźnik przechowuje, trzyma tylko w pamięci, a log, który Docker rotuje na jego serwerze, ma jedną linię na powiadomienie: krótkie skróty, ale bez tokenów, kluczy, adresów IP i treści. Hub może też wyłączyć powiadomienia. Szczegóły: [docs/PUSH.md](@pushDoc)."
       ],
       [
         "Czy jest aplikacja na Androida?",

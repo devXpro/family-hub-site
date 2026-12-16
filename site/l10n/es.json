@@ -190,7 +190,7 @@
       ],
       [
         "¿Qué ve el relé de notificaciones push?",
-        "Apple entrega las notificaciones a la app solo con la clave de su desarrollador, así que los hubs las envían a través del relé del desarrollador en `push.devxpro.net`. Cada hub sella cada notificación con una clave que solo tiene tu dispositivo. El relé, y Apple, ven un token de dispositivo, la dirección y la clave del hub, la hora y bytes sellados: nunca el texto, el servicio ni tu nombre. El relé no escribe nada en disco y solo registra hashes cortos. Un hub también puede desactivar las notificaciones. Detalles: [docs/PUSH.md](@pushDoc)."
+        "Apple entrega las notificaciones a la app solo con la clave de su desarrollador, así que los hubs las envían a través del relé del desarrollador en `push.devxpro.net`. Cada hub sella cada notificación con una clave que solo tiene tu dispositivo. El relé ve un token de dispositivo, la dirección y la clave del hub, la hora y bytes sellados, y Apple todavía menos: nunca el texto, el servicio ni tu nombre. Lo que el relé guarda lo mantiene solo en memoria; el registro que Docker rota en su servidor tiene una línea por notificación: hashes cortos, pero ningún token, clave, dirección IP ni contenido. Un hub también puede desactivar las notificaciones. Detalles: [docs/PUSH.md](@pushDoc)."
       ],
       [
         "¿Hay una app para Android?",

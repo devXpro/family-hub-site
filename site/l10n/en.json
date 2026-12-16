@@ -190,7 +190,7 @@
       ],
       [
         "What does the push relay see?",
-        "Apple delivers notifications to the app only from its developer's key, so hubs send them through the developer's relay at `push.devxpro.net`. Each hub seals every notification with a key that only your device has. The relay, and Apple, see a device token, the hub's address and key, the time and sealed bytes: never the text, the service or your name. The relay writes nothing to disk and logs only short hashes. A hub can also turn notifications off. Details: [docs/PUSH.md](@pushDoc)."
+        "Apple delivers notifications to the app only from its developer's key, so hubs send them through the developer's relay at `push.devxpro.net`. Each hub seals every notification with a key that only your device has. The relay sees a device token, the hub's address and key, the time and sealed bytes, and Apple even less: never the text, the service or your name. What the relay keeps, it keeps in memory only; the log Docker rotates on its server holds one line per notification: short hashes, but no token, key, IP address or content. A hub can also turn notifications off. Details: [docs/PUSH.md](@pushDoc)."
       ],
       [
         "Is there an Android app?",

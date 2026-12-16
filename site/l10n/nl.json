@@ -190,7 +190,7 @@
       ],
       [
         "Wat ziet de push-relay?",
-        "Apple bezorgt meldingen alleen bij de app met de sleutel van de ontwikkelaar, dus hubs sturen ze via de relay van de ontwikkelaar op `push.devxpro.net`. Elke hub verzegelt elke melding met een sleutel die alleen jouw apparaat heeft. De relay en Apple zien een apparaattoken, het adres en de sleutel van de hub, het tijdstip en verzegelde bytes: nooit de tekst, de dienst of je naam. De relay schrijft niets naar schijf en logt alleen korte hashes. Een hub kan meldingen ook uitzetten. Details: [docs/PUSH.md](@pushDoc)."
+        "Apple bezorgt meldingen alleen bij de app met de sleutel van de ontwikkelaar, dus hubs sturen ze via de relay van de ontwikkelaar op `push.devxpro.net`. Elke hub verzegelt elke melding met een sleutel die alleen jouw apparaat heeft. De relay ziet een apparaattoken, het adres en de sleutel van de hub, het tijdstip en verzegelde bytes, en Apple nog minder: nooit de tekst, de dienst of je naam. Wat de relay bewaart, houdt hij alleen in het geheugen; het log dat Docker op zijn server roteert, heeft één regel per melding: korte hashes, maar geen token, sleutel, IP-adres of inhoud. Een hub kan meldingen ook uitzetten. Details: [docs/PUSH.md](@pushDoc)."
       ],
       [
         "Is er een Android-app?",

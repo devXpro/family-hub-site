@@ -190,7 +190,7 @@
       ],
       [
         "Que voit le relais push ?",
-        "Apple ne remet des notifications à l’app qu’avec la clé de son développeur ; les hubs les envoient donc via le relais du développeur, à `push.devxpro.net`. Chaque hub scelle chaque notification avec une clé que seul votre appareil possède. Le relais, et Apple, voient un jeton d’appareil, l’adresse et la clé du hub, l’heure et des octets scellés : jamais le texte, le service ni votre nom. Le relais n’écrit rien sur disque et ne journalise que de courts hachages. Un hub peut aussi désactiver les notifications. Détails : [docs/PUSH.md](@pushDoc)."
+        "Apple ne remet des notifications à l’app qu’avec la clé de son développeur ; les hubs les envoient donc via le relais du développeur, à `push.devxpro.net`. Chaque hub scelle chaque notification avec une clé que seul votre appareil possède. Le relais voit un jeton d’appareil, l’adresse et la clé du hub, l’heure et des octets scellés, et Apple encore moins : jamais le texte, le service ni votre nom. Ce que le relais conserve, il le garde uniquement en mémoire ; le journal que Docker fait tourner sur son serveur compte une ligne par notification : de courts hachages, mais aucun jeton, aucune clé, aucune adresse IP ni aucun contenu. Un hub peut aussi désactiver les notifications. Détails : [docs/PUSH.md](@pushDoc)."
       ],
       [
         "Y a-t-il une app Android ?",

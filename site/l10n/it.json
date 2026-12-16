@@ -190,7 +190,7 @@
       ],
       [
         "Cosa vede il relay push?",
-        "Apple consegna le notifiche all’app solo con la chiave del suo sviluppatore, quindi gli hub le inviano tramite il relay dello sviluppatore, su `push.devxpro.net`. Ogni hub sigilla ogni notifica con una chiave che ha solo il tuo dispositivo. Il relay, e Apple, vedono un token del dispositivo, l’indirizzo e la chiave dell’hub, l’ora e byte sigillati: mai il testo, il servizio o il tuo nome. Il relay non scrive nulla su disco e registra solo hash brevi. Un hub può anche disattivare le notifiche. Dettagli: [docs/PUSH.md](@pushDoc)."
+        "Apple consegna le notifiche all’app solo con la chiave del suo sviluppatore, quindi gli hub le inviano tramite il relay dello sviluppatore, su `push.devxpro.net`. Ogni hub sigilla ogni notifica con una chiave che ha solo il tuo dispositivo. Il relay vede un token del dispositivo, l’indirizzo e la chiave dell’hub, l’ora e byte sigillati, e Apple ancora meno: mai il testo, il servizio o il tuo nome. Ciò che il relay conserva lo tiene solo in memoria; il log che Docker ruota sul suo server ha una riga per notifica: hash brevi, ma nessun token, chiave, indirizzo IP o contenuto. Un hub può anche disattivare le notifiche. Dettagli: [docs/PUSH.md](@pushDoc)."
       ],
       [
         "Esiste un’app per Android?",

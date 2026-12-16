@@ -190,7 +190,7 @@
       ],
       [
         "Push aktarıcısı ne görür?",
-        "Apple, bildirimleri uygulamaya yalnızca geliştiricisinin anahtarıyla iletir; bu yüzden hub’lar bunları geliştiricinin `push.devxpro.net` adresindeki aktarıcısı üzerinden gönderir. Her hub, her bildirimi yalnızca sizin aygıtınızdaki bir anahtarla mühürler. Aktarıcı ve Apple; bir aygıt belirtecini, hub’ın adresini ve anahtarını, zamanı ve mühürlü baytları görür: metni, hizmeti veya adınızı asla. Aktarıcı diske hiçbir şey yazmaz ve yalnızca kısa özetleri kaydeder. Hub bildirimleri kapatabilir de. Ayrıntılar: [docs/PUSH.md](@pushDoc)."
+        "Apple, bildirimleri uygulamaya yalnızca geliştiricisinin anahtarıyla iletir; bu yüzden hub’lar bunları geliştiricinin `push.devxpro.net` adresindeki aktarıcısı üzerinden gönderir. Her hub, her bildirimi yalnızca sizin aygıtınızdaki bir anahtarla mühürler. Aktarıcı bir aygıt belirtecini, hub’ın adresini ve anahtarını, zamanı ve mühürlü baytları görür, Apple ise daha da azını: metni, hizmeti veya adınızı asla. Aktarıcı tuttuğu her şeyi yalnızca bellekte tutar; aktarıcının sunucusunda Docker’ın döndürdüğü günlükte bildirim başına tek satır bulunur: kısa özetler, ama belirteç, anahtar, IP adresi veya içerik yok. Hub bildirimleri kapatabilir de. Ayrıntılar: [docs/PUSH.md](@pushDoc)."
       ],
       [
         "Android uygulaması var mı?",

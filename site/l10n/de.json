@@ -190,7 +190,7 @@
       ],
       [
         "Was sieht das Push-Relay?",
-        "Apple liefert Mitteilungen an die App nur mit dem Schlüssel ihres Entwicklers aus, deshalb senden Hubs sie über das Relay des Entwicklers unter `push.devxpro.net`. Jeder Hub versiegelt jede Mitteilung mit einem Schlüssel, den nur dein Gerät hat. Das Relay und Apple sehen ein Geräte-Token, die Adresse und den Schlüssel des Hubs, die Zeit und versiegelte Bytes: nie den Text, den Dienst oder deinen Namen. Das Relay schreibt nichts auf die Festplatte und protokolliert nur kurze Hashes. Ein Hub kann Mitteilungen auch ausschalten. Details: [docs/PUSH.md](@pushDoc)."
+        "Apple liefert Mitteilungen an die App nur mit dem Schlüssel ihres Entwicklers aus, deshalb senden Hubs sie über das Relay des Entwicklers unter `push.devxpro.net`. Jeder Hub versiegelt jede Mitteilung mit einem Schlüssel, den nur dein Gerät hat. Das Relay sieht ein Geräte-Token, die Adresse und den Schlüssel des Hubs, die Zeit und versiegelte Bytes, Apple noch weniger: nie den Text, den Dienst oder deinen Namen. Was das Relay sich merkt, hält es nur im Arbeitsspeicher; das Protokoll, das Docker auf seinem Server rotiert, hat eine Zeile pro Mitteilung: kurze Hashes, aber kein Token, keinen Schlüssel, keine IP-Adresse und keinen Inhalt. Ein Hub kann Mitteilungen auch ausschalten. Details: [docs/PUSH.md](@pushDoc)."
       ],
       [
         "Gibt es eine Android-App?",
