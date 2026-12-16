@@ -4,7 +4,7 @@
   "appStore": {
     "id": "6844717481",
     "url": "https://apps.apple.com/app/id6844717481",
-    "live": false
+    "live": true
   },
   "install": {
     "command": "curl -fsSL https://familyhub.devxpro.net/install.sh | sudo bash",
