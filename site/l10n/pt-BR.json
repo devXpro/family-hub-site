@@ -36,7 +36,7 @@
     "lead": "O Family Hub conecta os serviços que sua família usa ao ChatGPT e ao Claude, faz o login de todos com uma chave de acesso e guarda os dados de cada família no seu próprio servidor. Com um app nativo para iPhone e Apple Watch.",
     "ctaDemo": "Experimentar a demo",
     "ctaRun": "Monte o seu hub",
-    "appLine": "O **Family Hub AI** para iPhone e Apple Watch se conecta ao hub da sua família, e a demo integrada funciona mesmo sem hub.",
+    "appLine": "O **Family Hub AI** para iPhone e Apple Watch se conecta ao hub da sua família. A demo funciona sem ele.",
     "stageLabel": "O Family Hub na web e no iPhone",
     "webAlt": "O app web: uma aba Lembretes com linhas para hoje, em breve e mais tarde, cada uma com um horário e as pessoas a quem se destina.",
     "appAlt": "O app para iPhone: a mesma aba Lembretes com um lembrete com chamada para a Bella às 21:15."
@@ -61,7 +61,7 @@
     "lead": "Seus assistentes e o app falam com um único hub. O hub faz o login das pessoas, pede o consentimento e repassa cada chamada ao serviço a que se destina, que roda em uma sandbox própria.",
     "diagramLabel": "Diagrama: o app, o ChatGPT, o Claude e um navegador se conectam ao seu hub, que encaminha chamadas assinadas a serviços que rodam cada um em uma sandbox.",
     "you": "Você e sua família",
-    "app": "App Family Hub",
+    "app": "Family Hub AI",
     "appSub": "iPhone e Apple Watch",
     "chatgpt": "ChatGPT",
     "claude": "Claude",

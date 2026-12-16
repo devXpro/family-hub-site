@@ -36,7 +36,7 @@
     "lead": "Family Hub 將你的家庭使用的服務連接到 ChatGPT 和 Claude，讓每個人以通行密鑰登入，並把每個家庭的資料保存在你自己的伺服器上。並提供適用於 iPhone 和 Apple Watch 的原生 App。",
     "ctaDemo": "試用示範",
     "ctaRun": "架設你自己的中樞",
-    "appLine": "**Family Hub AI** 適用於 iPhone 和 Apple Watch，可連接你家庭的中樞；內建示範不需要中樞也能使用。",
+    "appLine": "**Family Hub AI** 適用於 iPhone 和 Apple Watch，可連接你家庭的中樞。示範不需要中樞也能使用。",
     "stageLabel": "網頁版和 iPhone 上的 Family Hub",
     "webAlt": "網頁版 App：提醒事項分頁，分為今天、即將到來和稍後的幾列，每列都有時間和相關的人。",
     "appAlt": "iPhone App：同一個提醒事項分頁，其中有一則在 21:15 提醒 Bella 的來電提醒。"
@@ -61,7 +61,7 @@
     "lead": "你的助理和 App 都與同一個中樞對話。中樞負責登入、徵求同意，並把每次呼叫轉交給對應的服務，而每項服務都在自己的沙箱中執行。",
     "diagramLabel": "示意圖：App、ChatGPT、Claude 和瀏覽器連接到你的中樞，中樞再把已簽署的呼叫轉發給各自在沙箱中執行的服務。",
     "you": "你和你的家人",
-    "app": "Family Hub App",
+    "app": "Family Hub AI",
     "appSub": "iPhone 和 Apple Watch",
     "chatgpt": "ChatGPT",
     "claude": "Claude",

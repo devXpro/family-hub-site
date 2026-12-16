@@ -36,7 +36,7 @@
     "lead": "Family Hub, ailenizin kullandığı hizmetleri ChatGPT ve Claude’a bağlar, herkesin oturumunu geçiş anahtarıyla açar ve her ailenin verisini kendi sunucunuzda tutar. iPhone ve Apple Watch için yerel bir uygulamayla.",
     "ctaDemo": "Demoyu dene",
     "ctaRun": "Kendi hub’ınızı kurun",
-    "appLine": "iPhone ve Apple Watch için **Family Hub AI**, ailenizin hub’ına bağlanır; yerleşik demosu hub olmadan da çalışır.",
+    "appLine": "iPhone ve Apple Watch için **Family Hub AI**, ailenizin hub’ına bağlanır. Demosu hub olmadan da çalışır.",
     "stageLabel": "Family Hub web’de ve iPhone’da",
     "webAlt": "Web uygulaması: bugün, yakında ve daha sonra için satırlar içeren bir Hatırlatıcılar sekmesi; her satırda saat ve hatırlatıcının ilgili olduğu kişiler var.",
     "appAlt": "iPhone uygulaması: aynı Hatırlatıcılar sekmesi; Bella için saat 21:15’te bir arama hatırlatıcısı."
@@ -61,7 +61,7 @@
     "lead": "Asistanlarınız ve uygulama tek bir hub ile konuşur. Hub, insanların oturumunu açar, onay ister ve her çağrıyı ait olduğu hizmete iletir; hizmet kendi korumalı alanında çalışır.",
     "diagramLabel": "Şema: uygulama, ChatGPT, Claude ve bir tarayıcı hub’ınıza bağlanır; hub imzalı çağrıları, her biri kendi korumalı alanında çalışan hizmetlere iletir.",
     "you": "Siz ve aileniz",
-    "app": "Family Hub uygulaması",
+    "app": "Family Hub AI",
     "appSub": "iPhone ve Apple Watch",
     "chatgpt": "ChatGPT",
     "claude": "Claude",
