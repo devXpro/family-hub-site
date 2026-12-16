@@ -18,7 +18,7 @@
     "badgeAlt": "Télécharger dans l’App Store",
     "appSoon": "Bientôt dans l’App Store",
     "copyright": "© 2026 Contributeurs de Family Hub. Publié sous licence MIT.",
-    "trademarks": "Apple, iPhone, Apple Watch, Face ID et App Store sont des marques d’Apple Inc. ChatGPT, Claude, Telegram et monobank sont des marques de leurs propriétaires ; Family Hub n’est pas affilié à eux."
+    "trademarks": "Apple, le logo Apple, iPhone, Apple Watch et Face ID sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays. App Store est une marque de service d’Apple Inc. ChatGPT, Claude, Telegram et monobank sont des marques de leurs propriétaires ; Family Hub n’est pas affilié à eux."
   },
   "nav": {
     "label": "Sections",
@@ -35,6 +35,7 @@
     "lead": "Family Hub relie les services qu’utilise votre famille à ChatGPT et Claude, connecte chacun avec une clé d’accès et garde les données de chaque famille sur votre propre serveur. Avec une app native pour iPhone et Apple Watch.",
     "ctaDemo": "Essayer la démo",
     "ctaRun": "Installer votre propre hub",
+    "appLine": "**Family Hub AI** pour iPhone et Apple Watch se connecte au hub de votre famille, et sa démo intégrée fonctionne même sans hub.",
     "stageLabel": "Family Hub sur le web et sur iPhone",
     "webAlt": "L’app web : un onglet Rappels avec des lignes pour aujourd’hui, bientôt et plus tard, chacune avec une heure et les personnes concernées.",
     "appAlt": "L’app iPhone : le même onglet Rappels avec un rappel par appel pour Bella à 21:15."
@@ -177,7 +178,8 @@
     "webText": "L’app web du hub avec une famille d’exemple, directement dans votre navigateur. Rien n’est réel et rien n’est enregistré.",
     "webCta": "Ouvrir la démo web",
     "appTitle": "Dans l’app iPhone",
-    "appText": "Téléchargez Family Hub AI et touchez **Essayer la démo** sur son premier écran : une famille d’exemple, tous les écrans, sans avoir besoin d’un hub."
+    "appText": "Téléchargez Family Hub AI et touchez **Essayer la démo** sur son premier écran : une famille d’exemple, tous les écrans, sans avoir besoin d’un hub.",
+    "appLink": "Voir dans l’App Store"
   },
   "faq": {
     "title": "Questions",

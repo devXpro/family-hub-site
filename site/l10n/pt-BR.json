@@ -18,7 +18,7 @@
     "badgeAlt": "Baixar na App Store",
     "appSoon": "Em breve na App Store",
     "copyright": "© 2026 Colaboradores do Family Hub. Publicado sob a Licença MIT.",
-    "trademarks": "Apple, iPhone, Apple Watch, Face ID e App Store são marcas da Apple Inc. ChatGPT, Claude, Telegram e monobank são marcas de seus respectivos proprietários; o Family Hub não é afiliado a eles."
+    "trademarks": "Apple, o logotipo da Apple, iPhone, Apple Watch e Face ID são marcas da Apple Inc., registradas nos EUA e em outros países. App Store é uma marca de serviço da Apple Inc. ChatGPT, Claude, Telegram e monobank são marcas de seus respectivos proprietários; o Family Hub não é afiliado a eles."
   },
   "nav": {
     "label": "Seções",
@@ -35,6 +35,7 @@
     "lead": "O Family Hub conecta os serviços que sua família usa ao ChatGPT e ao Claude, entra com uma chave‑senha e guarda os dados de cada família no seu próprio servidor. Com um app nativo para iPhone e Apple Watch.",
     "ctaDemo": "Experimentar a demo",
     "ctaRun": "Monte o seu hub",
+    "appLine": "O **Family Hub AI** para iPhone e Apple Watch se conecta ao hub da sua família, e a demo integrada funciona mesmo sem hub.",
     "stageLabel": "O Family Hub na web e no iPhone",
     "webAlt": "O app web: uma aba Lembretes com linhas para hoje, em breve e mais tarde, cada uma com um horário e as pessoas a quem se destina.",
     "appAlt": "O app para iPhone: a mesma aba Lembretes com um lembrete com chamada para a Bella às 21:15."
@@ -177,7 +178,8 @@
     "webText": "O app web do hub com uma família de exemplo, direto no seu navegador. Nada é real e nada é salvo.",
     "webCta": "Abrir a demo web",
     "appTitle": "No app para iPhone",
-    "appText": "Baixe o Family Hub AI e toque em **Experimentar a demo** na primeira tela: uma família de exemplo, todas as telas, sem precisar de um hub."
+    "appText": "Baixe o Family Hub AI e toque em **Experimentar a demo** na primeira tela: uma família de exemplo, todas as telas, sem precisar de um hub.",
+    "appLink": "Ver na App Store"
   },
   "faq": {
     "title": "Perguntas",

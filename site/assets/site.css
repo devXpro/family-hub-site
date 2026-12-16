@@ -186,6 +186,14 @@ main > section.hero { padding-block-start: clamp(48px, 8vw, 96px); }
 .btn-tinted { background: var(--accent-tint); color: var(--accent-text); }
 .badge { display: inline-block; margin-block-start: 22px; }
 .badge img { display: block; height: 50px; width: auto; }
+.app-line { margin: 16px auto 0; max-width: 34em; font-size: 15px; color: var(--label-2); text-wrap: balance; }
+.app-line strong { color: var(--label); white-space: nowrap; }
+.store-link {
+  display: inline-flex; align-items: center; gap: 4px;
+  color: var(--accent-text); font-weight: 600; text-decoration: none;
+}
+.store-link:hover { text-decoration: underline; }
+[dir="rtl"] .store-link .ic { transform: scaleX(-1); }
 .soon-pill {
   display: inline-flex; align-items: center; gap: 8px; margin-block-start: 22px;
   padding: 8px 16px; border-radius: 999px; background: var(--fill); color: var(--label-2); font-size: 15px;
@@ -386,7 +394,8 @@ img.mod-icon { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
 .note { font-size: 15px; }
 .today { margin-block-start: 26px; }
 .try { display: flex; flex-direction: column; align-items: flex-start; }
-.try .btn, .try .badge, .try .soon-pill { margin-block-start: auto; }
+.try .btn, .try .badge, .try .soon-pill, .try .store-link { margin-block-start: auto; }
+.try .store-link { min-height: 50px; } /* level with the web demo's button beside it */
 .try p { margin-block-end: 20px; }
 
 /* FAQ */
@@ -421,7 +430,7 @@ img.mod-icon { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
 .foot nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-block-end: 16px; }
 .foot nav a { color: var(--label); text-decoration: none; font-weight: 500; }
 .foot nav a:hover { text-decoration: underline; }
-.foot .fine { margin-block-start: 8px; font-size: 12px; }
+.foot .fine { margin-block-start: 8px; max-width: 70ch; font-size: 12px; }
 
 @media (width < 600px) {
   body { font-size: 16px; }

@@ -18,7 +18,7 @@
     "badgeAlt": "Descargar en la App Store",
     "appSoon": "Próximamente en la App Store",
     "copyright": "© 2026 Colaboradores de Family Hub. Publicado bajo la licencia MIT.",
-    "trademarks": "Apple, iPhone, Apple Watch, Face ID y App Store son marcas comerciales de Apple Inc. ChatGPT, Claude, Telegram y monobank son marcas comerciales de sus propietarios; Family Hub no está afiliado a ellos."
+    "trademarks": "Apple, el logotipo de Apple, iPhone, Apple Watch y Face ID son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países. App Store es una marca de servicio de Apple Inc. ChatGPT, Claude, Telegram y monobank son marcas comerciales de sus propietarios; Family Hub no está afiliado a ellos."
   },
   "nav": {
     "label": "Secciones",
@@ -35,6 +35,7 @@
     "lead": "Family Hub conecta los servicios que usa tu familia con ChatGPT y Claude, inicia sesión con una llave de acceso y guarda los datos de cada familia en tu propio servidor. Con una app nativa para iPhone y Apple Watch.",
     "ctaDemo": "Probar la demo",
     "ctaRun": "Monta tu propio hub",
+    "appLine": "**Family Hub AI** para iPhone y Apple Watch se conecta al hub de tu familia, y su demo integrada funciona incluso sin él.",
     "stageLabel": "Family Hub en la web y en iPhone",
     "webAlt": "La app web: una pestaña de Recordatorios con filas para hoy, pronto y más tarde, cada una con su hora y las personas a las que va dirigida.",
     "appAlt": "La app para iPhone: la misma pestaña de Recordatorios con un recordatorio con llamada para Bella a las 21:15."
@@ -177,7 +178,8 @@
     "webText": "La app web del hub con una familia de ejemplo, directamente en tu navegador. Nada es real y no se guarda nada.",
     "webCta": "Abrir la demo web",
     "appTitle": "En la app para iPhone",
-    "appText": "Descarga Family Hub AI y toca **Probar la demo** en su primera pantalla: una familia de ejemplo, todas las pantallas, sin necesidad de un hub."
+    "appText": "Descarga Family Hub AI y toca **Probar la demo** en su primera pantalla: una familia de ejemplo, todas las pantallas, sin necesidad de un hub.",
+    "appLink": "Ver en la App Store"
   },
   "faq": {
     "title": "Preguntas",

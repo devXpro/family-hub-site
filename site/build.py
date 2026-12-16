@@ -67,6 +67,7 @@ FEATURE_ICONS = [("key", "blue"), ("family", "green"), ("link", "purple"), ("bel
                  ("code", "indigo")]
 
 CARD = (660, 1434)  # the gallery's cards, as tools/gallery.py makes them
+BADGE_H = 50  # the App Store badge's height on the page, in CSS pixels (Apple's minimum is 40)
 
 
 def esc(s: str) -> str:
@@ -151,6 +152,16 @@ class Site:
             "license": f"{repo}/blob/main/LICENSE",
         }
         self.pages = []  # site-relative paths, for the sitemap
+        # Apple's badges differ in width (a longer "Download on the" in some languages): each gets its own width at
+        # the one height, from its viewBox. Apple has no badge in some languages (uk, ar): their files are copies of
+        # the English one, whose alt text then is English too.
+        badges = HERE / "assets" / "badges"
+        english = (badges / "badge-en-us.svg").read_bytes()
+        self.badges = {}
+        for _, loc, _ in langs:
+            svg = (badges / f"badge-{loc}.svg").read_bytes()
+            box = re.search(rb'viewBox="0 0 ([0-9.]+) ([0-9.]+)"', svg)
+            self.badges[loc] = (round(BADGE_H * float(box[1]) / float(box[2])), svg == english and loc != "en-us")
 
     # -- shared parts -------------------------------------------------------------------------------------------------
 
@@ -254,8 +265,15 @@ class Site:
     def badge(self, t: dict, badge: str, root: str) -> str:
         if not self.cfg["appStore"]["live"]:
             return f'<p class="soon-pill">{icon("phone")}<span>{esc(t["common"]["appSoon"])}</span></p>'
+        width, english = self.badges[badge]
+        alt = self.texts["en"]["common"]["badgeAlt"] if english else t["common"]["badgeAlt"]
+        lang = ' lang="en"' if english else ""
         return (f'<a class="badge" href="{esc(self.cfg["appStore"]["url"])}"><img src="{root}assets/badges/'
-                f'badge-{badge}.svg" alt="{esc(t["common"]["badgeAlt"])}" width="150" height="50"></a>')
+                f'badge-{badge}.svg" alt="{esc(alt)}"{lang} width="{width}" height="{BADGE_H}"></a>')
+
+    def store_link(self, t: dict, words: str) -> str:
+        """The App Store as a text link: Apple's guidelines allow one badge per layout, and the hero has it."""
+        return f'<a class="store-link" href="{esc(self.cfg["appStore"]["url"])}">{esc(words)} {icon("out")}</a>'
 
     # -- the landing page ---------------------------------------------------------------------------------------------
 
@@ -277,6 +295,7 @@ class Site:
       <a class="btn btn-tinted" href="#run">{esc(h["ctaRun"])}</a>
     </div>
     {self.badge(t, badge, root)}
+    <p class="app-line">{md(h["appLine"], links)}</p>
   </div>
   <div class="stage" role="group" aria-label="{esc(h["stageLabel"])}">
     {shot(root, "web-list", f'class="web" alt="{esc(h["webAlt"])}" width="1440" height="900" fetchpriority="high"')}
@@ -416,7 +435,7 @@ class Site:
         {tile("phone", "indigo")}
         <h3>{esc(tr["appTitle"])}</h3>
         <p>{md(tr["appText"], links)}</p>
-        {self.badge(t, badge, root)}
+        {self.store_link(t, tr["appLink"]) if self.cfg["appStore"]["live"] else self.badge(t, badge, root)}
       </div>
     </div>
   </div>

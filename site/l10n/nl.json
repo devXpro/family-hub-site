@@ -18,7 +18,7 @@
     "badgeAlt": "Download in de App Store",
     "appSoon": "Binnenkort in de App Store",
     "copyright": "© 2026 Family Hub-bijdragers. Uitgebracht onder de MIT-licentie.",
-    "trademarks": "Apple, iPhone, Apple Watch, Face ID en App Store zijn handelsmerken van Apple Inc. ChatGPT, Claude, Telegram en monobank zijn handelsmerken van hun eigenaren; Family Hub is er niet mee verbonden."
+    "trademarks": "Apple, het Apple-logo, iPhone, Apple Watch en Face ID zijn handelsmerken van Apple Inc., gedeponeerd in de VS en andere landen. App Store is een dienstmerk van Apple Inc. ChatGPT, Claude, Telegram en monobank zijn handelsmerken van hun eigenaren; Family Hub is er niet mee verbonden."
   },
   "nav": {
     "label": "Secties",
@@ -35,6 +35,7 @@
     "lead": "Family Hub koppelt de diensten die je gezin gebruikt aan ChatGPT en Claude, logt iedereen in met een passkey en bewaart de gegevens van elk gezin op je eigen server. Met een native app voor iPhone en Apple Watch.",
     "ctaDemo": "Probeer de demo",
     "ctaRun": "Draai je eigen hub",
+    "appLine": "**Family Hub AI** voor iPhone en Apple Watch maakt verbinding met de hub van je gezin; de ingebouwde demo werkt ook zonder hub.",
     "stageLabel": "Family Hub op het web en op iPhone",
     "webAlt": "De web-app: een tabblad Herinneringen met rijen voor vandaag, binnenkort en later, elk met een tijd en de mensen voor wie het is.",
     "appAlt": "De iPhone-app: hetzelfde tabblad Herinneringen met een belherinnering voor Bella om 21:15."
@@ -177,7 +178,8 @@
     "webText": "De web-app van de hub met een voorbeeldgezin, direct in je browser. Niets is echt, en er wordt niets opgeslagen.",
     "webCta": "Open de webdemo",
     "appTitle": "In de iPhone-app",
-    "appText": "Haal Family Hub AI op en tik op het eerste scherm op **Probeer de demo**: een voorbeeldgezin, elk scherm, geen hub nodig."
+    "appText": "Haal Family Hub AI op en tik op het eerste scherm op **Probeer de demo**: een voorbeeldgezin, elk scherm, geen hub nodig.",
+    "appLink": "Bekijk in de App Store"
   },
   "faq": {
     "title": "Vragen",

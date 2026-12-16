@@ -18,7 +18,7 @@
     "badgeAlt": "نزّله من App Store",
     "appSoon": "قريبًا على App Store",
     "copyright": "© 2026 المساهمون في Family Hub. صدر بموجب رخصة MIT.",
-    "trademarks": "Apple وiPhone وApple Watch وFace ID وApp Store علامات تجارية لشركة Apple Inc. وChatGPT وClaude وTelegram وmonobank علامات تجارية تعود إلى أصحابها؛ ولا ترتبط Family Hub بها."
+    "trademarks": "Apple وشعار Apple وiPhone وApple Watch وFace ID علامات تجارية لشركة Apple Inc.، مسجّلة في الولايات المتحدة وبلدان أخرى. وApp Store علامة خدمة لشركة Apple Inc. وChatGPT وClaude وTelegram وmonobank علامات تجارية تعود إلى أصحابها؛ ولا ترتبط Family Hub بها."
   },
   "nav": {
     "label": "الأقسام",
@@ -35,6 +35,7 @@
     "lead": "يربط Family Hub الخدمات التي تستخدمها عائلتك بـ ChatGPT وClaude، ويسجّل دخول الجميع بمفتاح مرور، ويحتفظ ببيانات كل عائلة على خادمك الخاص. مع تطبيق أصلي لـ iPhone وApple Watch.",
     "ctaDemo": "جرّب العرض التجريبي",
     "ctaRun": "شغّل مركزك الخاص",
+    "appLine": "يتصل **Family Hub AI** على iPhone وApple Watch بمركز عائلتك، ويعمل عرضه التجريبي المدمج حتى من دون مركز.",
     "stageLabel": "Family Hub على الويب وعلى iPhone",
     "webAlt": "تطبيق الويب: تبويب التذكيرات بصفوف لليوم وللقريب وللاحقًا، في كل صف وقت والأشخاص المعنيون به.",
     "appAlt": "تطبيق iPhone: تبويب التذكيرات نفسه مع تذكير بمكالمة لبيلا في الساعة 21:15."
@@ -177,7 +178,8 @@
     "webText": "تطبيق الويب الخاص بالمركز مع عائلة نموذجية، مباشرةً في متصفحك. لا شيء حقيقي، ولا شيء يُحفظ.",
     "webCta": "افتح العرض التجريبي على الويب",
     "appTitle": "في تطبيق iPhone",
-    "appText": "نزّل Family Hub AI واضغط على **جرّب العرض التجريبي** في شاشته الأولى: عائلة نموذجية وكل الشاشات، دون حاجة إلى مركز."
+    "appText": "نزّل Family Hub AI واضغط على **جرّب العرض التجريبي** في شاشته الأولى: عائلة نموذجية وكل الشاشات، دون حاجة إلى مركز.",
+    "appLink": "اعرضه في App Store"
   },
   "faq": {
     "title": "أسئلة",

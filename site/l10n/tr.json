@@ -18,7 +18,7 @@
     "badgeAlt": "App Store’dan indirin",
     "appSoon": "Yakında App Store’da",
     "copyright": "© 2026 Family Hub katkıda bulunanları. MIT Lisansı ile yayımlanmıştır.",
-    "trademarks": "Apple, iPhone, Apple Watch, Face ID ve App Store, Apple Inc.’in ticari markalarıdır. ChatGPT, Claude, Telegram ve monobank sahiplerinin ticari markalarıdır; Family Hub bunlarla bağlantılı değildir."
+    "trademarks": "Apple, Apple logosu, iPhone, Apple Watch ve Face ID, Apple Inc.’in ABD’de ve diğer ülkelerde tescilli ticari markalarıdır. App Store, Apple Inc.’in hizmet markasıdır. ChatGPT, Claude, Telegram ve monobank sahiplerinin ticari markalarıdır; Family Hub bunlarla bağlantılı değildir."
   },
   "nav": {
     "label": "Bölümler",
@@ -35,6 +35,7 @@
     "lead": "Family Hub, ailenizin kullandığı hizmetleri ChatGPT ve Claude’a bağlar, herkesin oturumunu geçiş anahtarıyla açar ve her ailenin verisini kendi sunucunuzda tutar. iPhone ve Apple Watch için yerel bir uygulamayla.",
     "ctaDemo": "Demoyu dene",
     "ctaRun": "Kendi hub’ınızı kurun",
+    "appLine": "iPhone ve Apple Watch için **Family Hub AI**, ailenizin hub’ına bağlanır; yerleşik demosu hub olmadan da çalışır.",
     "stageLabel": "Family Hub web’de ve iPhone’da",
     "webAlt": "Web uygulaması: bugün, yakında ve daha sonra için satırlar içeren bir Hatırlatıcılar sekmesi; her satırda saat ve hatırlatıcının ilgili olduğu kişiler var.",
     "appAlt": "iPhone uygulaması: aynı Hatırlatıcılar sekmesi; Bella için saat 21:15’te bir arama hatırlatıcısı."
@@ -177,7 +178,8 @@
     "webText": "Hub’ın web uygulaması, örnek bir aileyle, doğrudan tarayıcınızda. Hiçbir şey gerçek değil ve hiçbir şey kaydedilmez.",
     "webCta": "Web demosunu açın",
     "appTitle": "iPhone uygulamasında",
-    "appText": "Family Hub AI’ı edinin ve ilk ekranında **Demoyu dene**’ye dokunun: örnek bir aile, her ekran, hub gerekmez."
+    "appText": "Family Hub AI’ı edinin ve ilk ekranında **Demoyu dene**’ye dokunun: örnek bir aile, her ekran, hub gerekmez.",
+    "appLink": "App Store’da görüntüleyin"
   },
   "faq": {
     "title": "Sorular",

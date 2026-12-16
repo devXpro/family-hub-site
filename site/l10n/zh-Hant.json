@@ -18,7 +18,7 @@
     "badgeAlt": "在 App Store 下載",
     "appSoon": "即將登陸 App Store",
     "copyright": "© 2026 Family Hub 貢獻者。依據 MIT 授權條款發布。",
-    "trademarks": "Apple、iPhone、Apple Watch、Face ID 和 App Store 是 Apple Inc. 的商標。ChatGPT、Claude、Telegram 和 monobank 是其各自擁有者的商標；Family Hub 與它們沒有任何關聯。"
+    "trademarks": "Apple、Apple 標誌、iPhone、Apple Watch 和 Face ID 是 Apple Inc. 在美國及其他國家和地區註冊的商標。App Store 是 Apple Inc. 的服務標章。ChatGPT、Claude、Telegram 和 monobank 是其各自擁有者的商標；Family Hub 與它們沒有任何關聯。"
   },
   "nav": {
     "label": "章節",
@@ -35,6 +35,7 @@
     "lead": "Family Hub 將你的家庭使用的服務連接到 ChatGPT 和 Claude，讓每個人以通行密鑰登入，並把每個家庭的資料保存在你自己的伺服器上。並提供適用於 iPhone 和 Apple Watch 的原生 App。",
     "ctaDemo": "試用示範",
     "ctaRun": "架設你自己的中樞",
+    "appLine": "**Family Hub AI** 適用於 iPhone 和 Apple Watch，可連接你家庭的中樞；內建示範不需要中樞也能使用。",
     "stageLabel": "網頁版和 iPhone 上的 Family Hub",
     "webAlt": "網頁版 App：提醒事項分頁，分為今天、即將到來和稍後的幾列，每列都有時間和相關的人。",
     "appAlt": "iPhone App：同一個提醒事項分頁，其中有一則在 21:15 提醒 Bella 的來電提醒。"
@@ -177,7 +178,8 @@
     "webText": "中樞的網頁版 App，附帶一個範例家庭，直接在瀏覽器中開啟。一切都是虛擬的，也不會儲存任何內容。",
     "webCta": "打開網頁示範",
     "appTitle": "在 iPhone App 中",
-    "appText": "取得 Family Hub AI，並在第一個畫面點一下**試用示範**：一個範例家庭，所有畫面，不需要中樞。"
+    "appText": "取得 Family Hub AI，並在第一個畫面點一下**試用示範**：一個範例家庭，所有畫面，不需要中樞。",
+    "appLink": "在 App Store 中檢視"
   },
   "faq": {
     "title": "常見問題",

@@ -18,7 +18,7 @@
     "badgeAlt": "Download on the App Store",
     "appSoon": "Coming soon to the App Store",
     "copyright": "© 2026 Family Hub contributors. Released under the MIT License.",
-    "trademarks": "Apple, iPhone, Apple Watch, Face ID and App Store are trademarks of Apple Inc. ChatGPT, Claude, Telegram and monobank are trademarks of their owners; Family Hub is not affiliated with them."
+    "trademarks": "Apple, the Apple logo, iPhone, Apple Watch and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. ChatGPT, Claude, Telegram and monobank are trademarks of their owners; Family Hub is not affiliated with them."
   },
   "nav": {
     "label": "Sections",
@@ -35,6 +35,7 @@
     "lead": "Family Hub connects the services your family uses to ChatGPT and Claude, signs everyone in with a passkey and keeps each family's data on your own server. With a native app for iPhone and Apple Watch.",
     "ctaDemo": "Try the demo",
     "ctaRun": "Run your own hub",
+    "appLine": "**Family Hub AI** for iPhone and Apple Watch connects to your family's hub; its built-in demo works without one.",
     "stageLabel": "Family Hub on the web and on iPhone",
     "webAlt": "The web app: a Reminders tab with rows for today, soon and later, each with a time and the people it is for.",
     "appAlt": "The iPhone app: the same Reminders tab with a call reminder for Bella at 21:15."
@@ -177,7 +178,8 @@
     "webText": "The hub's web app with a sample family, right in your browser. Nothing is real, and nothing is saved.",
     "webCta": "Open the web demo",
     "appTitle": "In the iPhone app",
-    "appText": "Get Family Hub AI and tap **Try the demo** on its first screen: a sample family, every screen, no hub needed."
+    "appText": "Get Family Hub AI and tap **Try the demo** on its first screen: a sample family, every screen, no hub needed.",
+    "appLink": "View on the App Store"
   },
   "faq": {
     "title": "Questions",

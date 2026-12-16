@@ -18,7 +18,7 @@
     "badgeAlt": "Scarica su App Store",
     "appSoon": "Presto su App Store",
     "copyright": "© 2026 Collaboratori di Family Hub. Rilasciato con licenza MIT.",
-    "trademarks": "Apple, iPhone, Apple Watch, Face ID e App Store sono marchi di Apple Inc. ChatGPT, Claude, Telegram e monobank sono marchi dei rispettivi proprietari; Family Hub non è affiliato a essi."
+    "trademarks": "Apple, il logo Apple, iPhone, Apple Watch e Face ID sono marchi di Apple Inc., registrati negli Stati Uniti e in altri Paesi. App Store è un marchio di servizio di Apple Inc. ChatGPT, Claude, Telegram e monobank sono marchi dei rispettivi proprietari; Family Hub non è affiliato a essi."
   },
   "nav": {
     "label": "Sezioni",
@@ -35,6 +35,7 @@
     "lead": "Family Hub collega i servizi che usa la tua famiglia a ChatGPT e Claude, fa accedere ognuno con una passkey e tiene i dati di ogni famiglia sul tuo server. Con un’app nativa per iPhone e Apple Watch.",
     "ctaDemo": "Prova la demo",
     "ctaRun": "Installa il tuo hub",
+    "appLine": "**Family Hub AI** per iPhone e Apple Watch si collega all’hub della tua famiglia, e la demo integrata funziona anche senza un hub.",
     "stageLabel": "Family Hub sul web e su iPhone",
     "webAlt": "L’app web: una scheda Promemoria con righe per oggi, a breve e più tardi, ognuna con un orario e le persone a cui è destinata.",
     "appAlt": "L’app per iPhone: la stessa scheda Promemoria con un promemoria con chiamata per Bella alle 21:15."
@@ -177,7 +178,8 @@
     "webText": "L’app web dell’hub con una famiglia di esempio, direttamente nel tuo browser. Niente è reale e niente viene salvato.",
     "webCta": "Apri la demo web",
     "appTitle": "Nell’app per iPhone",
-    "appText": "Scarica Family Hub AI e tocca **Prova la demo** nella prima schermata: una famiglia di esempio, tutte le schermate, senza bisogno di un hub."
+    "appText": "Scarica Family Hub AI e tocca **Prova la demo** nella prima schermata: una famiglia di esempio, tutte le schermate, senza bisogno di un hub.",
+    "appLink": "Vedi su App Store"
   },
   "faq": {
     "title": "Domande",
