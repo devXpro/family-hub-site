@@ -19,6 +19,7 @@
   --halo-mix: 22%;
   --shadow-sheet: 0 10px 40px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.06);
   --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05);
+  --hover-ring: color-mix(in srgb, var(--accent) 45%, transparent);
   --tile-blue: #0a84ff;
   --tile-indigo: #5e5ce6;
   --tile-purple: #bf5af2;
@@ -51,7 +52,8 @@
     --material: rgba(22, 22, 24, 0.72);
     --halo-mix: 34%;
     --shadow-sheet: 0 10px 40px rgba(0, 0, 0, 0.6);
-    --card-shadow: none;
+    --card-shadow: 0 0 #0000; /* a shadow, not none: other shadows are added to it */
+    --hover-ring: color-mix(in srgb, var(--accent) 80%, transparent);
   }
 }
 
@@ -82,7 +84,8 @@ strong { font-weight: 600; }
 .ic { width: 1.25em; height: 1.25em; flex: none; }
 
 .wrap { max-width: 1120px; margin-inline: auto; padding-inline: var(--gutter); }
-.wrap.narrow { max-width: 780px; }
+/* Support, privacy, 404: the text keeps a reading width but starts at the same edge as the header and the footer */
+.wrap.narrow > * { max-width: 780px; }
 main > section { padding-block: clamp(56px, 9vw, 112px) 0; }
 main > section:last-child { padding-block-end: clamp(56px, 9vw, 112px); }
 h1, h2, h3 { margin: 0; text-wrap: balance; }
@@ -165,7 +168,7 @@ main > section.hero { padding-block-start: clamp(48px, 8vw, 96px); }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   min-height: 50px; padding: 12px 26px; border-radius: 999px;
-  font-weight: 600; font-size: 17px; line-height: 1.2; text-decoration: none;
+  font-weight: 600; font-size: 17px; line-height: 1.2; text-decoration: none; text-align: center; text-wrap: balance;
   transition: transform 0.15s ease, filter 0.15s ease;
 }
 .btn:hover { filter: brightness(1.08); }
@@ -315,8 +318,11 @@ img.tile { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
   .nodes { grid-template-columns: minmax(0, 1fr); }
 }
 .steps {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px;
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px;
   margin: 64px 0 0; padding: 0; list-style: none;
+}
+@media (width >= 700px) {
+  .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } /* three in a row or one per row, never 2 + 1 */
 }
 .num {
   display: inline-grid; place-items: center; width: 32px; height: 32px; margin-block-end: 12px;
@@ -346,7 +352,7 @@ img.mod-icon { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
 .stretch::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
 .stretch:focus-visible { outline: none; }
 .stretch:focus-visible::after { outline: 3px solid var(--accent); outline-offset: 3px; }
-.mod:hover { box-shadow: var(--card-shadow), 0 0 0 2px var(--accent-tint); }
+.mod:hover { box-shadow: var(--card-shadow), 0 0 0 2px var(--hover-ring); }
 .src { display: inline-flex; align-items: center; gap: 4px; margin-block-start: auto; padding-block-start: 16px; color: var(--accent-text); font-size: 15px; font-weight: 600; }
 [dir="rtl"] .src .ic { transform: scaleX(-1); }
 .own { background: transparent; box-shadow: none; outline: 2px dashed var(--separator); outline-offset: -2px; }
@@ -381,6 +387,7 @@ img.mod-icon { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
   padding: 20px 24px; cursor: pointer; list-style: none; font-weight: 600; font-size: 18px;
 }
+.faq summary > span { text-wrap: balance; }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary:focus-visible { outline-offset: -3px; }
 .chev { width: 20px; height: 20px; color: var(--label-2); transition: transform 0.2s ease; flex: none; }
@@ -410,6 +417,7 @@ img.mod-icon { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
 @media (width < 600px) {
   body { font-size: 16px; }
   .card { padding: 22px; }
+  .card .btn { width: 100%; padding-inline: 16px; } /* full width: the padding only takes room from the words */
   .stage .web { width: 100%; }
   .stage .phone { width: 30%; border-width: 3px; }
   .stage { padding-block-end: 56px; }
