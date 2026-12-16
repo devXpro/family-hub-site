@@ -1,6 +1,7 @@
 {
   "baseUrl": "https://familyhub.devxpro.net",
   "repo": "https://github.com/devXpro/family-hub",
+  "email": "familyhub@devxpro.net",
   "appStore": {
     "id": "6844717481",
     "url": "https://apps.apple.com/app/id6844717481",

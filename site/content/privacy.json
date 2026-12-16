@@ -2,8 +2,8 @@
   "title": "Privacy Policy",
   "metaTitle": "Privacy Policy · Family Hub",
   "description": "What the Family Hub AI app for iPhone and Apple Watch does with your data, and what the developer's push relay sees.",
-  "effective": "Effective December 13, 2026",
-  "intro": "Family Hub AI is the iPhone and Apple Watch app of Family Hub, an open-source, self-hosted hub for families. This policy says what the app does with your data. \"The developer\" means the developer named on the app's App Store page.",
+  "effective": "Effective December 16, 2026",
+  "intro": "Family Hub AI is the iPhone and Apple Watch app of Family Hub, an open-source, self-hosted hub for families. This policy says what the app does with your data. \"The developer\" is Roman Yarmolenko, who publishes the app on the App Store and runs its push relay.",
   "sections": [
     {
       "h": "In short",
@@ -12,6 +12,13 @@
         "The app talks only to the hubs you add, and to Apple's services that iOS provides.",
         "Data on a hub belongs to that hub's operator, not to the developer.",
         "The developer runs a push relay that forwards sealed notifications it cannot read."
+      ]
+    },
+    {
+      "h": "Who is responsible",
+      "p": [
+        "The developer is the controller, under the EU's General Data Protection Regulation (GDPR), of the personal data this policy describes: what the app and the push relay handle. The operator of each hub is the controller of the data on that hub.",
+        "You can reach the developer at [familyhub@devxpro.net](@mail)."
       ]
     },
     {
@@ -34,8 +41,9 @@
       "h": "Notifications and calls",
       "p": [
         "Apple delivers notifications to the app only from its developer's key. So every hub sends its notifications and reminder calls through the developer's push relay at push.devxpro.net, which passes them to Apple.",
-        "Before a notification leaves the hub, the hub seals it with a key that your device made and gave only to that hub. The relay receives your device's push token, the hub's address and public key, the kind of notification, the time and the sealed bytes. It never sees the text, the service or your name, and it cannot open what it forwards.",
-        "The relay writes nothing to disk. It keeps a short-lived memory of recent requests to enforce rate limits and refuse replays, and logs one line per notification: the time, short hashes of the hub's key and of the device token, the kind of notification and Apple's answer. Never a whole token, a key or any content. The log lines are rotated by size, at most about 30 MB of them, and then overwritten.",
+        "Before a notification leaves the hub, the hub seals it with a key that your device made and gave only to that hub. With each notification the relay receives your device's push token, a random identifier your device made for that hub, the network address of the hub's server, the hub's public key, the type of notification (an alert or a call, for the iPhone or the Apple Watch app) and the sealed bytes. It never sees the text, the service or your name, and it cannot open what it forwards. Cloudflare carries the traffic to the relay, and Apple delivers what the relay passes on.",
+        "The relay keeps no files of its own. To enforce rate limits and refuse replays it keeps some of this in memory: the signatures of recent notifications for at most four minutes, short hashes of device tokens for about twenty minutes after their last notification, and each hub's address and key for about an hour after its last one (two hours for a hub blocked for sending to tokens that Apple does not know). A restart of the relay forgets all of it.",
+        "It logs one line per notification: the time, short hashes of the hub's key and of the device token, the app and type of the notification and Apple's answer; never a whole token, a key, an address or any content. Docker keeps these lines on the relay's server in at most three files of 10 MB and deletes the oldest as new lines come in, so how long a line lasts depends on how many notifications pass through.",
         "When the app rings with a reminder call, it reads the reminder aloud with the iPhone's own voice, on the device."
       ]
     },
@@ -79,6 +87,13 @@
       ]
     },
     {
+      "h": "Your rights",
+      "p": [
+        "Under the GDPR you can ask the developer for access to your personal data and for its rectification, erasure or portability; you can also ask for its processing to be restricted, or object to it. Write to [familyhub@devxpro.net](@mail). The relay keeps nothing that names you, so the developer may be unable to tell which of the little it holds is yours (GDPR Article 11); requests about data on a hub go to that hub's operator.",
+        "You also have the right to lodge a complaint with a supervisory authority, in particular in the EU country where you live or work or where you think your data was mishandled. In Poland it is the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych, UODO): [uodo.gov.pl](https://uodo.gov.pl)."
+      ]
+    },
+    {
       "h": "Changes",
       "p": [
         "If this policy changes, the new version is posted on this page with a new effective date. The history of this page is public in the site's repository."
@@ -87,7 +102,7 @@
     {
       "h": "Contact",
       "p": [
-        "Questions about this policy: write to familyhub@devxpro.net, or [open an issue on GitHub](@newIssue). Issues are public, so don't post personal data there. To report a security problem privately, use [GitHub's private vulnerability reporting](@security)."
+        "Questions about this policy or your data: write to [familyhub@devxpro.net](@mail), or [open an issue on GitHub](@newIssue). Issues are public, so don't post personal data there. To report a security problem privately, use [GitHub's private vulnerability reporting](@security)."
       ]
     }
   ]

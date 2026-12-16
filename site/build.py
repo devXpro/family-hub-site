@@ -150,6 +150,7 @@ class Site:
             "pushDoc": f"{repo}/blob/main/docs/PUSH.md",
             "hello": f"{repo}/tree/main/examples/hello",
             "license": f"{repo}/blob/main/LICENSE",
+            "mail": f"mailto:{cfg['email']}",
         }
         self.pages = []  # site-relative paths, for the sitemap
         # Apple's badges differ in width (a longer "Download on the" in some languages): each gets its own width at
