@@ -243,5 +243,10 @@
         "Bir hub’a ihtiyacınız var: kendinizinki ya da aileniz için birinin işlettiği bir hub. Önce göz atmak için [demoyu deneyin](@demo)."
       ]
     ]
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "line": "Böyle bir sayfa yok. [Ana sayfaya gidin](@home).",
+    "description": "Bu sayfa Family Hub web sitesinde yok: her dilde ana sayfaya bağlantılar."
   }
 }

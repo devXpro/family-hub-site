@@ -243,5 +243,10 @@
         "Je hebt een hub nodig: je eigen hub, of een die iemand voor je gezin draait. Om eerst rond te kijken, [probeer de demo](@demo)."
       ]
     ]
+  },
+  "notFound": {
+    "title": "Pagina niet gevonden",
+    "line": "Deze pagina bestaat niet. [Naar de startpagina](@home).",
+    "description": "Deze pagina bestaat niet op de website van Family Hub: links naar de startpagina in elke taal."
   }
 }

@@ -243,5 +243,10 @@
         "Il vous faut un hub : le vôtre, ou un hub géré par quelqu’un pour votre famille. Pour jeter un œil d’abord, [essayez la démo](@demo)."
       ]
     ]
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "line": "Cette page n’existe pas. [Aller à l’accueil](@home).",
+    "description": "Cette page n’existe pas sur le site de Family Hub : liens vers l’accueil dans chaque langue."
   }
 }

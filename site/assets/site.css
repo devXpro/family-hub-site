@@ -428,6 +428,12 @@ img.mod-icon { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
 .prose ul { padding-inline-start: 1.2em; }
 .prose li + li { margin-block-start: 8px; }
 
+/* 404: a line in each language */
+.wrap.narrow > .nf { max-width: none; }
+.nf { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.nf li { padding: 14px 18px; border-radius: 16px; background: var(--surface-1); box-shadow: var(--card-shadow); }
+.nf-lang { display: block; margin-block-end: 2px; font-size: 13px; color: var(--label-2); }
+
 /* Footer */
 .foot { margin-block-start: 0; padding-block: 40px 56px; border-block-start: var(--hairline) solid var(--separator); font-size: 14px; color: var(--label-2); }
 .foot nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-block-end: 16px; }

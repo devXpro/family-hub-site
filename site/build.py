@@ -193,7 +193,7 @@ class Site:
 </header>"""
 
     def switcher(self, t: dict, code: str, root: str, kind: str) -> str:
-        if kind == "privacy" or len(self.langs) < 2:
+        if kind in ("privacy", "404") or len(self.langs) < 2:
             return ""
         suffix = "support/" if kind == "support" else ""
         items = "".join(
@@ -547,18 +547,29 @@ class Site:
                              description=p["description"], body=body, alternates=[])
 
     def not_found(self) -> str:
+        """The one page GitHub Pages serves for every missing path, whatever its language: English first, then a line
+        in each other language that leads to that language's home page. Its links start at the site's root."""
         t = self.texts["en"]
-        # 404.html is served for any missing path, so it links with absolute paths.
+        n = t["notFound"]
+        root = "/"
+        rows = "".join(
+            f'<li lang="{c}"{" dir=\"rtl\"" if rtl else ""}><span class="nf-lang">{esc(self.texts[c]["langName"])}</span>'
+            f'<span>{md(self.texts[c]["notFound"]["line"], {"home": root + lang_path(c)})}</span></li>'
+            for c, _, rtl in self.langs if c != "en"
+        )
         main = f"""<main id="main" class="doc">
 <section class="page-head">
   <div class="wrap narrow">
-    <h1>Page not found</h1>
-    <p class="lead">This page doesn't exist. <a href="/">Go to the Family Hub home page</a>.</p>
+    <p class="eyebrow">404</p>
+    <h1>{esc(n["title"])}</h1>
+    <p class="lead">{md(n["line"], {"home": root})}</p>
   </div>
 </section>
+{f'<section><div class="wrap narrow"><ul class="nf">{rows}</ul></div></section>' if rows else ""}
 </main>"""
-        return self.document(code="en", rtl=False, root="/", path="404.html", title="Page not found · Family Hub",
-                             description=t["meta"]["description"], body=main, alternates=[], noindex=True)
+        body = self.header(t, "en", root, "404", False) + "\n" + main + "\n" + self.footer(t, "en", root)
+        return self.document(code="en", rtl=False, root=root, path="404.html", title=f'{n["title"]} · Family Hub',
+                             description=n["description"], body=body, alternates=[], noindex=True)
 
 
 def load_texts(l10n: Path) -> tuple[list, dict]:

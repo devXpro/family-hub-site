@@ -243,5 +243,10 @@
         "Você precisa de um hub: o seu, ou um mantido por alguém para a sua família. Para dar uma olhada antes, [experimente a demo](@demo)."
       ]
     ]
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "line": "Esta página não existe. [Ir para a página inicial](@home).",
+    "description": "Esta página não existe no site do Family Hub: links para a página inicial em cada idioma."
   }
 }
