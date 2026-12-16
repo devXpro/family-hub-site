@@ -114,7 +114,8 @@ every other language at `/<lang>/`. All 14 files exist.
 `tools/shots.py` builds the site in a temporary folder, serves it (a missing path gets `404.html`, as on GitHub
 Pages) and takes full-page screenshots of every language's landing and support pages, the privacy policy and the
 404 page, at 1440, 1024, 768, 390 and 360 px wide, light and dark: 300 pages, about four minutes. `--langs`,
-`--widths`, `--schemes` and `--pages` pick a part, `--no-shots` only checks. It fails when a page scrolls sideways,
+`--widths`, `--schemes` and `--pages` pick a part, `--no-shots` only checks, and `--browser webkit` renders as Safari
+does (`.venv/bin/python -m playwright install webkit` first). It fails when a page scrolls sideways,
 when the header does not fit on one line (the nav, the brand, GitHub or the language button wraps, or the section
 links need more room), when a text sticks out of its box, when a button leaves a single word alone on its last
 line, or when a request fails or leaves the local server; headings and FAQ questions with a word alone on a short

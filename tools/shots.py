@@ -7,7 +7,8 @@
 
 Every language's landing and support pages, the privacy policy and the 404 page (English, the 404 at a missing
 path, as GitHub Pages serves it), at 1440, 1024, 768, 390 and 360 px wide, light and dark, full page. Without
-Playwright's browser (`.venv/bin/playwright install chromium`), pass any Chromium with --chromium.
+Playwright's browser (`.venv/bin/playwright install chromium`), pass any Chromium with --chromium; --browser webkit
+renders as Safari does (`.venv/bin/python -m playwright install webkit`).
 
 Each page fails the run when:
 - it scrolls sideways;
@@ -172,6 +173,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--out", type=Path, required=True)
+    ap.add_argument("--browser", choices=["chromium", "webkit"], default="chromium",
+                    help="webkit renders as Safari does (.venv/bin/python -m playwright install webkit)")
     ap.add_argument("--chromium", help="a Chromium executable, when Playwright's own build is not installed")
     ap.add_argument("--config", type=Path, default=REPO / "site" / "config.json", help="e.g. a copy with the switches on")
     ap.add_argument("--langs", help="comma-separated language codes (default: every built language)")
@@ -200,7 +203,7 @@ def main() -> None:
             for w in widths for scheme in a.schemes.split(",")]
     problems, notes = [], []
     with sync_playwright() as p:
-        browser = p.chromium.launch(executable_path=a.chromium)
+        browser = (p.webkit.launch() if a.browser == "webkit" else p.chromium.launch(executable_path=a.chromium))
         for lang, kind, w, scheme in runs:
             ctx = browser.new_context(viewport={"width": w, "height": HEIGHTS.get(w, 900)}, color_scheme=scheme,
                                       device_scale_factor=1)

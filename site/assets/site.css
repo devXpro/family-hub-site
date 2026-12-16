@@ -323,7 +323,13 @@ img.tile { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
    share (subgrid), so their nodes sit level whatever wraps. The hub and the arrows span the node rows: the arrows
    meet the nodes and the hub at their middle, and the hub is as tall as the nodes. */
 @media (width >= 1100px) {
-  .flow { grid-template-rows: auto repeat(4, auto); row-gap: 10px; align-items: stretch; }
+  /* arrows' labels on two lines in every language, in WebKit's balancing too */
+  .flow {
+    grid-template-columns: minmax(0, 1fr) minmax(70px, 136px) minmax(0, 1.1fr) minmax(70px, 136px) minmax(0, 1fr);
+    grid-template-rows: auto repeat(4, auto); row-gap: 10px; align-items: stretch;
+  }
+  .link { padding-inline: 6px; }
+  .flow > .hub { padding-inline: 20px; } /* (after .hub's own padding below) */
   .col { display: grid; grid-row: 1 / span 5; grid-template-rows: subgrid; }
   .flow > .col:first-child { grid-column: 1; }
   .flow > .col:last-child { grid-column: 5; }
@@ -413,7 +419,10 @@ img.mod-icon { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
 }
 
 /* Run your own, try it */
-.split { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-block-start: 40px; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-block-start: 40px; }
+@media (width >= 700px) {
+  .split { grid-template-columns: repeat(2, minmax(0, 1fr)); } /* two, never three: a .wide card spans them */
+}
 .split .card h3 { font-size: 21px; }
 .checks { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 14px; }
 .checks li { display: flex; gap: 12px; align-items: flex-start; }
