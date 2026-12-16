@@ -159,9 +159,9 @@
     "lead": "Le hub est une seule pile Docker Compose dans un seul dossier, que vous pouvez sauvegarder et déplacer vers un autre serveur avec une seule archive.",
     "needTitle": "Ce qu’il vous faut",
     "need": [
-      "Un serveur Linux avec environ 4 Go de RAM.",
-      "Docker 28.0.2 ou plus récent, avec le plugin Compose.",
-      "Un domaine : sur Cloudflare (la pile lance un tunnel, donc aucun port n’a besoin d’être ouvert) ou derrière votre propre proxy inverse HTTPS."
+      "Un serveur vierge sous Ubuntu 22.04/24.04 ou Debian 12/13, en amd64 ou arm64, avec environ 4 Go de RAM.",
+      "L’installateur met en place Docker, le hub et HTTPS lui-même : il n’y a rien à installer avant.",
+      "Un domaine : avec son enregistrement DNS pointant vers le serveur et les ports 80 et 443 ouverts (HTTPS via Let’s Encrypt), avec sa zone chez Cloudflare (un tunnel, aucun port ouvert) ou derrière votre propre proxy inverse HTTPS."
     ],
     "guideTitle": "Installation",
     "installTitle": "Installer avec une seule commande",

@@ -159,9 +159,9 @@
     "lead": "Hub to jeden stos Docker Compose w jednym folderze, który możesz zarchiwizować i przenieść na inny serwer jednym archiwum.",
     "needTitle": "Czego potrzebujesz",
     "need": [
-      "Serwer z Linuksem i około 4 GB pamięci RAM.",
-      "Docker 28.0.2 lub nowszy z wtyczką Compose.",
-      "Domena: w Cloudflare (stos uruchamia tunel, więc nie trzeba otwierać portów) lub za własnym zwrotnym proxy HTTPS."
+      "Czysty serwer z Ubuntu 22.04/24.04 lub Debianem 12/13, amd64 albo arm64, z około 4 GB pamięci RAM.",
+      "Instalator sam zainstaluje Dockera i hub oraz skonfiguruje HTTPS, więc nie musisz niczego instalować wcześniej.",
+      "Domena: z rekordem DNS wskazującym na serwer i otwartymi portami 80 i 443 (HTTPS z Let's Encrypt), ze strefą w Cloudflare (tunel, bez otwartych portów) albo za własnym zwrotnym proxy HTTPS."
     ],
     "guideTitle": "Instalacja",
     "installTitle": "Instalacja jednym poleceniem",

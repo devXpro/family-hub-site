@@ -159,9 +159,9 @@
     "lead": "Der Hub ist ein Docker-Compose-Stack in einem Ordner, den du sichern und mit einem einzigen Archiv auf einen anderen Server umziehen kannst.",
     "needTitle": "Was du brauchst",
     "need": [
-      "Einen Linux-Server mit etwa 4 GB RAM.",
-      "Docker 28.0.2 oder neuer mit dem Compose-Plugin.",
-      "Eine Domain: bei Cloudflare (der Stack startet einen Tunnel, sodass keine Ports offen sein müssen) oder hinter deinem eigenen HTTPS-Reverse-Proxy."
+      "Ein frischer Server mit Ubuntu 22.04/24.04 oder Debian 12/13 (amd64 oder arm64) und etwa 4 GB RAM.",
+      "Der Installer richtet Docker, den Hub und HTTPS selbst ein, du musst vorher nichts installieren.",
+      "Eine Domain: mit ihrem DNS-Eintrag auf deinen Server und offenen Ports 80 und 443 (HTTPS von Let's Encrypt), mit ihrer Zone bei Cloudflare (ein Tunnel, keine offenen Ports) oder hinter deinem eigenen HTTPS-Reverse-Proxy."
     ],
     "guideTitle": "Installation",
     "installTitle": "Mit einem Befehl installieren",

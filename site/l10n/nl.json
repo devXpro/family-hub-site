@@ -159,9 +159,9 @@
     "lead": "De hub is één Docker Compose-stack in één map, die je kunt back-uppen en met één archief naar een andere server kunt verhuizen.",
     "needTitle": "Wat je nodig hebt",
     "need": [
-      "Een Linux-server met ongeveer 4 GB RAM.",
-      "Docker 28.0.2 of nieuwer, met de Compose-plug-in.",
-      "Een domein: bij Cloudflare (de stack start een tunnel, dus er hoeven geen poorten open te staan) of achter je eigen HTTPS-reverse-proxy."
+      "Een verse server met Ubuntu 22.04/24.04 of Debian 12/13, amd64 of arm64, met ongeveer 4 GB RAM.",
+      "De installer zet Docker, de hub en HTTPS zelf op, dus je hoeft vooraf niets te installeren.",
+      "Een domein: met een DNS-record naar je server en open poorten 80 en 443 (HTTPS van Let's Encrypt), met zijn zone bij Cloudflare (een tunnel, geen open poorten) of achter je eigen HTTPS-reverse-proxy."
     ],
     "guideTitle": "Installatie",
     "installTitle": "Installeer met één opdracht",

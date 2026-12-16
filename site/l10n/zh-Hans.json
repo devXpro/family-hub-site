@@ -159,9 +159,9 @@
     "lead": "中枢是一个文件夹里的一个 Docker Compose 堆栈，你可以备份它，并用一个压缩包把它迁移到另一台服务器。",
     "needTitle": "你需要准备",
     "need": [
-      "一台约 4 GB 内存的 Linux 服务器。",
-      "Docker 28.0.2 或更高版本，并带有 Compose 插件。",
-      "一个域名：托管在 Cloudflare（堆栈会运行隧道，因此无需开放任何端口），或位于你自己的 HTTPS 反向代理之后。"
+      "一台全新的 Ubuntu 22.04/24.04 或 Debian 12/13 服务器，amd64 或 arm64 架构，约 4 GB 内存。",
+      "安装程序会自行安装 Docker、中枢并配置 HTTPS，无需事先安装任何东西。",
+      "一个域名：其 DNS 记录指向服务器并开放 80 和 443 端口（HTTPS 证书来自 Let's Encrypt），或托管在 Cloudflare（隧道，无需开放端口），或位于你自己的 HTTPS 反向代理之后。"
     ],
     "guideTitle": "安装",
     "installTitle": "一条命令安装",

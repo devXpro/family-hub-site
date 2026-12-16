@@ -159,9 +159,9 @@
     "lead": "El hub es un único stack de Docker Compose en una sola carpeta, que puedes copiar y llevar a otro servidor con un único archivo comprimido.",
     "needTitle": "Qué necesitas",
     "need": [
-      "Un servidor Linux con unos 4 GB de RAM.",
-      "Docker 28.0.2 o posterior, con el plugin Compose.",
-      "Un dominio: en Cloudflare (el stack ejecuta un túnel, así que no hace falta abrir puertos) o detrás de tu propio proxy inverso con HTTPS."
+      "Un servidor nuevo con Ubuntu 22.04/24.04 o Debian 12/13, amd64 o arm64, y unos 4 GB de RAM.",
+      "El instalador configura Docker, el hub y HTTPS por sí solo, así que no hace falta instalar nada antes.",
+      "Un dominio: con su registro DNS apuntando al servidor y los puertos 80 y 443 abiertos (HTTPS de Let's Encrypt), con su zona en Cloudflare (un túnel, sin puertos abiertos) o detrás de tu propio proxy inverso con HTTPS."
     ],
     "guideTitle": "Instalación",
     "installTitle": "Instala con un solo comando",
