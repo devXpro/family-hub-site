@@ -1,0 +1,1 @@
+function e(e=1e3){return new Promise(t=>{let n=performance.now(),r=()=>{!document.querySelector(`dialog[open]`)||performance.now()-n>e?t():requestAnimationFrame(r)};r()})}export{e as t};

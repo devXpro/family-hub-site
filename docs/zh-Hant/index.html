@@ -70,6 +70,19 @@
   </div>
 </header>
 <main id="main" tabindex="-1">
+<section class="news" aria-labelledby="news-title">
+  <div class="wrap">
+    <div class="news-card">
+      <p class="news-badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 3.5l1.7 5 5 1.7-5 1.7-1.7 5-1.7-5-5-1.7 5-1.7z"/><path d="M18 14.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><span>新功能</span></p>
+      <h2 id="news-title">你的助理現在有了<span class="hl">真正的瀏覽器</span></h2>
+      <p class="news-lead">它會打開網站、搜尋、填寫表單，替你下單。你可以即時觀看，在它請求時接手。</p>
+      <div class="ctas">
+        <a class="btn btn-light" href="#browser">看看如何運作 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M6.5 13.5 12 19l5.5-5.5"/></svg></a>
+        <a class="btn btn-glass" href="../demo/?mock=live">在示範中試用</a>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap">
     <div class="halo"><img class="app-icon" src="../assets/icon-256.webp" alt="" width="128" height="128"></div>
@@ -77,7 +90,7 @@
     <h1 id="hero-title">專屬於你家庭的 AI 助理中樞</h1>
     <p class="lead">Family Hub 將你的家庭使用的服務連接到 ChatGPT 和 Claude，讓每個人以通行密鑰登入，並把每個家庭的資料保存在你自己的伺服器上。並提供適用於 iPhone 和 Apple Watch 的原生 App。</p>
     <div class="ctas">
-      <a class="btn btn-filled" href="../demo/">試用示範</a>
+      <a class="btn btn-filled" href="../demo/?mock=demo">試用示範</a>
       <a class="btn btn-tinted" href="#run">架設你自己的中樞</a>
     </div>
     <a class="badge" href="https://apps.apple.com/app/id6844717481"><img src="../assets/badges/badge-zh-tw.svg" alt="在 App Store 下載" width="136" height="50"></a>
@@ -86,6 +99,30 @@
   <div class="stage" role="group" aria-label="網頁版和 iPhone 上的 Family Hub">
     <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/shots/web-list-dark.webp 1440w, ../assets/shots/web-list-dark-2x.webp 2880w" sizes="(min-width: 1040px) 859px, (min-width: 600px) calc(88vw - 36px), calc(100vw - 40px)"><img src="../assets/shots/web-list.webp" srcset="../assets/shots/web-list.webp 1440w, ../assets/shots/web-list-2x.webp 2880w" sizes="(min-width: 1040px) 859px, (min-width: 600px) calc(88vw - 36px), calc(100vw - 40px)" class="web" alt="網頁版 App：提醒事項分頁，分為今天、即將到來和稍後的幾列，每列都有時間和相關的人。" width="1440" height="900" fetchpriority="high"></picture>
     <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/shots/app-list-dark.webp"><img src="../assets/shots/app-list.webp" class="phone" alt="iPhone App：同一個提醒事項分頁，其中有一則在 21:15 提醒 Bella 的來電提醒。" width="600" height="1305"></picture>
+  </div>
+</section>
+<section id="browser" class="browser" aria-labelledby="browser-title">
+  <div class="wrap">
+    <p class="eyebrow">新功能 · 瀏覽器</p>
+    <h2 id="browser-title">為你的助理配一個真正的瀏覽器</h2>
+    <p class="sub">請 Claude、ChatGPT 或其他助理幫你尋找、預訂或購買東西。它會在你自己的瀏覽器裡打開網站、一步步點擊操作，你可以在手機或電腦上同步觀看。</p>
+  </div>
+  <div class="stage" role="group" aria-label="電腦和 iPhone 上的瀏覽器螢幕">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/browser/zh-Hant/desk-dark.webp 1280w, ../assets/browser/zh-Hant/desk-dark-2x.webp 2560w" sizes="(min-width: 1040px) 859px, (min-width: 600px) calc(88vw - 36px), calc(100vw - 40px)"><img src="../assets/browser/zh-Hant/desk.webp" srcset="../assets/browser/zh-Hant/desk.webp 1280w, ../assets/browser/zh-Hant/desk-2x.webp 2560w" sizes="(min-width: 1040px) 859px, (min-width: 600px) calc(88vw - 36px), calc(100vw - 40px)" class="web" alt="電腦上的瀏覽器螢幕：你的助理正在一個範例商店的登入頁面，你在觀看，旁邊有「接管控制」按鈕。" width="1280" height="800" loading="lazy"></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/browser/zh-Hant/phone-handoff-dark.webp"><img src="../assets/browser/zh-Hant/phone-handoff.webp" class="phone" alt="在 iPhone 上：你的助理請你介入，完成範例商店裡的人機驗證，下方有「完成」按鈕。" width="600" height="1299" loading="lazy"></picture>
+  </div>
+  <div class="wrap">
+    <ul class="grid br-points"><li class="card"><span class="tile tile-blue"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5.5 3.5l4.2 15.2 2.6-6.3 6.3-2.6z"/><path d="M12.3 12.4l5.2 5.2"/></svg></span><h3>點擊交給它</h3><p>它會打開網站、搜尋、比較、填寫表單，並把訂單準備好。家裡每個人都有自己的瀏覽器設定檔，各自的登入互不相干。</p></li><li class="card"><span class="tile tile-green"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>你來觀看，它請求時接手</h3><p>在手機或電腦上即時觀看，隨時可以接管控制。需要你處理人機驗證、驗證碼或付款時，它會請你幫忙：做完你的部分，點一下<strong>完成</strong>，它就繼續。</p></li><li class="card"><span class="tile tile-indigo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg></span><h3>密碼始終保密</h3><p>它透過保險庫（Vault）登入：每次登入都由你在 iPhone 上用 Face ID 核准，助理永遠看不到密碼。</p></li><li class="card"><span class="tile tile-purple"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19.5 14.6A8 8 0 0 1 9.4 4.5a8 8 0 1 0 10.1 10.1z"/></svg></span><h3>看得舒服</h3><p>放大螢幕的任何位置，把手機橫過來，網站太亮時打開<strong>深色螢幕</strong>。</p></li><li class="card"><span class="tile tile-teal"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5v10h12v-10"/><path d="M10 19.5v-5h4v5"/></svg></span><h3>你家自己的網路</h3><p>在網站看來，你就像在家上網：瀏覽器可以透過 WireGuard 經由你家裡的路由器上網。哪些服務走家裡的網路，由你決定。</p></li></ul>
+    <div class="br-duo">
+      <figure class="br-fig"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/browser/zh-Hant/phone-watch-dark.webp"><img src="../assets/browser/zh-Hant/phone-watch.webp" class="device" alt="在 iPhone 上，人機驗證已放大：你在觀看助理工作，有「接管控制」按鈕。" width="600" height="1299" loading="lazy"></picture>
+        <figcaption>雙指張開，放大頁面的任何部分。</figcaption></figure>
+      <figure class="br-fig br-land"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/browser/zh-Hant/land-dark.webp"><img src="../assets/browser/zh-Hant/land.webp" class="device" alt="橫放的 iPhone：助理工作時，範例商店的完整頁面。" width="1200" height="555" loading="lazy"></picture>
+        <figcaption>把手機橫過來，就能看到整個頁面。</figcaption></figure>
+    </div>
+    <div class="card br-get">
+      <div><h3>把它加入你的中樞</h3><p><strong>管理</strong> → <strong>安裝模組</strong> → <code>github.com/devXpro/browser</code>。需要中樞 v1.18.0 或更新版本及約 4 GB 可用記憶體；登入需要 Vault 1.3.0 或更新版本。</p></div>
+      <a class="btn btn-filled" href="../demo/?mock=live">在網頁示範中試用</a>
+    </div>
   </div>
 </section>
 <section class="screens" aria-labelledby="screens-title">
@@ -139,7 +176,7 @@
   <div class="wrap">
     <h2 id="modules-title">可新增的服務</h2>
     <p class="sub">服務就是一個模組：由 Git 儲存庫建置的容器。在你的中樞的「管理」頁面安裝它，為你的家庭啟用，並連接到你的助理。</p>
-    <ul class="grid mods"><li class="card mod"><img class="mod-icon" src="../assets/modules/reminders.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/reminders">提醒事項</a></h3><p>像來電一樣讓 iPhone 和 Apple Watch 響鈴的提醒，可以只給你自己，也可以與家人共享，在 App 和網頁上都有「提醒事項」分頁。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><img class="mod-icon" src="../assets/modules/telegram.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/telegram">Telegram</a></h3><p>把你自己的 Telegram 帳號帶進助理：閱讀、搜尋和傳送。每個人連接自己的帳號，未經本人同意不會傳送任何內容。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><span class="mod-icon tile tile-indigo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg></span><h3><a class="stretch" href="https://github.com/devXpro/monobank">monobank</a></h3><p>家庭一張 monobank 卡的餘額，唯讀，並換算為茲羅提。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><img class="mod-icon" src="../assets/modules/vault.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/vault">Vault</a></h3><p>讓助理代你登入網站，卻始終看不到密碼。每次登入都由你在 iPhone 上以 Face ID 核准。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><img class="mod-icon" src="../assets/modules/hello.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/family-hub/tree/main/examples/hello">Hello</a></h3><p>小巧的範例模組，包含工具、一個分頁、一個表單和通知。複製它，開始寫你自己的模組。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod own"><span class="mod-icon tile tile-gray"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span><h3><a class="stretch" href="https://github.com/devXpro/family-hub/blob/main/docs/CONTRACT.md">編寫你自己的模組</a></h3><p>模組是容器中的一個 MCP 伺服器，附帶一個小型資訊清單檔。中樞負責登入、同意和沙箱，你的模組負責做事。</p><span class="src" aria-hidden="true">閱讀模組規範 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li></ul>
+    <ul class="grid mods"><li class="card mod"><img class="mod-icon" src="../assets/modules/browser.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/browser">瀏覽器</a><span class="pill">新功能</span></h3><p>為你的助理配一個真正的瀏覽器：每人都有自己的設定檔，透過 Vault 登入；遇到人機驗證、驗證碼或付款需要你時，還有即時螢幕。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><img class="mod-icon" src="../assets/modules/reminders.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/reminders">提醒事項</a></h3><p>像來電一樣讓 iPhone 和 Apple Watch 響鈴的提醒，可以只給你自己，也可以與家人共享，在 App 和網頁上都有「提醒事項」分頁。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><img class="mod-icon" src="../assets/modules/telegram.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/telegram">Telegram</a></h3><p>把你自己的 Telegram 帳號帶進助理：閱讀、搜尋和傳送。每個人連接自己的帳號，未經本人同意不會傳送任何內容。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><span class="mod-icon tile tile-indigo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg></span><h3><a class="stretch" href="https://github.com/devXpro/monobank">monobank</a></h3><p>家庭一張 monobank 卡的餘額，唯讀，並換算為茲羅提。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><img class="mod-icon" src="../assets/modules/vault.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/vault">Vault</a></h3><p>讓助理代你登入網站，卻始終看不到密碼。每次登入都由你在 iPhone 上以 Face ID 核准。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod"><img class="mod-icon" src="../assets/modules/hello.png" alt="" width="56" height="56"><h3><a class="stretch" href="https://github.com/devXpro/family-hub/tree/main/examples/hello">Hello</a></h3><p>小巧的範例模組，包含工具、一個分頁、一個表單和通知。複製它，開始寫你自己的模組。</p><span class="src" aria-hidden="true">原始碼 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li><li class="card mod own"><span class="mod-icon tile tile-gray"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span><h3><a class="stretch" href="https://github.com/devXpro/family-hub/blob/main/docs/CONTRACT.md">編寫你自己的模組</a></h3><p>模組是容器中的一個 MCP 伺服器，附帶一個小型資訊清單檔。中樞負責登入、同意和沙箱，你的模組負責做事。</p><span class="src" aria-hidden="true">閱讀模組規範 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span></li></ul>
   </div>
 </section>
 <section id="run" aria-labelledby="run-title">
@@ -173,7 +210,7 @@
         <span class="tile tile-blue"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5S9.7 5.9 12 3.5z"/></svg></span>
         <h3>網頁示範</h3>
         <p>中樞的網頁版 App，附帶一個範例家庭，直接在瀏覽器中開啟。一切都是虛擬的，也不會儲存任何內容。</p>
-        <a class="btn btn-filled" href="../demo/">打開網頁示範</a>
+        <a class="btn btn-filled" href="../demo/?mock=demo">打開網頁示範</a>
       </div>
       <div class="card try">
         <span class="tile tile-indigo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
@@ -200,7 +237,7 @@
       <a href="https://github.com/devXpro/family-hub/blob/main/LICENSE">授權</a>
     </nav>
     <p>© 2026 Family Hub 貢獻者。依據 MIT 授權條款發布。</p>
-    <p class="fine">Apple、Apple 標誌、iPhone、Apple Watch 和 Face ID 是 Apple Inc. 在美國及其他國家和地區註冊的商標。App Store 是 Apple Inc. 的服務標章。ChatGPT、Claude、Telegram 和 monobank 是其各自擁有者的商標；Family Hub 與它們沒有任何關聯。</p>
+    <p class="fine">Apple、Apple 標誌、iPhone、Apple Watch 和 Face ID 是 Apple Inc. 在美國及其他國家和地區註冊的商標。App Store 是 Apple Inc. 的服務標章。ChatGPT、Claude、Telegram、monobank 和 WireGuard 是其各自擁有者的商標；Family Hub 與它們沒有任何關聯。</p>
   </div>
 </footer>
 </body>

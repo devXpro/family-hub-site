@@ -1,0 +1,1 @@
+import{v as e}from"./format-DBiaNGBC.js";import{r as t}from"./react-YQjun4zG.js";var n=t();function r({children:t}){let r=e();return(0,n.jsx)(`h1`,{ref:r,className:`pt-1 pb-5 type-large-title text-balance lg:pt-5`,children:t})}function i(){let t=e();return(0,n.jsx)(`div`,{ref:t,"aria-hidden":!0,className:`pointer-events-none absolute top-0 h-0 w-0`})}export{r as n,i as t};
