@@ -17,6 +17,7 @@
       "repo": "https://github.com/devXpro/browser",
       "icon": "browser.png",
       "new": true,
+      "feature": true,
       "installer": false
     },
     {

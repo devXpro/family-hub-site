@@ -64,24 +64,21 @@ ICONS = {
     "pointer": '<path d="M5.5 3.5l4.2 15.2 2.6-6.3 6.3-2.6z"/><path d="M12.3 12.4l5.2 5.2"/>',
     "eye": '<path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
     "lock": '<rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/>',
-    "moon": '<path d="M19.5 14.6A8 8 0 0 1 9.4 4.5a8 8 0 1 0 10.1 10.1z"/>',
     "home": '<path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5v10h12v-10"/><path d="M10 19.5v-5h4v5"/>',
-    "down": '<path d="M12 5v14M6.5 13.5 12 19l5.5-5.5"/>',
+    "shield": '<path d="M12 3.5 19 6v5.5c0 4.4-3 7.8-7 9-4-1.2-7-4.6-7-9V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/>',
 }
 
-FEATURE_ICONS = [("key", "blue"), ("family", "green"), ("link", "purple"), ("bell", "pink"), ("globe", "teal"),
-                 ("code", "indigo")]
-# The browser section's points, in the order of browser.points in the l10n files
-BROWSER_ICONS = [("pointer", "blue"), ("eye", "green"), ("lock", "indigo"), ("moon", "purple"), ("home", "teal")]
+# In the order of features.items in the l10n files
+FEATURE_ICONS = [("key", "blue"), ("family", "green"), ("link", "purple"), ("shield", "indigo"), ("bell", "pink"),
+                 ("eye", "orange"), ("home", "teal"), ("globe", "blue"), ("code", "gray")]
+# The featured module's points (modules.feature.points), in their order
+FEATURE_MOD_ICONS = ["pointer", "lock", "phone", "home", "family"]
 
 CARD = (660, 1434)  # the gallery's cards, as tools/gallery.py makes them; NN-2x.webp twice as large, for 3x screens
 CARD_SIZES = "(min-width: 1024px) 250px, (min-width: 422px) 300px, calc((100vw - 32px) / 1.3)"  # as site.css --card
-STAGE_SIZES = "(min-width: 1040px) 859px, (min-width: 600px) calc(88vw - 36px), calc(100vw - 40px)"  # .stage .web
-# The browser section's pictures in assets/browser/<lang>/ (tools/browser_shots.py): the computer's screen (1x and 2x),
-# the phone upright and on its side
-BROWSER_DESK = (1280, 800)
+# The featured module's picture, assets/browser/<lang>/handoff.webp and handoff-dark.webp (tools/browser_shots.py): the
+# browser's live screen on an iPhone when the assistant hands it over
 BROWSER_PHONE = (600, 1299)
-BROWSER_LAND = (1200, 555)
 # Open Graph locales (language_TERRITORY), for og:locale and og:locale:alternate
 OG_LOCALES = {"en": "en_US", "ru": "ru_RU", "uk": "uk_UA", "pl": "pl_PL", "de": "de_DE", "es": "es_ES", "fr": "fr_FR",
               "it": "it_IT", "pt-BR": "pt_BR", "nl": "nl_NL", "tr": "tr_TR", "ar": "ar_AR", "zh-Hans": "zh_CN",
@@ -104,11 +101,6 @@ def shot(root: str, name: str, attrs: str, width: int = 0, sizes: str = "", fold
     img_set = f' srcset="{srcset(name)}"{s}' if sizes else ""
     return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{srcset(name + "-dark")}"{s}>'
             f'<img src="{root}assets/{folder}/{name}.webp"{img_set} {attrs}></picture>')
-
-
-def highlight(s: str) -> str:
-    """Escapes a headline and marks its {highlighted words}."""
-    return re.sub(r"\{([^}]+)\}", r'<span class="hl">\1</span>', esc(s))
 
 
 def icon(name: str, cls: str = "ic") -> str:
@@ -329,22 +321,6 @@ class Site:
         links = self.links(root, code)
         h, s, w, f, m, r, tr, q = (t["hero"], t["screens"], t["how"], t["features"], t["modules"], t["run"],
                                    t["try"], t["faq"])
-        n, b = t["news"], t["browser"]
-
-        # The news first, in large type: the browser, with the way to its section and to its screen in the web demo
-        news = f"""<section class="news" aria-labelledby="news-title">
-  <div class="wrap">
-    <div class="news-card">
-      <p class="news-badge">{icon("sparkles")}<span>{esc(n["badge"])}</span></p>
-      <h2 id="news-title">{highlight(n["title"])}</h2>
-      <p class="news-lead">{md(n["lead"], links)}</p>
-      <div class="ctas">
-        <a class="btn btn-light" href="#browser">{esc(n["cta"])} {icon("down")}</a>
-        <a class="btn btn-glass" href="{links["demoBrowser"]}">{esc(n["demo"])}</a>
-      </div>
-    </div>
-  </div>
-</section>"""
 
         hero = f"""<section class="hero" aria-labelledby="hero-title">
   <div class="wrap">
@@ -361,42 +337,8 @@ class Site:
   </div>
   <div class="stage" role="group" aria-label="{esc(h["stageLabel"])}">
     {shot(root, "web-list", f'class="web" alt="{esc(h["webAlt"])}" width="1440" height="900" fetchpriority="high"',
-          1440, STAGE_SIZES)}
+          1440, "(min-width: 1040px) 859px, (min-width: 600px) calc(88vw - 36px), calc(100vw - 40px)")}
     {shot(root, "app-list", f'class="phone" alt="{esc(h["appAlt"])}" width="600" height="1305"')}
-  </div>
-</section>"""
-
-        # The browser: what it does in plain words, the live screen in the page's language (the hub's own viewer
-        # with the mock shop of its web demo), and how to add it
-        pics = f"browser/{code}"
-        points = "".join(f'<li class="card">{tile(ic, col)}<h3>{esc(a)}</h3><p>{md(x, links)}</p></li>'
-                         for (ic, col), (a, x) in zip(BROWSER_ICONS, b["points"]))
-        browser = f"""<section id="browser" class="browser" aria-labelledby="browser-title">
-  <div class="wrap">
-    <p class="eyebrow">{esc(b["eyebrow"])}</p>
-    <h2 id="browser-title">{esc(b["title"])}</h2>
-    <p class="sub">{md(b["lead"], links)}</p>
-  </div>
-  <div class="stage" role="group" aria-label="{esc(b["stageLabel"])}">
-    {shot(root, "desk", f'class="web" alt="{esc(b["deskAlt"])}" width="{BROWSER_DESK[0]}" height="{BROWSER_DESK[1]}" '
-          'loading="lazy"', BROWSER_DESK[0], STAGE_SIZES, pics)}
-    {shot(root, "phone-handoff", f'class="phone" alt="{esc(b["handoffAlt"])}" width="{BROWSER_PHONE[0]}" '
-          f'height="{BROWSER_PHONE[1]}" loading="lazy"', folder=pics)}
-  </div>
-  <div class="wrap">
-    <ul class="grid br-points">{points}</ul>
-    <div class="br-duo">
-      <figure class="br-fig">{shot(root, "phone-watch", f'class="device" alt="{esc(b["watchAlt"])}" '
-                                   f'width="{BROWSER_PHONE[0]}" height="{BROWSER_PHONE[1]}" loading="lazy"', folder=pics)}
-        <figcaption>{esc(b["watchCap"])}</figcaption></figure>
-      <figure class="br-fig br-land">{shot(root, "land", f'class="device" alt="{esc(b["landAlt"])}" '
-                                           f'width="{BROWSER_LAND[0]}" height="{BROWSER_LAND[1]}" loading="lazy"', folder=pics)}
-        <figcaption>{esc(b["landCap"])}</figcaption></figure>
-    </div>
-    <div class="card br-get">
-      <div><h3>{esc(b["addTitle"])}</h3><p>{md(b["add"], links)}</p></div>
-      <a class="btn btn-filled" href="{links["demoBrowser"]}">{esc(b["demoCta"])}</a>
-    </div>
   </div>
 </section>"""
 
@@ -453,8 +395,8 @@ class Site:
       <div class="col">
         <p class="col-title">{esc(w["services"])} <small>{esc(w["servicesSub"])}</small></p>
         <ul class="nodes">
+          {node("", "", names["browser"][0], img=mods["browser"]["icon"])}
           {node("", "", names["reminders"][0], img=mods["reminders"]["icon"])}
-          {node("", "", names["telegram"][0], img=mods["telegram"]["icon"])}
           {node("", "", names["vault"][0], img=mods["vault"]["icon"])}
           {node("plus", "gray", w["yourOwn"])}
         </ul>
@@ -473,19 +415,38 @@ class Site:
   </div>
 </section>"""
 
+        # The catalog. The featured module (the browser, "feature" in config.json) takes two columns, and two rows on a
+        # desktop: its points, what it needs, a way to its screen in the web demo and that screen on an iPhone. The
+        # last card, Write your own, takes what the last row has left, so that no row ends with a gap.
         mod_cards = []
         for x in self.cfg["modules"]:
             name, line = names[x["id"]]
             mark = (f'<img class="mod-icon" src="{root}assets/modules/{x["icon"]}" alt="" width="56" height="56">'
                     if x.get("icon") else f'<span class="mod-icon tile tile-indigo">{icon("blocks")}</span>')
             soon = (f'<span class="pill">{esc(m["publicSoon"])}</span>' if x.get("publicSoon") else
-                    f'<span class="pill">{esc(m["new"])}</span>' if x.get("new") else "")
+                    f'<span class="pill pill-new">{esc(m["new"])}</span>' if x.get("new") else "")
+            head = f'{mark}<h3><a class="stretch" href="{esc(x["repo"])}">{esc(name)}</a>{soon}</h3>'
+            src = f'<span class="src" aria-hidden="true">{esc(m["source"])} {icon("out")}</span>'
+            if not x.get("feature"):
+                mod_cards.append(f'<li class="card mod">{head}<p>{md(line, links)}</p>{src}</li>')
+                continue
+            fm = m["feature"]
+            points = "".join(f"<li>{icon(ic)}<span>{md(p, links)}</span></li>"
+                             for ic, p in zip(FEATURE_MOD_ICONS, fm["points"]))
+            phone = shot(root, "handoff", f'alt="{esc(fm["shotAlt"])}" width="{BROWSER_PHONE[0]}" '
+                         f'height="{BROWSER_PHONE[1]}" loading="lazy"', folder=f"browser/{code}")
             mod_cards.append(
-                f'<li class="card mod">{mark}<h3><a class="stretch" href="{esc(x["repo"])}">{esc(name)}</a>{soon}</h3>'
-                f'<p>{md(line, links)}</p><span class="src" aria-hidden="true">{esc(m["source"])} {icon("out")}</span></li>'
+                f'<li class="card mod mod-feature"><div class="mf-text">{head}<p class="mf-hook">{md(line, links)}</p>'
+                f'<ul class="mf-points">{points}</ul><p class="mf-needs">{md(fm["needs"], links)}</p>'
+                f'<p class="mf-foot"><a class="btn btn-tinted mf-demo" href="{links["demoBrowser"]}">{esc(fm["demo"])}</a>'
+                f'{src}</p></div><div class="mf-shot">{phone}</div></li>'
             )
+        cells = len(self.cfg["modules"]) + 1  # the cards, Write your own among them
+        feature = any(x.get("feature") for x in self.cfg["modules"])
+        own2 = 2 if (cells + feature) % 2 else 1  # two columns: the featured card spans both
+        own3 = {0: 1, 1: 3, 2: 2}[(cells + 3 * feature) % 3]  # three: it spans two of two rows
         mod_cards.append(
-            f'<li class="card mod own"><span class="mod-icon tile tile-gray">{icon("plus")}</span>'
+            f'<li class="card mod own span2-{own2} span3-{own3}"><span class="mod-icon tile tile-gray">{icon("plus")}</span>'
             f'<h3><a class="stretch" href="{self.gh["contract"]}">{esc(m["ownTitle"])}</a></h3>'
             f'<p>{md(m["ownText"], links)}</p><span class="src" aria-hidden="true">{esc(m["ownLink"])} {icon("out")}</span></li>'
         )
@@ -555,8 +516,7 @@ class Site:
 </section>"""
 
         faq = self.faq_section("faq", q["title"], q["items"], links)
-        main = (f'<main id="main" tabindex="-1">\n{news}\n{hero}\n{browser}\n{screens}\n{how}\n{features}\n{modules}\n{run}\n'
-                f'{try_it}\n{faq}\n</main>')
+        main = f'<main id="main" tabindex="-1">\n{hero}\n{screens}\n{how}\n{features}\n{modules}\n{run}\n{try_it}\n{faq}\n</main>'
         body = self.header(t, code, root, "landing", True) + "\n" + main + "\n" + self.footer(t, code, root)
         free = {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
         graph = [{

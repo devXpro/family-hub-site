@@ -41,54 +41,11 @@
     "webAlt": "O app web: uma aba Lembretes com linhas para hoje, em breve e mais tarde, cada uma com um horário e as pessoas a quem se destina.",
     "appAlt": "O app para iPhone: a mesma aba Lembretes com um lembrete com chamada para a Bella às 21:15."
   },
-  "news": {
-    "badge": "Novidade",
-    "title": "Seu assistente agora tem um {navegador de verdade}",
-    "lead": "Ele abre sites, pesquisa, preenche formulários e faz pedidos para você. Você acompanha ao vivo e entra em ação quando ele pede.",
-    "cta": "Veja como funciona",
-    "demo": "Experimente na demo"
-  },
-  "browser": {
-    "eyebrow": "Novidade · Navegador",
-    "title": "Um navegador de verdade para o seu assistente",
-    "lead": "Peça ao Claude, ao ChatGPT ou a outro assistente para encontrar, reservar ou pedir algo. Ele abre os sites e faz os cliques no seu próprio navegador, enquanto você acompanha pelo celular ou pelo computador.",
-    "stageLabel": "A tela do navegador em um computador e no iPhone",
-    "deskAlt": "A tela do navegador em um computador: seu assistente está na página de login de uma loja de exemplo enquanto você assiste, com o botão “Assumir o controle”.",
-    "handoffAlt": "No iPhone: seu assistente pede que você intervenha em um captcha da loja de exemplo, com o botão “Concluir”.",
-    "watchAlt": "No iPhone, com o captcha ampliado: você vê seu assistente trabalhando, com o botão “Assumir o controle”.",
-    "landAlt": "O iPhone na horizontal: a página inteira da loja de exemplo enquanto seu assistente trabalha.",
-    "points": [
-      [
-        "Ele clica por você",
-        "Abre sites, pesquisa, compara, preenche formulários e monta o seu pedido. Cada pessoa da família tem o próprio perfil de navegador, então os logins de cada um continuam sendo só seus."
-      ],
-      [
-        "Você assiste e entra em ação quando ele pede",
-        "Acompanhe ao vivo pelo celular ou pelo computador e assuma o controle quando quiser. Quando ele precisa de você para um captcha, um código ou um pagamento, ele pede: faça a sua parte, toque em **Concluir** e ele continua."
-      ],
-      [
-        "As senhas continuam secretas",
-        "Ele faz login pelo Cofre (Vault): você aprova cada login com o Face ID no seu iPhone, e seu assistente nunca vê a senha."
-      ],
-      [
-        "Confortável de assistir",
-        "Amplie qualquer parte da tela, vire o celular na horizontal e ative a **Tela escura** quando um site for claro demais."
-      ],
-      [
-        "A internet da sua família",
-        "Para os sites, é como se você estivesse em casa: o navegador pode sair para a internet pelo roteador da sua casa via WireGuard. Você escolhe quais serviços usam a conexão de casa."
-      ]
-    ],
-    "watchCap": "Use dois dedos para ampliar qualquer parte da página.",
-    "landCap": "Vire o celular para ver a página inteira.",
-    "addTitle": "Adicione ao seu hub",
-    "add": "**Administração** → **Instalar um módulo** → `github.com/devXpro/browser`. Requer o hub v1.18.0 ou mais recente e cerca de 4 GB de RAM livre; para logins, Vault 1.3.0 ou mais recente.",
-    "demoCta": "Experimente na demo web"
-  },
   "screens": {
     "label": "Capturas de tela",
     "cards": [
       "Organize a família por voz ou texto",
+      "Captcha? Ele chama você.",
       "Fale. Seu iPhone toca.",
       "Pergunte tudo sobre sua família",
       "A escola num relance",
@@ -103,14 +60,14 @@
   "how": {
     "title": "Como funciona",
     "lead": "Seus assistentes e o app falam com um único hub. O hub faz o login das pessoas, pede o consentimento e repassa cada chamada ao serviço a que se destina, que roda em uma sandbox própria.",
-    "diagramLabel": "Diagrama: o app, o ChatGPT, o Claude e um navegador se conectam ao seu hub, que encaminha chamadas assinadas a serviços que rodam cada um em uma sandbox.",
+    "diagramLabel": "Diagrama: o app, o ChatGPT, o Claude e o app web se conectam ao seu hub, que encaminha chamadas assinadas a serviços que rodam cada um em uma sandbox.",
     "you": "Você e sua família",
     "app": "Family Hub AI",
     "appSub": "iPhone e Apple Watch",
     "chatgpt": "ChatGPT",
     "claude": "Claude",
-    "browser": "Navegador web",
-    "browserSub": "em qualquer dispositivo",
+    "browser": "App web",
+    "browserSub": "em qualquer navegador",
     "link1": "um conector por serviço",
     "hub": "Seu hub",
     "hubSub": "no seu servidor",
@@ -150,12 +107,24 @@
         "Um mesmo hub pode atender várias famílias. Cada uma vê apenas as próprias pessoas e os próprios dados, e o administrador do hub não tem nenhuma tela nem API que mostre os de outra."
       ],
       [
-        "Um conector por serviço",
-        "Cada serviço tem o próprio endereço para o ChatGPT ou o Claude. Você aprova cada conexão em uma tela de consentimento e pode revogá-la a qualquer momento."
+        "Um conector por serviço, ou um para tudo",
+        "Cada serviço tem o próprio endereço para o ChatGPT ou o Claude. Seu plano aceita só um conector? Marque seus serviços em **Tudo em um** e conecte só ele. Você aprova cada conexão e pode revogá-la quando quiser."
+      ],
+      [
+        "Nada importante sem o seu sim",
+        "Enviar uma mensagem, entrar em um site, apagar arquivos: o serviço pergunta antes no seu iPhone, e você responde com Face ID. O celular assina sua resposta com uma chave que nunca sai dele."
       ],
       [
         "Um app nativo para iPhone",
         "Abas de serviços, notificações e lembretes que tocam como uma chamada no iPhone e no Apple Watch. As notificações são lacradas, para que só o seu dispositivo possa lê-las."
+      ],
+      [
+        "Assista ao vivo, assuma com um toque",
+        "Quando um serviço tem tela, como o Navegador, assista ao vivo pelo celular ou pelo computador. Assuma o controle com um toque, dê zoom, vire o celular ou ative a **Tela escura**."
+      ],
+      [
+        "A internet da sua família",
+        "Os serviços podem sair para a rede pelo roteador da sua casa via WireGuard, então os sites veem a sua conexão de sempre, não um data center. A rede da sua casa fica fechada para um serviço até você abri-la."
       ],
       [
         "14 idiomas",
@@ -169,14 +138,14 @@
   },
   "modules": {
     "title": "Serviços que você pode adicionar",
-    "lead": "Um serviço é um módulo: um contêiner construído a partir de um repositório Git. Instale-o pela página de administração do seu hub, ative-o para a sua família e conecte-o ao seu assistente.",
+    "lead": "Um serviço é um módulo: um contêiner construído a partir de um repositório Git. Instale-o pela página de administração do seu hub, ative-o para a sua família e conecte-o ao seu assistente: sozinho ou junto com os outros em um único conector.",
     "publicSoon": "Público em breve",
     "new": "Novidade",
     "source": "Código",
     "items": {
       "browser": [
         "Navegador",
-        "Um navegador de verdade para o seu assistente: um perfil próprio para cada um, logins pelo Vault e uma tela ao vivo quando um captcha, um código ou um pagamento precisam de você."
+        "Seu assistente ganha um navegador de verdade e clica sozinho. Você acompanha ao vivo pelo celular e assume o controle quando quiser."
       ],
       "reminders": [
         "Lembretes",
@@ -192,12 +161,24 @@
       ],
       "vault": [
         "Vault",
-        "Deixa um assistente entrar em sites por você sem nunca ver a senha. Você aprova cada login no seu iPhone com Face ID."
+        "Deixa um assistente entrar em sites por você, inclusive no Navegador, sem nunca ver a senha. Você aprova cada login no seu iPhone com Face ID."
       ],
       "hello": [
         "Hello",
         "O pequeno módulo de exemplo, com ferramentas, uma aba, um formulário e notificações. Copie-o para começar o seu."
       ]
+    },
+    "feature": {
+      "points": [
+        "**Pesquisa, compara, reserva e compra.** Navega por sites e formulários por você.",
+        "**Nunca vê suas senhas. Nunca.** Entra pelo Vault, depois do seu Face ID.",
+        "**Captcha, código ou pagamento? Ele chama você.** A tela dele abre no seu celular: faça a sua parte, toque em **Concluir** e ele continua.",
+        "**Os sites veem a internet da sua casa, não um servidor.** Ele pode sair para a rede pelo seu próprio roteador.",
+        "**Um perfil para cada um.** Seus logins e cookies continuam só seus."
+      ],
+      "needs": "**Administração** → **Instalar um módulo** → `github.com/devXpro/browser`. Requer o hub 1.18.0 ou mais recente e cerca de 4 GB de RAM livre; os logins, o Vault 1.3.0 ou mais recente.",
+      "demo": "Ver a tela dele na demo",
+      "shotAlt": "A tela do navegador em um iPhone: seu assistente pede que você assuma um captcha em uma loja de exemplo, com um botão Concluir."
     },
     "ownTitle": "Escreva o seu",
     "ownText": "Um módulo é um servidor MCP em um contêiner, com um pequeno manifesto. O hub cuida do login, do consentimento e da sandbox; o seu módulo faz o trabalho.",
@@ -224,7 +205,7 @@
     "title": "Experimente",
     "lead": "Dê uma olhada antes de configurar qualquer coisa.",
     "webTitle": "Demo web",
-    "webText": "O app web do hub com uma família de exemplo, direto no seu navegador. Nada é real e nada é salvo.",
+    "webText": "O app web do hub com uma família de exemplo, direto no seu navegador, e ainda [a tela ao vivo do Navegador](@demoBrowser) em uma loja de exemplo. Nada é real e nada é salvo.",
     "webCta": "Abrir a demo web",
     "appTitle": "No app para iPhone",
     "appText": "Baixe o Family Hub AI e toque em **Experimentar a demo** na primeira tela: uma família de exemplo, todas as telas, sem precisar de um hub.",
@@ -238,6 +219,10 @@
         "Seu hub roda em um servidor que você, ou alguém de sua confiança, controla, e cada serviço guarda seus dados lá. As famílias de um mesmo hub não veem os dados umas das outras, e o administrador do hub não tem tela nem API para isso. Como em qualquer servidor, quem tem acesso root pode ler tudo; por isso, use o seu próprio hub ou um mantido por alguém de sua confiança. O desenvolvedor do app não vê nada disso. Quando você conecta um serviço ao ChatGPT ou ao Claude, o que ele responde vai para esse assistente, sob a política de privacidade desse assistente."
       ],
       [
+        "O assistente vê minhas senhas? Pode pagar sozinho?",
+        "Não e não. No Navegador ele entra pelo Vault: você aprova o login com Face ID, e a senha vai para o formulário do site sem nunca chegar ao assistente, às respostas dele ou aos logs. Captchas e pagamentos são sempre seus: o assistente passa a tela para você, você faz a sua parte e toca em **Concluir**."
+      ],
+      [
         "O que o relay de push vê?",
         "A Apple só entrega notificações ao app com a chave do desenvolvedor dele, então os hubs as enviam pelo relay do desenvolvedor, em `push.devxpro.net`. Cada hub lacra cada notificação com uma chave que só o seu dispositivo tem. O relay vê um token de dispositivo, o endereço e a chave do hub, o horário e bytes lacrados, e a Apple, menos ainda: nunca o texto, o serviço ou o seu nome. O que o relay guarda fica só na memória; o log que o Docker rotaciona no servidor dele tem uma linha por notificação: hashes curtos, mas nenhum token, chave, endereço IP ou conteúdo. Um hub também pode desativar as notificações. Detalhes: [docs/PUSH.md](@pushDoc)."
       ],
@@ -247,7 +232,7 @@
       ],
       [
         "Quanto custa?",
-        "Nada: o Family Hub é gratuito e de código aberto, sob a Licença MIT. Você paga apenas pelo seu servidor e pelo seu domínio. Poder adicionar conectores no ChatGPT ou no Claude depende do seu plano lá."
+        "Nada: o Family Hub é gratuito e de código aberto, sob a Licença MIT. Você paga apenas pelo seu servidor e pelo seu domínio. Poder adicionar conectores no ChatGPT ou no Claude depende do seu plano lá; se ele aceitar só um, conecte o **Tudo em um** e acesse todos os serviços por ele."
       ],
       [
         "Como faço backup do meu hub?",

@@ -17,9 +17,9 @@ the images. No frameworks, no JavaScript, no web fonts, no trackers, no requests
 | `site/config.json` | links and switches: the App Store badge, the install command, the module catalog, the contact e-mail |
 | `site/l10n/<lang>.json` | the texts of the landing and support pages, one file per language |
 | `site/content/privacy.json` | the privacy policy (English only) |
-| `site/assets/` | `site.css`, the app icon (`favicon.ico`, which the build puts at the root, and PNGs), Apple's App Store badges, the module icons, the hero's screenshots, the browser's pictures (`browser/<lang>/`), the App Store gallery (`gallery/<lang>/`), the link preview (`og-image.jpg`) |
+| `site/assets/` | `site.css`, the app icon (`favicon.ico`, which the build puts at the root, and PNGs), Apple's App Store badges, the module icons, the hero's screenshots, the Browser card's picture (`browser/<lang>/`), the App Store gallery (`gallery/<lang>/`), the link preview (`og-image.jpg`) |
 | `tools/gallery.py` | makes the App Store gallery from the App Store screenshots (standard library and `cwebp`) |
-| `tools/browser_shots.py` | makes the browser section's pictures from screenshots of the hub's live viewer (standard library and `cwebp`) |
+| `tools/browser_shots.py` | makes the Browser card's picture from screenshots of the hub's live viewer (standard library and `cwebp`) |
 | `tools/check_links.py` | checks that every internal link, anchor and asset of a build resolves (standard library) |
 | `tools/shots.py` | Playwright screenshots of every page in every language at five widths, light and dark, with layout checks |
 | `publish.sh` | builds into `docs/`, adds the web demo and the installer, commits and pushes (see Publishing) |
@@ -34,35 +34,37 @@ python3 -m venv .venv
 The build prints which languages it built, which it skipped, which keys fell back to English and the state of the
 two switches.
 
-The landing page's screenshots are the app's App Store gallery in the page's language: ten cards in a row that
-scrolls sideways. `tools/gallery.py` makes them from the App Store screenshots (1320 × 2868 PNG) and their captions:
-WebP copies at 660 × 1434 and at the full 1320 × 2868 (`NN-2x.webp`, which only phones with 3x screens take, through
-`srcset`) with `cwebp` (`brew install webp`), and each card's headline as its alt text (`screens.cards` in the l10n
-files). Run it again whenever the gallery changes:
+The landing page's screenshots are the app's App Store gallery in the page's language, with the Browser's live
+screen second: eleven cards in a row that scrolls sideways. `tools/gallery.py` makes them from the cards (1320 × 2868
+PNG) and their captions: WebP copies at 660 × 1434 and at the full 1320 × 2868 (`NN-2x.webp`, which only phones with
+3x screens take, through `srcset`) with `cwebp` (`brew install webp`), and each card's headline as its alt text
+(`screens.cards` in the l10n files). The ten App Store cards are family-hub-appstore's `final8-<lang>`; the Browser's
+card is rendered by the same renderer (its `tools/shots/gallery.py`) with the second card's layout over its land,
+mirrored, around the hub viewer's hand-off screen (below) under an iPhone status bar. The folder given to `--images`
+holds all eleven in order, and the captions file the eleven captions. Run it again whenever the gallery changes:
 
 ```sh
 .venv/bin/python tools/gallery.py --images '<shots>/final-{lang}' --captions '<shots>/captions-{lang}.json'
 ```
 
-The landing page opens with the news: the Browser module, in large type on a night-blue card, with a link to its
-section and to its screen in the web demo. The section right after the hero says what the browser does in five
-points and shows the hub's live viewer in the page's language, light or dark as the visitor's scheme: on a computer
-watching, on an iPhone upright when the assistant hands over and zoomed in while watching, and on its side. The
-pictures are screenshots of the hub web app's mock build (family-hub `web`: `npm run build:mock`, then
-`/live/browser/l-0123456789abcdef?mock=live&live=watch` or `&live=handoff`, the app's language and theme in
-`localStorage` `fh.lang` and `fh.theme`) in a headless browser at twice the CSS size: they show the mock's own shop
-(shop.example.net) and never a real site. `tools/browser_shots.py` turns them into WebP (see its docstring for the
-scenes and sizes):
+The catalog of services (Services you can add) features one module, `"feature": true` in `config.json`: the Browser.
+Its card takes two columns, and two rows on a desktop: its line, five points (`modules.feature.points`), what it
+needs (`modules.feature.needs`), a button to its screen in the web demo and that screen on an iPhone, in the page's
+language, light or dark as the visitor's scheme, when the assistant hands the browser over for a captcha. The
+picture is a screenshot of the hub web app's mock build (family-hub `web`: `npm run build:mock`, then
+`/live/browser/l-0123456789abcdef?mock=live&live=handoff`, the app's language and theme in `localStorage` `fh.lang`
+and `fh.theme`) in a headless browser at 390 × 844 and twice the CSS size: it shows the mock's own shop
+(shop.example.net) and never a real site. `tools/browser_shots.py` turns it into WebP:
 
 ```sh
-.venv/bin/python tools/browser_shots.py --raw '<shots>'     # <shots>/<lang>/<scene>-<light|dark>.png
+.venv/bin/python tools/browser_shots.py --raw '<shots>'     # <shots>/<lang>/phone-handoff-<light|dark>.png
 ```
 
 ### Pages
 
 | Path | Page |
 |---|---|
-| `/` and `/<lang>/` | the landing page: the news (the browser), hero, the browser, screenshots, how it works, features, services, run your own, try it, FAQ |
+| `/` and `/<lang>/` | the landing page: hero, screenshots, how it works, features, services (the Browser featured), run your own, try it, FAQ |
 | `/support/` and `/<lang>/support/` | support: GitHub issues, private security reports, the hub's administrator, a short FAQ |
 | `/privacy/` | the privacy policy of the app, English only |
 | `/demo/` | the hub's web demo, built in the family-hub repo and copied in by `publish.sh`; the pages link to it with its data set, `?mock=demo` (a family's hub) or `?mock=live` (the Browser tab and its screen), which the demo keeps for the browser tab until another one is asked for |
@@ -92,8 +94,9 @@ one image serves every page; its alt text is `meta.imageAlt`.
   shows the command as the way to install, with the guide under it, and `publish.sh` then refuses to run without
   `--installer`.
 - `modules`: the catalog's order, repositories and icons (`site/assets/modules/`); `publicSoon` marks a repository
-  that is not public yet, `new` gives a card the New pill, and `"installer": false` keeps a module out of
-  `/modules.txt`. Their names and lines are in the l10n files.
+  that is not public yet, `new` gives a card the New pill, `feature` makes it the catalog's featured card (one
+  module: its points and needs are `modules.feature` in the l10n files, its picture `browser/<lang>/handoff.webp`), and
+  `"installer": false` keeps a module out of `/modules.txt`. Their names and lines are in the l10n files.
 
 ## Languages
 

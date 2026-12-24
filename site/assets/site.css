@@ -236,95 +236,6 @@ main > section.hero { padding-block-start: clamp(48px, 8vw, 96px); }
   box-shadow: 0 20px 40px -16px rgba(0, 20, 60, 0.42), 0 44px 64px -36px rgba(0, 20, 60, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.12);
 }
 
-/* The news at the top of the landing page: the browser, in large type on a night-blue card that stays the same in
-   both schemes, with the browser's globe drawn faintly behind the words */
-main > section.news { padding-block-start: clamp(16px, 3vw, 28px); }
-.news-card {
-  position: relative; overflow: hidden; isolation: isolate;
-  padding: clamp(40px, 7vw, 88px) clamp(20px, 6vw, 80px);
-  border-radius: clamp(24px, 3.2vw, 36px);
-  text-align: center; color: #ffffff;
-  background:
-    radial-gradient(55% 75% at 12% 0%, rgba(10, 132, 255, 0.5), transparent 70%),
-    radial-gradient(50% 70% at 92% 100%, rgba(191, 90, 242, 0.42), transparent 70%),
-    linear-gradient(160deg, #06122c 0%, #0b1f4d 55%, #1b1548 100%);
-  box-shadow: 0 30px 80px -34px rgba(10, 40, 120, 0.6), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
-}
-.news-card::before {
-  content: ""; position: absolute; z-index: -1; inset-inline-end: -14%; top: 50%; translate: 0 -50%;
-  width: min(640px, 95%); aspect-ratio: 1; opacity: 0.14;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='0.2'%3E%3Ccircle cx='12' cy='12' r='11'/%3E%3Cpath d='M1 12h22M12 1c3 3 4.6 6.8 4.6 11S15 20 12 23C9 20 7.4 16.2 7.4 12S9 4 12 1zM2.6 6.5h18.8M2.6 17.5h18.8'/%3E%3C/svg%3E") center / contain no-repeat;
-}
-.news-badge {
-  display: inline-flex; align-items: center; gap: 8px; padding: 7px 16px 7px 12px; border-radius: 999px;
-  background: rgba(255, 255, 255, 0.12); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2);
-  font-size: 15px; font-weight: 600; letter-spacing: 0.01em;
-}
-.news-badge .ic { color: #ffd60a; }
-.news h2 {
-  margin: 22px auto 0; max-width: 16ch;
-  font-size: clamp(38px, 6.8vw, 80px); line-height: 1.03; letter-spacing: -0.035em; font-weight: 800;
-}
-.hl {
-  background: linear-gradient(90deg, #64d2ff, #8e8cff 45%, #ff8ad8); color: transparent;
-  -webkit-background-clip: text; background-clip: text;
-  -webkit-box-decoration-break: clone; box-decoration-break: clone;
-}
-.news-lead {
-  margin: 24px auto 0; max-width: 660px; font-size: clamp(18px, 2.2vw, 23px); line-height: 1.5;
-  color: rgba(255, 255, 255, 0.8); text-wrap: pretty;
-}
-.news-lead strong { color: #ffffff; font-weight: 700; }
-.news .ctas { margin-block-start: 34px; }
-.btn-light { background: #ffffff; color: #0b1f4d; }
-.btn-glass { background: rgba(255, 255, 255, 0.14); color: #ffffff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.24); }
-.news-card :focus-visible { outline-color: #ffffff; }
-
-/* The browser: its points, the live screen on a computer and on iPhone (a stage like the hero's), the phone upright
-   and on its side, and how to add it */
-.browser .eyebrow {
-  display: inline-flex; margin-block-end: 14px; padding: 5px 12px; border-radius: 999px;
-  background: var(--accent-tint); font-size: 14px;
-}
-.br-points { margin-block-start: 8px; grid-template-columns: minmax(0, 1fr); }
-@media (width >= 700px) {
-  .br-points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .br-points > :last-child { grid-column: 1 / -1; }
-}
-@media (width >= 1024px) {
-  /* two wide cards, then three */
-  .br-points { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .br-points > *, .br-points > :last-child { grid-column: span 2; }
-  .br-points > :nth-child(-n + 2) { grid-column: span 3; }
-}
-/* The phone upright and on its side, side by side on a shelf: their bottoms and captions level */
-.br-duo {
-  display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; align-items: end;
-  gap: 40px; margin-block-start: clamp(48px, 7vw, 80px);
-}
-.br-fig { display: flex; flex-direction: column; align-items: center; gap: 18px; width: min(270px, 68vw); margin: 0; }
-.br-fig.br-land { width: 100%; max-width: 720px; }
-.br-fig picture { width: 100%; }
-.br-fig figcaption { font-size: 15px; color: var(--label-2); text-align: center; text-wrap: balance; }
-.device {
-  display: block; width: 100%; border: 5px solid #000000; border-radius: 12% / 5.6%;
-  box-shadow: 0 20px 40px -16px rgba(0, 20, 60, 0.42), 0 44px 64px -36px rgba(0, 20, 60, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.12);
-}
-.br-land .device { border-radius: 5.6% / 12%; }
-@media (width >= 760px) {
-  /* two rows shared by both (subgrid): the phones stand on one line, their captions start on the next */
-  .br-duo { grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto auto; gap: 18px clamp(32px, 5vw, 64px); }
-  .br-fig { display: grid; grid-row: span 2; grid-template-rows: subgrid; justify-items: center; align-items: end; }
-  .br-fig figcaption { align-self: start; }
-}
-.br-get {
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px;
-  margin-block-start: clamp(48px, 7vw, 80px);
-}
-.br-get > div { flex: 1 1 440px; min-width: 0; }
-.br-get h3 { font-size: 21px; }
-.card.br-get .btn { margin-block-start: 0; }
-
 /* App Store gallery: the cards in a row that scrolls sideways and snaps, starting at the text column's edge; about
    1.3 cards in view on a phone, 4 to 5 on a desktop. The row runs from window edge to window edge, but its scrollbar
    and its focus ring keep to the text column: --edge is the column's distance from the window's edge, in cqi of
@@ -478,8 +389,21 @@ img.tile { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
 
 /* Cards and grids */
 .grid { display: grid; gap: 16px; margin: 40px 0 0; padding: 0; list-style: none; }
-.features { grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
-.mods { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+/* One column on a phone, two on a tablet, three on a desktop. Nine features: on two columns the last one takes the
+   whole row. The catalog's last card (Write your own) takes what its row has left (build.py works it out). */
+.features, .mods { grid-template-columns: minmax(0, 1fr); }
+@media (width >= 700px) {
+  .features, .mods { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .features > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .mods > .span2-2 { grid-column: span 2; }
+}
+@media (width >= 1024px) {
+  .features, .mods { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .features > :last-child:nth-child(odd) { grid-column: auto; }
+  .mods > .span2-2 { grid-column: auto; }
+  .mods > .span3-2 { grid-column: span 2; }
+  .mods > .span3-3 { grid-column: 1 / -1; }
+}
 .stack { grid-template-columns: minmax(0, 1fr); margin-block-start: 0; }
 .card {
   position: relative; padding: 28px; border-radius: var(--radius);
@@ -490,7 +414,7 @@ img.tile { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
 .card p { margin-block-start: 8px; color: var(--label-2); }
 .card .btn { margin-block-start: 20px; }
 .mod { display: flex; flex-direction: column; }
-.card > .mod-icon { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 13px; margin-block-end: 18px; color: #ffffff; }
+.card > .mod-icon, .mf-text > .mod-icon { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 13px; margin-block-end: 18px; color: #ffffff; }
 img.mod-icon { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
 .mod-icon .ic { width: 30px; height: 30px; }
 .mod h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
@@ -505,6 +429,53 @@ img.mod-icon { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1); }
 .pill {
   display: inline-block; padding: 3px 10px; border-radius: 999px; vertical-align: middle;
   background: var(--accent-tint); color: var(--accent-text); font-size: 13px; font-weight: 600; letter-spacing: 0;
+}
+.pill-new { background: var(--accent-fill); color: #ffffff; }
+
+/* The featured module (the browser): a card of the catalog like the others, its icon, name and line, then its points,
+   what it needs and a way to its screen in the web demo; beside them (under them on a phone) that screen on an iPhone,
+   which rises from the card's lower edge. Two columns wide, and two rows high on a desktop. */
+.mod-feature {
+  display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 32px; padding-block-end: 0;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 9%, var(--surface-1)), var(--surface-1) 55%);
+}
+.mf-text { display: flex; flex-direction: column; min-width: 0; padding-block-end: 26px; }
+.card .mf-hook { margin-block-start: 10px; color: var(--label); font-size: 19px; font-weight: 600; line-height: 1.4; text-wrap: pretty; }
+.mf-points { display: grid; gap: 12px; margin: 18px 0 0; padding: 0; list-style: none; }
+.mf-points li { display: flex; gap: 12px; align-items: flex-start; color: var(--label-2); font-size: 16px; line-height: 1.45; }
+.mf-points strong { color: var(--label); }
+.mf-points .ic { width: 20px; height: 20px; margin-block-start: 1px; color: var(--accent); }
+.card .mf-needs {
+  margin-block-start: 20px; padding: 12px 14px; border-radius: 12px;
+  background: var(--fill); font-size: 14px; line-height: 1.5; text-wrap: pretty;
+}
+.mf-needs strong { color: var(--label); }
+.mf-needs code { background: none; padding: 0; color: var(--label); overflow-wrap: anywhere; }
+.card .mf-foot {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px;
+  margin-block-start: auto; padding-block-start: 18px;
+}
+.mf-foot .src { margin-block-start: 0; padding-block-start: 0; }
+/* the way to its screen in the web demo: a small tinted button, above the card's own link (which covers the card) */
+.card .mf-demo { position: relative; z-index: 1; min-height: 40px; margin-block-start: 0; padding: 8px 18px; font-size: 15px; }
+/* On a phone the iPhone stands under the points and rises from the card's lower edge; from two columns on it stands
+   whole beside them */
+.mf-shot { justify-self: center; width: min(236px, 74%); height: 300px; overflow: hidden; }
+.mf-shot img {
+  display: block; width: 100%; border: 5px solid #000000; border-block-end: 0; border-radius: 34px 34px 0 0;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+@media (width >= 700px) {
+  .mod-feature { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) 236px; padding-block-end: 28px; }
+  .mf-text { padding-block-end: 0; }
+  .mf-shot { align-self: center; width: 100%; height: auto; overflow: visible; }
+  .mf-shot img {
+    border-block-end: 5px solid #000000; border-radius: 12% / 5.6%;
+    box-shadow: 0 20px 40px -16px rgba(0, 20, 60, 0.42), 0 44px 64px -36px rgba(0, 20, 60, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.12);
+  }
+}
+@media (width >= 1024px) {
+  .mod-feature { grid-column: span 2; grid-row: span 2; }
 }
 
 /* Run your own, try it */
