@@ -47,14 +47,15 @@ holds all eleven in order, and the captions file the eleven captions. Run it aga
 .venv/bin/python tools/gallery.py --images '<shots>/final-{lang}' --captions '<shots>/captions-{lang}.json'
 ```
 
-The catalog of services (Services you can add) features one module, `"feature": true` in `config.json`: the Browser.
-Its card takes two columns, and two rows on a desktop: its line, five points (`modules.feature.points`), what it
-needs (`modules.feature.needs`), a button to its screen in the web demo and that screen on an iPhone, in the page's
-language, light or dark as the visitor's scheme, when the assistant hands the browser over for a captcha. The
-picture is a screenshot of the hub web app's mock build (family-hub `web`: `npm run build:mock`, then
-`/live/browser/l-0123456789abcdef?mock=live&live=handoff`, the app's language and theme in `localStorage` `fh.lang`
-and `fh.theme`) in a headless browser at 390 × 844 and twice the CSS size: it shows the mock's own shop
-(shop.example.net) and never a real site. `tools/browser_shots.py` turns it into WebP:
+The catalog of services (Services you can add, right after How it works) features one module, `"feature": true` in
+`config.json`: the Browser, with `id="browser"`, which the hero's first line links to (`hero.new`). Its card takes the
+whole row: its name and line, its six points (`modules.feature.points`), the live screen on an iPhone (a link to it
+in the web demo), what it needs (`modules.feature.needs`) and a button to the demo; on a phone the iPhone comes right
+after the line and the button last. The picture is the hub web app's own live viewer from its mock build (family-hub
+`web`: `npm run build:mock`, then `/live/browser/l-0123456789abcdef?mock=live&live=handoff`, the app's language and
+theme in `localStorage` `fh.lang` and `fh.theme`) in a headless browser at 390 × 844 and twice the CSS size, with the
+mock's frame swapped in the browser for the mock shop's cart under a captcha (shop.example.net, never a real site) and
+the title unclipped from its start in Arabic. `tools/browser_shots.py` turns those screenshots into WebP:
 
 ```sh
 .venv/bin/python tools/browser_shots.py --raw '<shots>'     # <shots>/<lang>/phone-handoff-<light|dark>.png
@@ -64,7 +65,7 @@ and `fh.theme`) in a headless browser at 390 × 844 and twice the CSS size: it s
 
 | Path | Page |
 |---|---|
-| `/` and `/<lang>/` | the landing page: hero, screenshots, how it works, features, services (the Browser featured), run your own, try it, FAQ |
+| `/` and `/<lang>/` | the landing page: hero, screenshots, how it works, services (the Browser featured), features, run your own, try it, FAQ |
 | `/support/` and `/<lang>/support/` | support: GitHub issues, private security reports, the hub's administrator, a short FAQ |
 | `/privacy/` | the privacy policy of the app, English only |
 | `/demo/` | the hub's web demo, built in the family-hub repo and copied in by `publish.sh`; the pages link to it with its data set, `?mock=demo` (a family's hub) or `?mock=live` (the Browser tab and its screen), which the demo keeps for the browser tab until another one is asked for |

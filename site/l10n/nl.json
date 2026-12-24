@@ -3,7 +3,7 @@
   "langShort": "Nederlands",
   "meta": {
     "title": "Family Hub: de eigen hub van je gezin voor AI-assistenten",
-    "description": "Family Hub koppelt de diensten van je gezin aan ChatGPT en Claude, met inloggen via passkeys en de gegevens op je server. Open source, met iPhone-app.",
+    "description": "Family Hub koppelt de diensten van je gezin aan ChatGPT en Claude, zelfs een echte browser waarin je assistent zelf klikt. Passkeys, je eigen server.",
     "imageAlt": "Het icoon en de naam van Family Hub boven een nachtelijk landschap: huisjes op groene heuvels, verbonden door een kronkelende weg.",
     "supportTitle": "Support · Family Hub",
     "supportDescription": "Hulp bij Family Hub en de app Family Hub AI: vragen, bugmeldingen en beveiligingsmeldingen."
@@ -39,13 +39,14 @@
     "appLine": "**Family Hub AI** voor iPhone en Apple Watch maakt verbinding met de hub van je gezin. De demo werkt ook zonder.",
     "stageLabel": "Family Hub op het web en op iPhone",
     "webAlt": "De web-app: een tabblad Herinneringen met rijen voor vandaag, binnenkort en later, elk met een tijd en de mensen voor wie het is.",
-    "appAlt": "De iPhone-app: hetzelfde tabblad Herinneringen met een belherinnering voor Bella om 21:15."
+    "appAlt": "De iPhone-app: hetzelfde tabblad Herinneringen met een belherinnering voor Bella om 21:15.",
+    "new": "Nieuw: je assistent heeft een echte browser →"
   },
   "screens": {
     "label": "Schermafbeeldingen",
     "cards": [
       "Regel je gezin met stem of tekst",
-      "Captcha? Hij roept je erbij.",
+      "Captcha? Jouw beurt.",
       "Zeg het. Je iPhone gaat over.",
       "Vraag alles over je gezin",
       "Schoolnieuws in één blik",
@@ -68,7 +69,7 @@
     "claude": "Claude",
     "browser": "Web-app",
     "browserSub": "in elke browser",
-    "link1": "één connector per dienst",
+    "link1": "een connector per dienst, of één voor alles",
     "hub": "Je hub",
     "hubSub": "op je server",
     "hubPoints": [
@@ -99,6 +100,14 @@
     "title": "Gemaakt voor gezinnen",
     "items": [
       [
+        "Eén connector per dienst, of één voor alles",
+        "Elke dienst krijgt een eigen adres voor ChatGPT of Claude. Staat je abonnement maar één connector toe? Vink je diensten aan in **Alles in één** en koppel alleen die. Je keurt elke koppeling goed en kunt die altijd intrekken."
+      ],
+      [
+        "Logins en berichten: eerst jouw ja",
+        "Een login via de Kluis gebeurt pas na jouw Face ID op je iPhone, en de telefoon ondertekent je antwoord met een sleutel die hem nooit verlaat. Een Telegram-bericht gaat pas weg na jouw ja in de chat, precies zoals je het zag."
+      ],
+      [
         "Passkeys, geen wachtwoorden",
         "Iedereen logt in met een passkey: Face ID, Touch ID of een beveiligingssleutel. Er is geen wachtwoord om te stelen of te vergeten, en bij risicovolle acties wordt opnieuw om de passkey gevraagd."
       ],
@@ -107,28 +116,8 @@
         "Eén hub kan meerdere gezinnen bedienen. Elk gezin ziet alleen de eigen mensen en gegevens, en de beheerder van de hub heeft geen scherm of API waarmee die van een ander gezin te zien zijn."
       ],
       [
-        "Eén connector per dienst, of één voor alles",
-        "Elke dienst krijgt een eigen adres voor ChatGPT of Claude. Staat je abonnement maar één connector toe? Vink je diensten aan in **Alles in één** en koppel alleen die. Je keurt elke koppeling goed en kunt die altijd intrekken."
-      ],
-      [
-        "Niets belangrijks zonder jouw ja",
-        "Een bericht sturen, inloggen op een site, bestanden wissen: een dienst vraagt het je eerst op je iPhone, en jij antwoordt met Face ID. De telefoon ondertekent je antwoord met een sleutel die hem nooit verlaat."
-      ],
-      [
         "Een native iPhone-app",
-        "Tabbladen voor diensten, meldingen en herinneringen die op iPhone en Apple Watch overgaan als een telefoontje. Meldingen zijn verzegeld, zodat alleen jouw apparaat ze kan lezen."
-      ],
-      [
-        "Kijk live mee, neem het over met één tik",
-        "Heeft een dienst een scherm, zoals de Browser, kijk dan live mee op je telefoon of computer. Neem de bediening over met één tik, zoom in, draai je telefoon of zet **Donker scherm** aan."
-      ],
-      [
-        "Het eigen internet van je gezin",
-        "Diensten kunnen via WireGuard online gaan over je router thuis, zodat websites je gewone thuisverbinding zien en geen datacenter. Je thuisnetwerk blijft dicht voor een dienst, tenzij jij het opent."
-      ],
-      [
-        "14 talen",
-        "De web-app en de iPhone-app zijn beschikbaar in het Engels, Russisch, Oekraïens, Pools, Duits, Spaans, Frans, Italiaans, Portugees, Nederlands, Turks, Arabisch, vereenvoudigd Chinees en traditioneel Chinees."
+        "Tabbladen voor diensten, meldingen en herinneringen die op iPhone en Apple Watch overgaan als een telefoontje. Meldingen zijn verzegeld, zodat alleen jouw apparaat ze kan lezen. Vanaf versie 1.2.0, nu in beoordeling bij de App Store, ook met het livescherm van de Browser. Beide apps spreken 14 talen."
       ],
       [
         "Open source, zelf gehost",
@@ -145,7 +134,7 @@
     "items": {
       "browser": [
         "Browser",
-        "Je assistent krijgt een echte browser en klikt zelf. Jij kijkt live mee op je telefoon en neemt het over wanneer je wilt."
+        "Zeg „zoek goedkopere fietslampjes en leg ze in het mandje” en kijk op je telefoon mee hoe je assistent zelf door de winkels klikt. De captcha en de betaling laat hij aan jou, en je kunt het altijd overnemen."
       ],
       "reminders": [
         "Herinneringen",
@@ -160,8 +149,8 @@
         "Het saldo van één monobank-kaart voor het gezin, alleen-lezen, omgerekend naar złoty."
       ],
       "vault": [
-        "Vault",
-        "Laat een assistent voor je inloggen op websites, ook in de Browser, zonder ooit het wachtwoord te zien. Je keurt elke login goed op je iPhone met Face ID."
+        "Kluis (Vault)",
+        "Laat een assistent voor je inloggen op websites (ook in de Browser) zonder ooit het wachtwoord te zien. Je keurt elke login goed op je iPhone met Face ID."
       ],
       "hello": [
         "Hello",
@@ -170,15 +159,16 @@
     },
     "feature": {
       "points": [
-        "**Zoekt, vergelijkt, boekt, bestelt.** Klikt voor je door websites en formulieren.",
-        "**Ziet je wachtwoorden nooit. Echt nooit.** Logt in via Vault, na jouw Face ID.",
-        "**Captcha, code of betaling? Hij roept je.** Zijn scherm opent op je telefoon: doe jouw deel, tik op **Klaar** en hij gaat verder.",
-        "**Websites zien je thuisinternet, geen server.** Hij kan online via je eigen router.",
+        "**Zoekt, vergelijkt, vult het mandje en de boeking.** Klikt door websites en formulieren tot aan de betaalknop. Die druk jij in.",
+        "**Ziet je wachtwoorden nooit. Echt nooit.** Logt in via de Kluis, na jouw Face ID op je iPhone.",
+        "**Kaartnummers, CVC’s en eenmalige codes blijven voor hem verborgen,** zelfs op screenshots.",
+        "**Captcha, code of betaling? Jouw beurt.** Zijn scherm opent op je telefoon of computer: doe jouw deel, tik op **Klaar** en hij gaat verder.",
+        "**Als je wilt, zien websites je thuisinternet, geen server.** Hij gaat online via je WireGuard-router, en valt de verbinding met thuis weg, dan wacht hij in plaats van via de server online te gaan.",
         "**Een profiel voor iedereen.** Je logins en cookies blijven van jou."
       ],
-      "needs": "**Beheer** → **Installeer een module** → `github.com/devXpro/browser`. Vereist hub 1.18.0 of nieuwer en zo’n 4 GB vrij RAM; logins vereisen Vault 1.3.0 of nieuwer.",
-      "demo": "Bekijk zijn scherm in de demo",
-      "shotAlt": "Het scherm van de browser op een iPhone: je assistent vraagt je in te grijpen bij een captcha in een voorbeeldwinkel, met een knop Klaar."
+      "needs": "**Beheer** → **Installeer een module** → `github.com/devXpro/browser`. Vereist hub 1.18.0 of nieuwer, zo’n 4 GB vrij RAM bovenop de hub (twee browsers tegelijk) en zo’n 10 GB schijfruimte. Logins: Kluis 1.3.0 of nieuwer en een iPhone met Family Hub AI. Thuisinternet: een router met een WireGuard-server die vanaf internet bereikbaar is. Het livescherm opent in de web-app van de hub, en op de iPhone vanaf Family Hub AI 1.2.0, nu in beoordeling bij de App Store.",
+      "demo": "Open het livescherm in de demo",
+      "shotAlt": "Het scherm van de browser op een iPhone: je assistent vraagt je in te grijpen bij een captcha in het mandje van een voorbeeldwinkel, met een knop Klaar."
     },
     "ownTitle": "Schrijf je eigen module",
     "ownText": "Een module is een MCP-server in een container met een klein manifest. De hub regelt inloggen, toestemming en de sandbox; jouw module doet het werk.",
@@ -220,7 +210,7 @@
       ],
       [
         "Ziet de assistent mijn wachtwoorden? Kan hij zelf betalen?",
-        "Nee en nee. In de Browser logt hij in via Vault: je keurt de login goed met Face ID, en het wachtwoord gaat het formulier van de site in zonder ooit de assistent, zijn antwoorden of de logs te bereiken. Captcha’s en betalingen blijven altijd van jou: de assistent geeft je het scherm, jij doet je deel en tikt op **Klaar**."
+        "Wachtwoorden: nee. In de Browser logt hij in via de Kluis: je keurt de login goed met Face ID, en het wachtwoord gaat het formulier van de site in zonder ooit de assistent, zijn antwoorden of de logs te bereiken. Zelf betalen: ook niet. Zijn tools verplichten hem elke betaling en elke captcha aan jou over te geven, en kaartnummers, CVC’s en eenmalige codes blijven voor hem verborgen, zelfs op screenshots. Het scherm komt naar je telefoon, je betaalt zelf en tikt op **Klaar**. Tip: bewaar in het profiel van de Browser geen kaart voor kopen met één klik."
       ],
       [
         "Wat ziet de push-relay?",
@@ -228,11 +218,11 @@
       ],
       [
         "Is er een Android-app?",
-        "Nee. De web-app werkt in elke moderne browser, ook op Android, met passkeys, en ChatGPT en Claude koppelen op elk apparaat op dezelfde manier aan je hub. Voor meldingen en belherinneringen heb je de iPhone-app nodig."
+        "Nee. De web-app werkt in elke moderne browser, ook op Android, met passkeys, en ChatGPT en Claude koppelen op elk apparaat op dezelfde manier aan je hub. Voor meldingen, belherinneringen, logins via de Kluis en de „jouw beurt”-oproepen van de Browser heb je de iPhone-app nodig."
       ],
       [
         "Wat kost het?",
-        "Niets: Family Hub is gratis en open source onder de MIT-licentie. Je betaalt alleen voor je server en domein. Of je connectoren kunt toevoegen in ChatGPT of Claude, hangt af van je abonnement daar; staat het er maar één toe, koppel dan **Alles in één** en bereik daarmee elke dienst."
+        "Niets: Family Hub is gratis en open source onder de MIT-licentie. Je betaalt alleen voor je server en domein. Of je connectoren kunt toevoegen in ChatGPT of Claude, hangt af van je abonnement daar; staat het er maar één toe, vink dan je diensten aan in **Alles in één** en voeg de ene connector **Family Hub** toe."
       ],
       [
         "Hoe maak ik een back-up van mijn hub?",

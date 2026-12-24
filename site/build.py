@@ -62,6 +62,8 @@ ICONS = {
     "out": '<path d="M8 16 16 8M9.5 8H16v6.5"/>',
     "chevron": '<path d="M6 9.5l6 6 6-6"/>',
     "pointer": '<path d="M5.5 3.5l4.2 15.2 2.6-6.3 6.3-2.6z"/><path d="M12.3 12.4l5.2 5.2"/>',
+    "eyeoff": '<path d="M4 4l16 16"/><path d="M9.9 5.7A9.6 9.6 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a15 15 0 0 1-2.9 3.6M6.4 7.4C3.9 9.2 2.5 12 2.5 12s3.5 6.5 9.5 6.5c1.6 0 3-.4 4.2-1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
+    "window": '<rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="M3 9h18"/><circle cx="6" cy="6.8" r=".6" fill="currentColor"/><circle cx="8.3" cy="6.8" r=".6" fill="currentColor"/>',
     "eye": '<path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
     "lock": '<rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/>',
     "home": '<path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5v10h12v-10"/><path d="M10 19.5v-5h4v5"/>',
@@ -69,10 +71,10 @@ ICONS = {
 }
 
 # In the order of features.items in the l10n files
-FEATURE_ICONS = [("key", "blue"), ("family", "green"), ("link", "purple"), ("shield", "indigo"), ("bell", "pink"),
-                 ("eye", "orange"), ("home", "teal"), ("globe", "blue"), ("code", "gray")]
+FEATURE_ICONS = [("link", "purple"), ("shield", "indigo"), ("key", "blue"), ("family", "green"), ("bell", "pink"),
+                 ("code", "gray")]
 # The featured module's points (modules.feature.points), in their order
-FEATURE_MOD_ICONS = ["pointer", "lock", "phone", "home", "family"]
+FEATURE_MOD_ICONS = ["pointer", "lock", "eyeoff", "phone", "home", "family"]
 
 CARD = (660, 1434)  # the gallery's cards, as tools/gallery.py makes them; NN-2x.webp twice as large, for 3x screens
 CARD_SIZES = "(min-width: 1024px) 250px, (min-width: 422px) 300px, calc((100vw - 32px) / 1.3)"  # as site.css --card
@@ -87,7 +89,13 @@ OG_IMAGE = ("assets/og-image.jpg", 1200, 630)  # the link preview: the app icon 
 BADGE_H = 50  # the App Store badge's height on the page, in CSS pixels (Apple's minimum is 40)
 
 
+# Words that must not be split at the end of a line: a dash never starts one, and Face ID stays whole
+NO_BREAK = [(" — ", "\u00a0— "), ("Face ID", "Face\u00a0ID"), ("面容 ID", "面容\u00a0ID")]
+
+
 def esc(s: str) -> str:
+    for a, b in NO_BREAK:
+        s = s.replace(a, b)
     return html.escape(s, quote=True)
 
 
@@ -203,7 +211,7 @@ class Site:
         nav = ""
         if sections:
             n = t["nav"]
-            items = "".join(f'<li><a href="#{k}">{esc(n[k])}</a></li>' for k in ["how", "features", "modules", "run",
+            items = "".join(f'<li><a href="#{k}">{esc(n[k])}</a></li>' for k in ["how", "modules", "features", "run",
                                                                               "try", "faq"])
             nav = f'<nav class="sections" aria-label="{esc(n["label"])}"><ul>{items}</ul></nav>'
         return f"""<a class="skip" href="#main">{esc(t["common"]["skip"])}</a>
@@ -325,6 +333,7 @@ class Site:
         hero = f"""<section class="hero" aria-labelledby="hero-title">
   <div class="wrap">
     <div class="halo"><img class="app-icon" src="{root}assets/icon-256.webp" alt="" width="128" height="128"></div>
+    <p class="hero-new"><a href="#browser">{esc(h["new"])}</a></p>
     <p class="eyebrow">{esc(h["eyebrow"])}</p>
     <h1 id="hero-title">{esc(h["title"])}</h1>
     <p class="lead">{md(h["lead"], links)}</p>
@@ -381,7 +390,7 @@ class Site:
           {node("phone", "blue", w["app"], w["appSub"])}
           {node("bot", "green", w["chatgpt"])}
           {node("sparkles", "orange", w["claude"])}
-          {node("globe", "gray", w["browser"], w["browserSub"])}
+          {node("window", "gray", w["browser"], w["browserSub"])}
         </ul>
       </div>
       <div class="link">{arrow}<span class="link-label">{esc(w["link1"])}</span></div>
@@ -415,9 +424,10 @@ class Site:
   </div>
 </section>"""
 
-        # The catalog. The featured module (the browser, "feature" in config.json) takes two columns, and two rows on a
-        # desktop: its points, what it needs, a way to its screen in the web demo and that screen on an iPhone. The
-        # last card, Write your own, takes what the last row has left, so that no row ends with a gap.
+        # The catalog. The featured module (the browser, "feature" in config.json, id="browser" for the hero's link)
+        # takes the whole row: its line, the live screen on an iPhone
+        # (a link to it in the web demo), its points, what it needs and the demo button. Its name and Source lead to
+        # the code; the other cards are one link each. The last card, Write your own, fills its row.
         mod_cards = []
         for x in self.cfg["modules"]:
             name, line = names[x["id"]]
@@ -425,10 +435,10 @@ class Site:
                     if x.get("icon") else f'<span class="mod-icon tile tile-indigo">{icon("blocks")}</span>')
             soon = (f'<span class="pill">{esc(m["publicSoon"])}</span>' if x.get("publicSoon") else
                     f'<span class="pill pill-new">{esc(m["new"])}</span>' if x.get("new") else "")
-            head = f'{mark}<h3><a class="stretch" href="{esc(x["repo"])}">{esc(name)}</a>{soon}</h3>'
-            src = f'<span class="src" aria-hidden="true">{esc(m["source"])} {icon("out")}</span>'
             if not x.get("feature"):
-                mod_cards.append(f'<li class="card mod">{head}<p>{md(line, links)}</p>{src}</li>')
+                mod_cards.append(
+                    f'<li class="card mod">{mark}<h3><a class="stretch" href="{esc(x["repo"])}">{esc(name)}</a>{soon}</h3>'
+                    f'<p>{md(line, links)}</p><span class="src" aria-hidden="true">{esc(m["source"])} {icon("out")}</span></li>')
                 continue
             fm = m["feature"]
             points = "".join(f"<li>{icon(ic)}<span>{md(p, links)}</span></li>"
@@ -436,17 +446,19 @@ class Site:
             phone = shot(root, "handoff", f'alt="{esc(fm["shotAlt"])}" width="{BROWSER_PHONE[0]}" '
                          f'height="{BROWSER_PHONE[1]}" loading="lazy"', folder=f"browser/{code}")
             mod_cards.append(
-                f'<li class="card mod mod-feature"><div class="mf-text">{head}<p class="mf-hook">{md(line, links)}</p>'
+                f'<li id="browser" class="card mod mod-feature"><div class="mf-head">{mark}'
+                f'<h3><a href="{esc(x["repo"])}">{esc(name)}</a>{soon}</h3><p class="mf-hook">{md(line, links)}</p></div>'
+                f'<a class="mf-shot" href="{links["demoBrowser"]}">{phone}</a>'
                 f'<ul class="mf-points">{points}</ul><p class="mf-needs">{md(fm["needs"], links)}</p>'
-                f'<p class="mf-foot"><a class="btn btn-tinted mf-demo" href="{links["demoBrowser"]}">{esc(fm["demo"])}</a>'
-                f'{src}</p></div><div class="mf-shot">{phone}</div></li>'
+                f'<p class="mf-foot"><a class="btn btn-filled mf-demo" href="{links["demoBrowser"]}">{esc(fm["demo"])}</a>'
+                f'<a class="src" href="{esc(x["repo"])}">{esc(m["source"])} {icon("out")}</a></p></li>'
             )
-        cells = len(self.cfg["modules"]) + 1  # the cards, Write your own among them
-        feature = any(x.get("feature") for x in self.cfg["modules"])
-        own2 = 2 if (cells + feature) % 2 else 1  # two columns: the featured card spans both
-        own3 = {0: 1, 1: 3, 2: 2}[(cells + 3 * feature) % 3]  # three: it spans two of two rows
+        # Write your own fills its row, in two columns and in three (the featured card takes a row of its own)
+        feat = sum(1 for x in self.cfg["modules"] if x.get("feature"))
+        others = len(self.cfg["modules"]) - feat
+        spans = [f"own{cols}-{cols - ((cols * feat + others) % cols)}" for cols in (2, 3)]
         mod_cards.append(
-            f'<li class="card mod own span2-{own2} span3-{own3}"><span class="mod-icon tile tile-gray">{icon("plus")}</span>'
+            f'<li class="card mod own {" ".join(spans)}"><span class="mod-icon tile tile-gray">{icon("plus")}</span>'
             f'<h3><a class="stretch" href="{self.gh["contract"]}">{esc(m["ownTitle"])}</a></h3>'
             f'<p>{md(m["ownText"], links)}</p><span class="src" aria-hidden="true">{esc(m["ownLink"])} {icon("out")}</span></li>'
         )
@@ -516,7 +528,7 @@ class Site:
 </section>"""
 
         faq = self.faq_section("faq", q["title"], q["items"], links)
-        main = f'<main id="main" tabindex="-1">\n{hero}\n{screens}\n{how}\n{features}\n{modules}\n{run}\n{try_it}\n{faq}\n</main>'
+        main = f'<main id="main" tabindex="-1">\n{hero}\n{screens}\n{how}\n{modules}\n{features}\n{run}\n{try_it}\n{faq}\n</main>'
         body = self.header(t, code, root, "landing", True) + "\n" + main + "\n" + self.footer(t, code, root)
         free = {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
         graph = [{

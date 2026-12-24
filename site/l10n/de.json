@@ -3,7 +3,7 @@
   "langShort": "Deutsch",
   "meta": {
     "title": "Family Hub: der eigene Hub deiner Familie für KI-Assistenten",
-    "description": "Family Hub verbindet die Dienste deiner Familie mit ChatGPT und Claude – Anmeldung per Passkey, Daten auf deinem Server. Open Source, mit iPhone-App.",
+    "description": "Family Hub verbindet Familiendienste mit ChatGPT und Claude – sogar einen echten Browser, in dem dein Assistent selbst klickt. Passkeys, dein Server.",
     "imageAlt": "Symbol und Name von Family Hub über einer nächtlichen Landschaft: kleine Häuser auf grünen Hügeln, verbunden durch einen gewundenen Weg.",
     "supportTitle": "Support · Family Hub",
     "supportDescription": "Hilfe zu Family Hub und zur App Family Hub AI: Fragen, Fehlermeldungen und Sicherheitsmeldungen."
@@ -39,13 +39,14 @@
     "appLine": "**Family Hub AI** für iPhone und Apple Watch verbindet sich mit dem Hub deiner Familie. Die Demo läuft auch ohne Hub.",
     "stageLabel": "Family Hub im Web und auf dem iPhone",
     "webAlt": "Die Web-App: ein Tab „Erinnerungen“ mit Zeilen für heute, bald und später, jede mit einer Uhrzeit und den Personen, für die sie gilt.",
-    "appAlt": "Die iPhone-App: derselbe Tab „Erinnerungen“ mit einer Anruf-Erinnerung für Bella um 21:15 Uhr."
+    "appAlt": "Die iPhone-App: derselbe Tab „Erinnerungen“ mit einer Anruf-Erinnerung für Bella um 21:15 Uhr.",
+    "new": "Neu: Dein Assistent hat einen echten Browser →"
   },
   "screens": {
     "label": "Screenshots",
     "cards": [
       "Familienalltag? Sprich oder tippe.",
-      "Captcha? Er ruft dich dazu.",
+      "Captcha? Jetzt bist du dran.",
       "Sag’s. Dein iPhone klingelt.",
       "Frag alles über deine Familie",
       "Die Schulwoche auf einen Blick",
@@ -68,7 +69,7 @@
     "claude": "Claude",
     "browser": "Web-App",
     "browserSub": "in jedem Browser",
-    "link1": "ein Connector pro Dienst",
+    "link1": "ein Connector pro Dienst oder einer für alle",
     "hub": "Dein Hub",
     "hubSub": "auf deinem Server",
     "hubPoints": [
@@ -99,6 +100,14 @@
     "title": "Für Familien gemacht",
     "items": [
       [
+        "Ein Connector pro Dienst oder einer für alle",
+        "Jeder Dienst bekommt eine eigene Adresse für ChatGPT oder Claude. Dein Tarif erlaubt nur einen Connector? Hake deine Dienste in **Alles in einem** an und verbinde nur den. Jede Verbindung genehmigst du selbst und kannst sie jederzeit widerrufen."
+      ],
+      [
+        "Anmeldungen und Nachrichten: erst dein Ja",
+        "Eine Anmeldung über den Tresor geschieht erst nach deinem Face ID auf dem iPhone, und das Telefon signiert deine Antwort mit einem Schlüssel, der es nie verlässt. Eine Telegram-Nachricht geht erst nach deinem Ja im Chat raus, genau so, wie du sie gesehen hast."
+      ],
+      [
         "Passkeys statt Passwörter",
         "Alle melden sich mit einem Passkey an: Face ID, Touch ID oder einem Sicherheitsschlüssel. Es gibt kein Passwort, das man stehlen oder vergessen kann, und bei riskanten Aktionen wird der Passkey erneut abgefragt."
       ],
@@ -107,28 +116,8 @@
         "Ein Hub kann mehrere Familien bedienen. Jede sieht nur ihre eigenen Personen und Daten, und der Administrator des Hubs hat weder einen Bildschirm noch eine API, die die einer anderen Familie zeigt."
       ],
       [
-        "Ein Connector pro Dienst oder einer für alle",
-        "Jeder Dienst bekommt eine eigene Adresse für ChatGPT oder Claude. Dein Tarif erlaubt nur einen Connector? Hake deine Dienste in **Alles in einem** an und verbinde nur den. Jede Verbindung genehmigst du selbst und kannst sie jederzeit widerrufen."
-      ],
-      [
-        "Nichts Wichtiges ohne dein Ja",
-        "Eine Nachricht senden, sich auf einer Website anmelden, Dateien löschen: Ein Dienst fragt dich zuerst auf dem iPhone, und du antwortest mit Face ID. Das Telefon signiert deine Antwort mit einem Schlüssel, der es nie verlässt."
-      ],
-      [
         "Eine native iPhone-App",
-        "Dienst-Tabs, Mitteilungen und Erinnerungen, die auf dem iPhone und der Apple Watch wie ein Anruf klingeln. Mitteilungen sind versiegelt, sodass nur dein Gerät sie lesen kann."
-      ],
-      [
-        "Live zusehen, mit einem Tipp übernehmen",
-        "Hat ein Dienst einen Bildschirm wie der Browser, siehst du ihm live auf Handy oder Computer zu. Übernimm mit einem Tipp, zoome hinein, dreh das Handy quer oder schalte **Dunkler Bildschirm** ein."
-      ],
-      [
-        "Das eigene Internet deiner Familie",
-        "Dienste können per WireGuard über deinen Router zu Hause ins Netz gehen, sodass Websites deinen gewohnten Anschluss sehen und kein Rechenzentrum. Dein Heimnetz bleibt für einen Dienst zu, solange du es nicht öffnest."
-      ],
-      [
-        "14 Sprachen",
-        "Die Web-App und die iPhone-App gibt es auf Englisch, Russisch, Ukrainisch, Polnisch, Deutsch, Spanisch, Französisch, Italienisch, Portugiesisch, Niederländisch, Türkisch, Arabisch, Chinesisch (vereinfacht) und Chinesisch (traditionell)."
+        "Dienst-Tabs, Mitteilungen und Erinnerungen, die auf dem iPhone und der Apple Watch wie ein Anruf klingeln. Mitteilungen sind versiegelt, sodass nur dein Gerät sie lesen kann. Ab Version 1.2.0, gerade in der App-Store-Prüfung, auch mit dem Live-Bildschirm des Browsers. Beide Apps sprechen 14 Sprachen."
       ],
       [
         "Open Source, selbst gehostet",
@@ -145,7 +134,7 @@
     "items": {
       "browser": [
         "Browser",
-        "Dein Assistent bekommt einen echten Browser und klickt selbst. Du schaust live auf dem Handy zu und übernimmst, wann immer du willst."
+        "Sag „such günstigere Fahrradlichter und leg sie in den Warenkorb“ – und schau am Handy zu, wie dein Assistent sich selbst durch die Shops klickt. Captcha und Bezahlen überlässt er dir, und übernehmen kannst du jederzeit."
       ],
       "reminders": [
         "Erinnerungen",
@@ -160,8 +149,8 @@
         "Der Kontostand einer monobank-Karte für die Familie, nur lesend, in Złoty umgerechnet."
       ],
       "vault": [
-        "Vault",
-        "Lässt einen Assistenten sich für dich auf Websites anmelden, auch im Browser, ohne je das Passwort zu sehen. Jede Anmeldung genehmigst du auf deinem iPhone mit Face ID."
+        "Tresor (Vault)",
+        "Lässt einen Assistenten sich für dich auf Websites anmelden (auch im Browser), ohne je das Passwort zu sehen. Jede Anmeldung genehmigst du auf deinem iPhone mit Face ID."
       ],
       "hello": [
         "Hello",
@@ -170,15 +159,16 @@
     },
     "feature": {
       "points": [
-        "**Sucht, vergleicht, bucht, bestellt.** Er klickt sich für dich durch Websites und Formulare.",
-        "**Sieht deine Passwörter nie. Wirklich nie.** Er meldet sich über Vault an, nach deinem Face ID.",
-        "**Captcha, Code oder Zahlung? Er ruft dich.** Sein Bildschirm öffnet sich auf deinem Handy: Erledige deinen Teil, tippe auf **Fertig**, und er macht weiter.",
-        "**Websites sehen dein Internet zu Hause, keinen Server.** Er kann über deinen eigenen Router ins Netz.",
+        "**Sucht, vergleicht, füllt Warenkorb und Buchung.** Er klickt sich durch Websites und Formulare bis zum Bezahlknopf. Den drückst du.",
+        "**Sieht deine Passwörter nie. Wirklich nie.** Er meldet sich über den Tresor an, erst wenn du per Face ID zustimmst.",
+        "**Kartennummern, CVV und Einmalcodes bleiben vor ihm verborgen** – sogar auf Screenshots.",
+        "**Captcha, Code oder Zahlung? Jetzt bist du dran.** Sein Bildschirm öffnet sich auf Handy oder Computer: Erledige deinen Teil, tippe auf **Fertig**, und er macht weiter.",
+        "**Wenn du willst, sehen Websites dein Internet zu Hause, keinen Server.** Er geht über deinen WireGuard-Router ins Netz, und reißt die Verbindung nach Hause ab, wartet er, statt vom Server aus ins Netz zu gehen.",
         "**Ein Profil für jeden.** Deine Anmeldungen und Cookies bleiben deine."
       ],
-      "needs": "**Verwaltung** → **Modul installieren** → `github.com/devXpro/browser`. Braucht Hub 1.18.0 oder neuer und rund 4 GB freien Arbeitsspeicher; Anmeldungen brauchen Vault 1.3.0 oder neuer.",
-      "demo": "Seinen Bildschirm in der Demo ansehen",
-      "shotAlt": "Der Bildschirm des Browsers auf einem iPhone: Dein Assistent bittet dich, bei einem Captcha in einem Beispielshop zu übernehmen, mit einer Schaltfläche „Fertig“."
+      "needs": "**Verwaltung** → **Modul installieren** → `github.com/devXpro/browser`. Braucht Hub 1.18.0 oder neuer, rund 4 GB freien Arbeitsspeicher zusätzlich zum Hub (zwei Browser gleichzeitig) und rund 10 GB Speicherplatz. Anmeldungen: Tresor 1.3.0 oder neuer und ein iPhone mit Family Hub AI. Internet von zu Hause: ein Router mit WireGuard-Server, aus dem Internet erreichbar. Der Live-Bildschirm öffnet sich in der Web-App des Hubs, auf dem iPhone ab Family Hub AI 1.2.0, gerade in der App-Store-Prüfung.",
+      "demo": "Live-Bildschirm in der Demo öffnen",
+      "shotAlt": "Der Bildschirm des Browsers auf einem iPhone: Dein Assistent bittet dich, bei einem Captcha im Warenkorb eines Beispielshops zu übernehmen, mit einer Schaltfläche „Fertig“."
     },
     "ownTitle": "Schreib dein eigenes",
     "ownText": "Ein Modul ist ein MCP-Server in einem Container mit einem kleinen Manifest. Der Hub kümmert sich um Anmeldung, Zustimmung und Sandbox; dein Modul erledigt die Arbeit.",
@@ -220,7 +210,7 @@
       ],
       [
         "Sieht der Assistent meine Passwörter? Kann er allein bezahlen?",
-        "Beides nein. Im Browser meldet er sich über Vault an: Du bestätigst die Anmeldung mit Face ID, und das Passwort landet im Formular der Website, ohne je den Assistenten, seine Antworten oder die Logs zu erreichen. Captchas und Zahlungen bleiben immer bei dir: Der Assistent übergibt dir den Bildschirm, du erledigst deinen Teil und tippst auf **Fertig**."
+        "Passwörter: nein. Im Browser meldet er sich über den Tresor an: Du bestätigst die Anmeldung mit Face ID, und das Passwort landet im Formular der Website, ohne je den Assistenten, seine Antworten oder die Logs zu erreichen. Allein bezahlen: ebenfalls nein. Seine Werkzeuge verlangen, dass er dir jede Zahlung und jedes Captcha übergibt, und Kartennummern, CVV und Einmalcodes bleiben vor ihm verborgen, sogar auf Screenshots. Der Bildschirm kommt auf dein Handy, du bezahlst selbst und tippst auf **Fertig**. Tipp: Speichere im Profil des Browsers keine Karte für den Kauf mit einem Klick."
       ],
       [
         "Was sieht das Push-Relay?",
@@ -228,11 +218,11 @@
       ],
       [
         "Gibt es eine Android-App?",
-        "Nein. Die Web-App läuft in jedem modernen Browser, auch auf Android, mit Passkeys, und ChatGPT und Claude verbinden sich von jedem Gerät auf dieselbe Weise mit deinem Hub. Mitteilungen und Anruf-Erinnerungen brauchen die iPhone-App."
+        "Nein. Die Web-App läuft in jedem modernen Browser, auch auf Android, mit Passkeys, und ChatGPT und Claude verbinden sich von jedem Gerät auf dieselbe Weise mit deinem Hub. Mitteilungen, Anruf-Erinnerungen, Anmeldungen über den Tresor und die „Du bist dran“-Rufe des Browsers brauchen die iPhone-App."
       ],
       [
         "Was kostet es?",
-        "Nichts: Family Hub ist kostenlos und Open Source unter der MIT-Lizenz. Du bezahlst nur für deinen Server und deine Domain. Ob du Connectoren in ChatGPT oder Claude hinzufügen kannst, hängt von deinem dortigen Tarif ab; erlaubt er nur einen, verbinde **Alles in einem** und erreiche darüber jeden Dienst."
+        "Nichts: Family Hub ist kostenlos und Open Source unter der MIT-Lizenz. Du bezahlst nur für deinen Server und deine Domain. Ob du Connectoren in ChatGPT oder Claude hinzufügen kannst, hängt von deinem dortigen Tarif ab; erlaubt er nur einen, hake deine Dienste in **Alles in einem** an und füge den einen Connector **Family Hub** hinzu."
       ],
       [
         "Wie sichere ich meinen Hub?",

@@ -3,7 +3,7 @@
   "langShort": "English",
   "meta": {
     "title": "Family Hub: your family's own hub for AI assistants",
-    "description": "Family Hub connects your family's services to ChatGPT and Claude, with passkey sign-in and the data on your own server. Open source, with an iPhone app.",
+    "description": "Family Hub connects your family's services to ChatGPT and Claude, even a real browser your assistant clicks through itself. Passkeys, your own server.",
     "imageAlt": "The Family Hub icon and name over a night landscape: little houses on green hills, joined by a winding road.",
     "supportTitle": "Support · Family Hub",
     "supportDescription": "Get help with Family Hub and the Family Hub AI app: questions, bug reports and security reports."
@@ -39,13 +39,14 @@
     "appLine": "**Family Hub AI** for iPhone and Apple Watch connects to your family's hub. Its demo works without one.",
     "stageLabel": "Family Hub on the web and on iPhone",
     "webAlt": "The web app: a Reminders tab with rows for today, soon and later, each with a time and the people it is for.",
-    "appAlt": "The iPhone app: the same Reminders tab with a call reminder for Bella at 21:15."
+    "appAlt": "The iPhone app: the same Reminders tab with a call reminder for Bella at 21:15.",
+    "new": "New: your assistant gets a real browser →"
   },
   "screens": {
     "label": "Screenshots",
     "cards": [
       "Run family life by voice or text",
-      "Captcha? It calls you in.",
+      "Captcha? Your move.",
       "Say it. Your iPhone rings.",
       "Ask anything about your family",
       "School news at a glance",
@@ -68,7 +69,7 @@
     "claude": "Claude",
     "browser": "Web app",
     "browserSub": "in any browser",
-    "link1": "one connector per service",
+    "link1": "a connector per service, or one for all",
     "hub": "Your hub",
     "hubSub": "on your server",
     "hubPoints": [
@@ -99,6 +100,14 @@
     "title": "Made for families",
     "items": [
       [
+        "One connector each, or one for all",
+        "Every service gets its own address for ChatGPT or Claude. Your plan takes only one connector? Tick your services in **All in one** and connect just that. You approve each connection and can revoke it at any time."
+      ],
+      [
+        "Logins and messages: your yes first",
+        "A login through Vault happens only after your Face ID on your iPhone, and the phone signs your answer with a key that never leaves it. A Telegram message goes out only after your yes in the chat, exactly as you saw it."
+      ],
+      [
         "Passkeys, no passwords",
         "Everyone signs in with a passkey: Face ID, Touch ID or a security key. There is no password to steal or forget, and risky actions ask for the passkey again."
       ],
@@ -107,28 +116,8 @@
         "One hub can serve several families. Each sees only its own people and data, and the hub's administrator has no screen or API that shows another family's."
       ],
       [
-        "One connector each, or one for all",
-        "Every service gets its own address for ChatGPT or Claude. Your plan takes only one connector? Tick your services in **All in one** and connect just that. You approve each connection and can revoke it at any time."
-      ],
-      [
-        "Nothing important without your yes",
-        "Send a message, log in to a site, delete files: a service asks you first, on your iPhone, and you answer with Face ID. The phone signs your answer with a key that never leaves it."
-      ],
-      [
         "A native iPhone app",
-        "Service tabs, notifications, and reminders that ring like a phone call on iPhone and Apple Watch. Notifications are sealed so that only your device can read them."
-      ],
-      [
-        "Watch it work, take over in a tap",
-        "When a service has a screen, like the Browser, watch it live from your phone or computer. Take control with a tap, zoom in, turn your phone sideways or switch on **Dark screen**."
-      ],
-      [
-        "Your family's own internet",
-        "Services can go online through your home router over WireGuard, so websites see your usual home connection, not a data centre. Your home network stays closed to a service unless you open it."
-      ],
-      [
-        "14 languages",
-        "The web app and the iPhone app are available in English, Russian, Ukrainian, Polish, German, Spanish, French, Italian, Portuguese, Dutch, Turkish, Arabic, Chinese (Simplified) and Chinese (Traditional)."
+        "Service tabs, notifications, and reminders that ring like a phone call on iPhone and Apple Watch. Notifications are sealed so that only your device can read them. From version 1.2.0, now in App Store review, it also shows the Browser's live screen. Both apps speak 14 languages."
       ],
       [
         "Open source, self-hosted",
@@ -145,7 +134,7 @@
     "items": {
       "browser": [
         "Browser",
-        "Your assistant gets a real browser and does the clicking itself. You watch live from your phone and take over any time."
+        "Say \"find cheaper bike lights and put them in the cart\", then watch from your phone as your assistant clicks through the shops itself. It leaves the captcha and the payment to you, and you can take over any time."
       ],
       "reminders": [
         "Reminders",
@@ -161,7 +150,7 @@
       ],
       "vault": [
         "Vault",
-        "Lets an assistant log in to websites for you, in the Browser too, without ever seeing the password. You approve every login on your iPhone with Face ID."
+        "Lets an assistant log in to websites for you (in the Browser too) without ever seeing the password. You approve every login on your iPhone with Face ID."
       ],
       "hello": [
         "Hello",
@@ -170,15 +159,16 @@
     },
     "feature": {
       "points": [
-        "**Searches, compares, books, orders.** It clicks through websites and forms for you.",
-        "**Never sees your passwords. Ever.** It signs in through Vault, after your Face ID.",
-        "**Captcha, code or payment? It calls you.** Its screen opens on your phone: do your part, tap **Done**, and it carries on.",
-        "**Sites see your home internet, not a server.** It can go online through your own router.",
+        "**Searches, compares, fills the cart and the booking.** It clicks through sites and forms right up to the Pay button. That one is yours.",
+        "**Never sees your passwords. Ever.** It signs in through Vault, after your Face ID on your iPhone.",
+        "**Card numbers, CVVs and one-time codes are hidden from it,** even in screenshots.",
+        "**Captcha, code or payment? Your move.** Its screen opens on your phone or computer: do your part, tap **Done**, and it carries on.",
+        "**If you like, sites see your home internet, not a server.** It goes online through your WireGuard router, and if the line home drops, it waits rather than going out from the server.",
         "**A profile for each of you.** Your sign-ins and cookies stay yours."
       ],
-      "needs": "**Admin** → **Install a module** → `github.com/devXpro/browser`. Needs hub 1.18.0 or later and about 4 GB of free RAM; logins need Vault 1.3.0 or later.",
-      "demo": "See its screen in the demo",
-      "shotAlt": "The browser's screen on an iPhone: your assistant asks you to step in for a captcha on an example shop, with a Done button."
+      "needs": "**Admin** → **Install a module** → `github.com/devXpro/browser`. Needs hub 1.18.0 or later, about 4 GB of free RAM on top of the hub (two browsers at once) and about 10 GB of disk. Logins: Vault 1.3.0 or later and an iPhone with Family Hub AI. Home internet: a router with a WireGuard server reachable from the internet. The live screen opens in the hub's web app, and on iPhone from Family Hub AI 1.2.0, now in App Store review.",
+      "demo": "Open the live screen in the demo",
+      "shotAlt": "The browser's screen on an iPhone: your assistant asks you to step in for a captcha in an example shop's cart, with a Done button."
     },
     "ownTitle": "Write your own",
     "ownText": "A module is an MCP server in a container with a small manifest. The hub handles sign-in, consent and the sandbox; your module does the work.",
@@ -220,7 +210,7 @@
       ],
       [
         "Does the assistant see my passwords? Can it pay on its own?",
-        "No and no. In the Browser it signs in through Vault: you approve the login with Face ID, and the password goes into the site's form without ever reaching the assistant, its answers or the logs. Captchas and payments are always yours: the assistant hands you the screen, you do your part and tap **Done**."
+        "Passwords: no. In the Browser it signs in through Vault: you approve the login with Face ID, and the password goes into the site's form without ever reaching the assistant, its answers or the logs. Paying on its own: no as well. Its tools make it hand you every payment and every captcha, and card numbers, CVVs and one-time codes are hidden from it, even in screenshots. The screen comes to your phone, you pay yourself and tap **Done**. Tip: don't keep a one-click card in the Browser's profile."
       ],
       [
         "What does the push relay see?",
@@ -228,11 +218,11 @@
       ],
       [
         "Is there an Android app?",
-        "No. The web app works in any modern browser, on Android too, with passkeys, and ChatGPT and Claude connect to your hub the same way from any device. Notifications and reminder calls need the iPhone app."
+        "No. The web app works in any modern browser, on Android too, with passkeys, and ChatGPT and Claude connect to your hub the same way from any device. Notifications, reminder calls, Vault logins and the Browser's \"your move\" alerts need the iPhone app."
       ],
       [
         "What does it cost?",
-        "Nothing: Family Hub is free and open source under the MIT License. You pay only for your server and domain. Whether you can add connectors in ChatGPT or Claude depends on your plan there; if it allows only one, connect **All in one** and reach every service through it."
+        "Nothing: Family Hub is free and open source under the MIT License. You pay only for your server and domain. Whether you can add connectors in ChatGPT or Claude depends on your plan there; if it allows only one, tick your services in **All in one** and add the one connector, **Family Hub**."
       ],
       [
         "How do I back up my hub?",

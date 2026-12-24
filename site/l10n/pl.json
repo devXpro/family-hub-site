@@ -3,7 +3,7 @@
   "langShort": "Polski",
   "meta": {
     "title": "Family Hub: Twój rodzinny hub dla asystentów AI",
-    "description": "Family Hub łączy usługi Twojej rodziny z ChatGPT i Claude, loguje wszystkich kluczem i trzyma dane na Twoim serwerze. Otwarty kod, aplikacja na iPhone’a.",
+    "description": "Family Hub łączy usługi rodziny z ChatGPT i Claude — nawet prawdziwą przeglądarkę, w której asystent sam klika. Logowanie kluczem, dane na Twoim serwerze.",
     "imageAlt": "Ikona i nazwa Family Hub nad nocnym krajobrazem: domki na zielonych wzgórzach połączone krętą drogą.",
     "supportTitle": "Pomoc · Family Hub",
     "supportDescription": "Pomoc w sprawie Family Hub i aplikacji Family Hub AI: pytania, zgłoszenia błędów i problemów z bezpieczeństwem."
@@ -39,13 +39,14 @@
     "appLine": "**Family Hub AI** na iPhone’a i Apple Watch łączy się z hubem Twojej rodziny. Wersja demo działa także bez niego.",
     "stageLabel": "Family Hub w sieci i na iPhonie",
     "webAlt": "Aplikacja webowa: karta Przypomnienia z wierszami na dziś, wkrótce i później, każdy z godziną i osobami, których dotyczy.",
-    "appAlt": "Aplikacja na iPhone’a: ta sama karta Przypomnienia z przypomnieniem z dzwonkiem dla Belli na 21:15."
+    "appAlt": "Aplikacja na iPhone’a: ta sama karta Przypomnienia z przypomnieniem z dzwonkiem dla Belli na 21:15.",
+    "new": "Nowość: asystent ma prawdziwą przeglądarkę →"
   },
   "screens": {
     "label": "Zrzuty ekranu",
     "cards": [
       "Rodzinne sprawy głosem i tekstem",
-      "Captcha? Asystent Cię zawoła",
+      "Captcha? Twój ruch.",
       "Powiedz. Twój iPhone zadzwoni.",
       "Pytaj o wszystko, co dotyczy rodziny",
       "Wieści ze szkoły w pigułce",
@@ -68,7 +69,7 @@
     "claude": "Claude",
     "browser": "Aplikacja webowa",
     "browserSub": "w każdej przeglądarce",
-    "link1": "osobny konektor dla każdej usługi",
+    "link1": "konektor na usługę albo jeden na wszystko",
     "hub": "Twój hub",
     "hubSub": "na Twoim serwerze",
     "hubPoints": [
@@ -99,6 +100,14 @@
     "title": "Stworzony dla rodzin",
     "items": [
       [
+        "Konektor na usługę albo jeden na wszystko",
+        "Każda usługa ma własny adres dla ChatGPT lub Claude. Twój plan pozwala tylko na jeden konektor? Zaznacz usługi w **Wszystko w jednym** i połącz tylko to. Każde połączenie zatwierdzasz i w każdej chwili możesz je cofnąć."
+      ],
+      [
+        "Logowania i wiadomości — najpierw Twoje „tak”",
+        "Logowanie przez Sejf odbywa się dopiero po Twoim Face ID na iPhonie, a telefon podpisuje odpowiedź kluczem, który nigdy go nie opuszcza. Wiadomość w Telegramie wyjdzie dopiero po Twoim „tak” w czacie, dokładnie w tej postaci, którą widać."
+      ],
+      [
         "Klucze zamiast haseł",
         "Każdy loguje się kluczem: Face ID, Touch ID albo kluczem bezpieczeństwa. Nie ma hasła, które można ukraść lub zapomnieć, a przy ryzykownych działaniach klucz jest wymagany ponownie."
       ],
@@ -107,28 +116,8 @@
         "Jeden hub może obsługiwać kilka rodzin. Każda widzi tylko swoich ludzi i swoje dane, a administrator huba nie ma ani ekranu, ani API, które pokazywałyby cudze."
       ],
       [
-        "Konektor na usługę albo jeden na wszystko",
-        "Każda usługa ma własny adres dla ChatGPT lub Claude. Twój plan pozwala tylko na jeden konektor? Zaznacz usługi w **Wszystko w jednym** i połącz tylko to. Każde połączenie zatwierdzasz i w każdej chwili możesz je cofnąć."
-      ],
-      [
-        "Nic ważnego bez Twojego „tak”",
-        "Wysłać wiadomość, zalogować się na stronie, usunąć pliki — usługa najpierw zapyta Cię na iPhonie, a Ty odpowiesz przez Face ID. Telefon podpisuje odpowiedź kluczem, który nigdy go nie opuszcza."
-      ],
-      [
         "Natywna aplikacja na iPhone’a",
-        "Karty usług, powiadomienia i przypomnienia, które dzwonią jak telefon, na iPhonie i Apple Watch. Powiadomienia są zapieczętowane tak, że odczyta je tylko Twoje urządzenie."
-      ],
-      [
-        "Patrz na żywo, przejmij jednym stuknięciem",
-        "Gdy usługa ma ekran, jak Przeglądarka, oglądaj go na żywo w telefonie lub na komputerze. Przejmij sterowanie jednym stuknięciem, przybliżaj, obróć telefon poziomo albo włącz **Ciemny ekran**."
-      ],
-      [
-        "Internet Twojej rodziny",
-        "Usługi mogą wychodzić do sieci przez Twój domowy router po WireGuard, więc strony widzą Twoje zwykłe domowe łącze, a nie centrum danych. Do sieci domowej usługa ma dostęp tylko wtedy, gdy go otworzysz."
-      ],
-      [
-        "14 języków",
-        "Aplikacja webowa i aplikacja na iPhone’a są dostępne w językach: angielskim, rosyjskim, ukraińskim, polskim, niemieckim, hiszpańskim, francuskim, włoskim, portugalskim, niderlandzkim, tureckim, arabskim, chińskim uproszczonym i chińskim tradycyjnym."
+        "Karty usług, powiadomienia i przypomnienia, które dzwonią jak telefon, na iPhonie i Apple Watch. Powiadomienia są zapieczętowane tak, że odczyta je tylko Twoje urządzenie. Od wersji 1.2.0, która jest teraz w recenzji App Store, także ekran Przeglądarki na żywo. Obie aplikacje mówią w 14 językach."
       ],
       [
         "Otwarty kod, własny serwer",
@@ -138,14 +127,14 @@
   },
   "modules": {
     "title": "Usługi, które możesz dodać",
-    "lead": "Usługa to moduł: kontener zbudowany z repozytorium Git. Zainstaluj go na stronie Administracja swojego huba, włącz dla swojej rodziny i połącz ze swoim asystentem — osobno albo razem z innymi w jednym konektorze.",
+    "lead": "Usługa to moduł: kontener zbudowany z repozytorium Git. Zainstaluj go na stronie „Administracja” swojego huba, włącz dla swojej rodziny i połącz ze swoim asystentem — osobno albo razem z innymi w jednym konektorze.",
     "publicSoon": "Wkrótce publicznie",
     "new": "Nowość",
     "source": "Kod źródłowy",
     "items": {
       "browser": [
         "Przeglądarka",
-        "Twój asystent dostaje prawdziwą przeglądarkę i sam klika. Ty oglądasz na żywo w telefonie i w każdej chwili przejmujesz sterowanie."
+        "Powiedz „znajdź tańsze lampki do roweru i włóż do koszyka” i patrz w telefonie, jak asystent sam przeklikuje sklepy. Captchę i płatność zostawi Tobie, a sterowanie przejmiesz w każdej chwili."
       ],
       "reminders": [
         "Przypomnienia",
@@ -160,8 +149,8 @@
         "Saldo jednej karty monobank dla rodziny, tylko do odczytu, przeliczone na złote."
       ],
       "vault": [
-        "Vault",
-        "Pozwala asystentowi logować się za Ciebie na stronach — także w Przeglądarce — bez zobaczenia hasła. Każde logowanie zatwierdzasz na iPhonie przez Face ID."
+        "Sejf (Vault)",
+        "Loguje się za Ciebie na stronach (także w Przeglądarce), nie widząc hasła. Każde logowanie zatwierdzasz na iPhonie przez Face ID."
       ],
       "hello": [
         "Hello",
@@ -170,15 +159,16 @@
     },
     "feature": {
       "points": [
-        "**Szuka, porównuje, rezerwuje, zamawia.** Sam przeklikuje strony i formularze.",
-        "**Nie widzi Twoich haseł. Nigdy.** Loguje się przez Vault — po Twoim Face ID.",
-        "**Captcha, kod albo płatność? Zawoła Cię.** Na telefonie otworzy się ekran przeglądarki: zrób swoje, stuknij **Gotowe** — i asystent działa dalej.",
-        "**Strony widzą Twój domowy internet, a nie serwer.** Przeglądarka może wychodzić do sieci przez Twój router.",
+        "**Szuka, porównuje, kompletuje koszyk i rezerwację.** Sam przeklikuje strony i formularze — aż do przycisku „Zapłać”. Ten należy do Ciebie.",
+        "**Nie widzi Twoich haseł. Nigdy.** Loguje się przez Sejf — po Twoim Face ID na iPhonie.",
+        "**Numery kart, CVV i kody jednorazowe są przed nim ukryte** — nawet na zrzutach ekranu.",
+        "**Captcha, kod albo płatność? Twój ruch.** Ekran przeglądarki otworzy się w telefonie lub na komputerze: zrób swoje, stuknij **Gotowe** — i asystent działa dalej.",
+        "**Jeśli chcesz, strony zobaczą Twój domowy internet, a nie serwer.** Przeglądarka wychodzi do sieci przez Twój router z WireGuard, a gdy połączenie z domem padnie, czeka, zamiast wychodzić z serwera.",
         "**Każdy ma swój profil.** Twoje logowania i ciasteczka zostają Twoje."
       ],
-      "needs": "**Administracja** → **Zainstaluj moduł** → `github.com/devXpro/browser`. Wymaga huba 1.18.0 lub nowszego i ok. 4 GB wolnej pamięci RAM; logowanie — Vault 1.3.0 lub nowszy.",
-      "demo": "Zobacz jej ekran w demo",
-      "shotAlt": "Ekran przeglądarki na iPhonie: asystent prosi Cię o pomoc przy captchy w przykładowym sklepie, z przyciskiem Gotowe."
+      "needs": "**Administracja** → **Zainstaluj moduł** → `github.com/devXpro/browser`. Wymaga huba 1.18.0 lub nowszego, ok. 4 GB wolnej pamięci RAM ponad sam hub (dwie przeglądarki naraz) i ok. 10 GB na dysku. Logowanie: Sejf 1.3.0 lub nowszy i iPhone z Family Hub AI. Domowy internet: router z serwerem WireGuard dostępnym z internetu. Ekran na żywo otwiera się w aplikacji webowej huba, a na iPhonie w Family Hub AI 1.2.0, która jest teraz w recenzji App Store.",
+      "demo": "Otwórz ekran na żywo w demo",
+      "shotAlt": "Ekran przeglądarki na iPhonie: asystent prosi Cię o pomoc przy captchy w koszyku przykładowego sklepu, z przyciskiem Gotowe."
     },
     "ownTitle": "Napisz własny",
     "ownText": "Moduł to serwer MCP w kontenerze z małym manifestem. Hub zajmuje się logowaniem, zgodą i piaskownicą, a Twój moduł wykonuje pracę.",
@@ -220,7 +210,7 @@
       ],
       [
         "Czy asystent widzi moje hasła? Czy może sam zapłacić?",
-        "Nie i nie. W Przeglądarce loguje się przez Vault: zatwierdzasz logowanie przez Face ID, a hasło trafia do formularza strony z pominięciem asystenta, jego odpowiedzi i logów. Captche i płatności są zawsze Twoje: asystent przekazuje Ci ekran, Ty robisz swoje i stukasz **Gotowe**."
+        "Hasła — nie. W Przeglądarce loguje się przez Sejf: zatwierdzasz logowanie przez Face ID, a hasło trafia do formularza strony z pominięciem asystenta, jego odpowiedzi i logów. Sam zapłacić — też nie: jego narzędzia każą mu przekazywać Ci każdą płatność i captchę, a numery kart, CVV i kody jednorazowe są przed nim ukryte, nawet na zrzutach ekranu. Ekran trafia do Twojego telefonu, płacisz sam i stukasz **Gotowe**. Rada: nie trzymaj w profilu Przeglądarki karty do zakupów „jednym kliknięciem”."
       ],
       [
         "Co widzi przekaźnik powiadomień?",
@@ -228,11 +218,11 @@
       ],
       [
         "Czy jest aplikacja na Androida?",
-        "Nie. Aplikacja webowa działa w każdej nowoczesnej przeglądarce, także na Androidzie, z kluczami, a ChatGPT i Claude łączą się z Twoim hubem tak samo z każdego urządzenia. Powiadomienia i przypomnienia z dzwonkiem wymagają aplikacji na iPhone’a."
+        "Nie. Aplikacja webowa działa w każdej nowoczesnej przeglądarce, także na Androidzie, z kluczami, a ChatGPT i Claude łączą się z Twoim hubem tak samo z każdego urządzenia. Powiadomienia, przypomnienia z dzwonkiem, logowania przez Sejf i wezwania Przeglądarki „Twój ruch” wymagają aplikacji na iPhone’a."
       ],
       [
         "Ile to kosztuje?",
-        "Nic: Family Hub jest darmowy i ma otwarty kod na licencji MIT. Płacisz tylko za serwer i domenę. To, czy możesz dodawać konektory w ChatGPT lub Claude, zależy od Twojego planu w tych usługach; jeśli pozwala tylko na jeden, połącz **Wszystko w jednym** i korzystaj przez niego ze wszystkich usług."
+        "Nic: Family Hub jest darmowy i ma otwarty kod na licencji MIT. Płacisz tylko za serwer i domenę. To, czy możesz dodawać konektory w ChatGPT lub Claude, zależy od Twojego planu w tych usługach; jeśli pozwala tylko na jeden, zaznacz usługi w **Wszystko w jednym** i dodaj jeden konektor, **Family Hub**."
       ],
       [
         "Jak zrobić kopię zapasową huba?",

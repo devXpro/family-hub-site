@@ -3,7 +3,7 @@
   "langShort": "Türkçe",
   "meta": {
     "title": "Family Hub: yapay zekâ asistanları için ailenizin hub’ı",
-    "description": "Family Hub, ailenizin hizmetlerini ChatGPT ve Claude’a bağlar; giriş geçiş anahtarıyla, veriler kendi sunucunuzda. Açık kaynak, iPhone uygulamalı.",
+    "description": "Family Hub, ailenizin hizmetlerini ChatGPT ve Claude’a bağlar; asistanın kendisinin tıkladığı gerçek bir tarayıcı bile. Geçiş anahtarı, kendi sunucunuz.",
     "imageAlt": "Bir gece manzarasının üzerinde Family Hub simgesi ve adı: yeşil tepelerde, kıvrımlı bir yolla birbirine bağlanan küçük evler.",
     "supportTitle": "Destek · Family Hub",
     "supportDescription": "Family Hub ve Family Hub AI uygulaması için yardım: sorular, hata bildirimleri ve güvenlik bildirimleri."
@@ -39,13 +39,14 @@
     "appLine": "iPhone ve Apple Watch için **Family Hub AI**, ailenizin hub’ına bağlanır. Demosu hub olmadan da çalışır.",
     "stageLabel": "Family Hub web’de ve iPhone’da",
     "webAlt": "Web uygulaması: bugün, yakında ve daha sonra için satırlar içeren bir Hatırlatıcılar sekmesi; her satırda saat ve hatırlatıcının ilgili olduğu kişiler var.",
-    "appAlt": "iPhone uygulaması: aynı Hatırlatıcılar sekmesi; Bella için saat 21:15’te bir arama hatırlatıcısı."
+    "appAlt": "iPhone uygulaması: aynı Hatırlatıcılar sekmesi; Bella için saat 21:15’te bir arama hatırlatıcısı.",
+    "new": "Yeni: asistanınızın gerçek bir tarayıcısı var →"
   },
   "screens": {
     "label": "Ekran görüntüleri",
     "cards": [
       "Aile işlerini yönetin sesle ya da yazarak",
-      "Captcha mı? Sizi çağırır.",
+      "Captcha mı? Sıra sizde.",
       "Söyleyin. iPhone’unuz çalar.",
       "Aileniz hakkında her şeyi sorun",
       "Okul haberleri tek bakışta",
@@ -68,7 +69,7 @@
     "claude": "Claude",
     "browser": "Web uygulaması",
     "browserSub": "her tarayıcıda",
-    "link1": "her hizmet için ayrı bağlayıcı",
+    "link1": "her hizmete bir bağlayıcı ya da hepsine bir",
     "hub": "Hub’ınız",
     "hubSub": "sunucunuzda",
     "hubPoints": [
@@ -99,6 +100,14 @@
     "title": "Aileler için yapıldı",
     "items": [
       [
+        "Her hizmete bir bağlayıcı ya da hepsine bir",
+        "Her hizmetin ChatGPT veya Claude için kendi adresi vardır. Planınız yalnızca bir bağlayıcıya mı izin veriyor? Hizmetlerinizi **Hepsi bir arada** içinde işaretleyin ve yalnızca onu bağlayın. Her bağlantıyı siz onaylarsınız ve istediğiniz zaman iptal edebilirsiniz."
+      ],
+      [
+        "Oturum açmalar ve mesajlar: önce sizin onayınız",
+        "Kasa ile oturum açma yalnızca iPhone’daki Face ID onayınızdan sonra olur; telefon yanıtınızı onu hiç terk etmeyen bir anahtarla imzalar. Telegram mesajı da ancak sohbette onay verdikten sonra, tam gördüğünüz haliyle gider."
+      ],
+      [
         "Geçiş anahtarları, parola yok",
         "Herkes bir geçiş anahtarıyla oturum açar: Face ID, Touch ID veya bir güvenlik anahtarı. Çalınacak ya da unutulacak bir parola yoktur; riskli işlemler geçiş anahtarını yeniden ister."
       ],
@@ -107,28 +116,8 @@
         "Bir hub birden fazla aileye hizmet verebilir. Her aile yalnızca kendi kişilerini ve verisini görür; hub yöneticisinin başka bir ailenin verisini gösteren ekranı ya da API’si yoktur."
       ],
       [
-        "Her hizmete bir bağlayıcı ya da hepsine bir",
-        "Her hizmetin ChatGPT veya Claude için kendi adresi vardır. Planınız yalnızca bir bağlayıcıya mı izin veriyor? Hizmetlerinizi **Hepsi bir arada** içinde işaretleyin ve yalnızca onu bağlayın. Her bağlantıyı siz onaylarsınız ve istediğiniz zaman iptal edebilirsiniz."
-      ],
-      [
-        "Onayınız olmadan önemli hiçbir şey olmaz",
-        "Mesaj göndermek, bir siteye giriş yapmak, dosya silmek: hizmet önce iPhone’unuzda size sorar, siz de Face ID ile yanıtlarsınız. Telefon yanıtınızı, onu hiç terk etmeyen bir anahtarla imzalar."
-      ],
-      [
         "Yerel bir iPhone uygulaması",
-        "Hizmet sekmeleri, bildirimler ve iPhone ile Apple Watch’ta telefon araması gibi çalan hatırlatıcılar. Bildirimler mühürlenir, böylece yalnızca aygıtınız okuyabilir."
-      ],
-      [
-        "Canlı izleyin, tek dokunuşla devralın",
-        "Bir hizmetin Tarayıcı gibi bir ekranı varsa onu telefonunuzdan ya da bilgisayarınızdan canlı izleyin. Tek dokunuşla kontrolü alın, yakınlaştırın, telefonu yan çevirin ya da **Koyu ekran**’ı açın."
-      ],
-      [
-        "Ailenizin kendi interneti",
-        "Hizmetler WireGuard ile evinizdeki yönlendirici üzerinden internete çıkabilir; böylece siteler bir veri merkezini değil, alışılmış ev bağlantınızı görür. Ev ağınız, siz açmadıkça bir hizmete kapalı kalır."
-      ],
-      [
-        "14 dil",
-        "Web uygulaması ve iPhone uygulaması İngilizce, Rusça, Ukraynaca, Lehçe, Almanca, İspanyolca, Fransızca, İtalyanca, Portekizce, Felemenkçe, Türkçe, Arapça, Basitleştirilmiş Çince ve Geleneksel Çince dillerinde kullanılabilir."
+        "Hizmet sekmeleri, bildirimler ve iPhone ile Apple Watch’ta telefon araması gibi çalan hatırlatıcılar. Bildirimler mühürlenir, böylece yalnızca aygıtınız okuyabilir. Şu an App Store incelemesindeki 1.2.0 sürümünden itibaren Tarayıcı’nın canlı ekranını da gösterir. İki uygulama da 14 dil konuşur."
       ],
       [
         "Açık kaynak, kendi sunucunuzda",
@@ -145,7 +134,7 @@
     "items": {
       "browser": [
         "Tarayıcı",
-        "Asistanınız gerçek bir tarayıcıya kavuşur ve tıklamaları kendisi yapar. Siz telefonunuzdan canlı izler, istediğiniz an kontrolü alırsınız."
+        "“Daha ucuz bisiklet lambası bul ve sepete koy” deyin, sonra asistanınızın mağazaları kendi başına gezişini telefonunuzdan izleyin. Captcha’yı ve ödemeyi size bırakır, kontrolü istediğiniz an alabilirsiniz."
       ],
       "reminders": [
         "Hatırlatıcılar",
@@ -160,8 +149,8 @@
         "Aile için tek bir monobank kartının bakiyesi; salt okunur, złotyye çevrilmiş."
       ],
       "vault": [
-        "Vault",
-        "Bir asistanın, parolayı hiç görmeden sizin yerinize web sitelerinde oturum açmasını sağlar; Tarayıcı’da da. Her oturum açmayı iPhone’unuzda Face ID ile onaylarsınız."
+        "Kasa (Vault)",
+        "Bir asistanın, parolayı hiç görmeden sizin yerinize web sitelerinde oturum açmasını sağlar (Tarayıcı’da da). Her oturum açmayı iPhone’unuzda Face ID ile onaylarsınız."
       ],
       "hello": [
         "Hello",
@@ -170,15 +159,16 @@
     },
     "feature": {
       "points": [
-        "**Arar, karşılaştırır, rezervasyon yapar, sipariş verir.** Siteleri ve formları sizin yerinize tıklar.",
-        "**Parolalarınızı görmez. Asla.** Face ID’nizden sonra Vault ile oturum açar.",
-        "**Captcha, kod ya da ödeme mi? Sizi çağırır.** Ekranı telefonunuzda açılır: kendi kısmınızı yapın, **Bitti**’ye dokunun, o da devam etsin.",
-        "**Siteler bir sunucuyu değil, ev internetinizi görür.** Kendi yönlendiriciniz üzerinden internete çıkabilir.",
+        "**Arar, karşılaştırır, sepeti ve rezervasyonu doldurur.** Siteleri ve formları Öde düğmesine kadar sizin yerinize tıklar. O düğmeye siz basarsınız.",
+        "**Parolalarınızı görmez. Asla.** iPhone’daki Face ID onayınızdan sonra Kasa ile oturum açar.",
+        "**Kart numaraları, CVV’ler ve tek kullanımlık kodlar ondan gizlenir,** ekran görüntülerinde bile.",
+        "**Captcha, kod ya da ödeme mi? Sıra sizde.** Ekranı telefonunuzda ya da bilgisayarınızda açılır: kendi kısmınızı yapın, **Bitti**’ye dokunun, o da devam etsin.",
+        "**İsterseniz siteler bir sunucuyu değil, ev internetinizi görür.** WireGuard yönlendiriciniz üzerinden internete çıkar; evle bağlantı koparsa sunucudan çıkmak yerine bekler.",
         "**Herkese kendi profili.** Oturumlarınız ve çerezleriniz yalnızca sizin."
       ],
-      "needs": "**Yönetim** → **Modül Kur** → `github.com/devXpro/browser`. Hub 1.18.0 veya üstü ve yaklaşık 4 GB boş RAM gerekir; oturum açmalar için Vault 1.3.0 veya üstü.",
-      "demo": "Ekranını demoda görün",
-      "shotAlt": "iPhone’da tarayıcının ekranı: asistanınız örnek bir mağazadaki captcha için devreye girmenizi istiyor, Bitti düğmesiyle."
+      "needs": "**Yönetim** → **Modül Kur** → `github.com/devXpro/browser`. Hub 1.18.0 veya üstü, hub’ın üzerine yaklaşık 4 GB boş RAM (aynı anda iki tarayıcı) ve yaklaşık 10 GB disk gerekir. Oturum açmalar için Kasa 1.3.0 veya üstü ve Family Hub AI yüklü bir iPhone. Ev interneti için internetten erişilebilen bir WireGuard sunuculu yönlendirici. Canlı ekran hub’ın web uygulamasında, iPhone’da ise şu an App Store incelemesindeki Family Hub AI 1.2.0 ile açılır.",
+      "demo": "Canlı ekranı demoda açın",
+      "shotAlt": "iPhone’da tarayıcının ekranı: asistanınız örnek bir mağazanın sepetindeki captcha için devreye girmenizi istiyor, Bitti düğmesiyle."
     },
     "ownTitle": "Kendinizinkini yazın",
     "ownText": "Modül, küçük bir manifest dosyasıyla bir kapsayıcıda çalışan MCP sunucusudur. Hub oturum açmayı, onayı ve korumalı alanı halleder; modülünüz işi yapar.",
@@ -220,7 +210,7 @@
       ],
       [
         "Asistan parolalarımı görür mü? Kendi başına ödeme yapabilir mi?",
-        "İkisi de hayır. Tarayıcı’da Vault ile oturum açar: girişi Face ID ile onaylarsınız, parola da asistana, yanıtlarına ya da günlüklere hiç ulaşmadan sitenin formuna gider. Captcha’lar ve ödemeler her zaman sizindir: asistan ekranı size verir, siz kendi kısmınızı yapar ve **Bitti**’ye dokunursunuz."
+        "Parolalar: hayır. Tarayıcı’da Kasa ile oturum açar: girişi Face ID ile onaylarsınız, parola da asistana, yanıtlarına ya da günlüklere hiç ulaşmadan sitenin formuna gider. Kendi başına ödeme: o da hayır. Araçları her ödemeyi ve her captcha’yı size devretmesini şart koşar; kart numaraları, CVV’ler ve tek kullanımlık kodlar ondan gizlenir, ekran görüntülerinde bile. Ekran telefonunuza gelir, ödemeyi siz yapar ve **Bitti**’ye dokunursunuz. İpucu: Tarayıcı profilinde tek tıkla alışveriş kartı saklamayın."
       ],
       [
         "Push aktarıcısı ne görür?",
@@ -228,11 +218,11 @@
       ],
       [
         "Android uygulaması var mı?",
-        "Hayır. Web uygulaması, geçiş anahtarlarıyla birlikte, Android dahil her modern tarayıcıda çalışır; ChatGPT ve Claude da hub’ınıza her aygıttan aynı şekilde bağlanır. Bildirimler ve hatırlatıcı aramaları iPhone uygulamasını gerektirir."
+        "Hayır. Web uygulaması, geçiş anahtarlarıyla birlikte, Android dahil her modern tarayıcıda çalışır; ChatGPT ve Claude da hub’ınıza her aygıttan aynı şekilde bağlanır. Bildirimler, hatırlatıcı aramaları, Kasa ile oturum açmalar ve Tarayıcı’nın “sıra sizde” çağrıları iPhone uygulamasını gerektirir."
       ],
       [
         "Ne kadar tutar?",
-        "Hiçbir şey: Family Hub ücretsizdir ve MIT Lisansı ile açık kaynaklıdır. Yalnızca sunucunuz ve alan adınız için ödersiniz. ChatGPT veya Claude’da bağlayıcı ekleyip ekleyemeyeceğiniz oradaki planınıza bağlıdır; yalnızca birine izin veriyorsa **Hepsi bir arada**’yı bağlayın ve tüm hizmetlere onun üzerinden ulaşın."
+        "Hiçbir şey: Family Hub ücretsizdir ve MIT Lisansı ile açık kaynaklıdır. Yalnızca sunucunuz ve alan adınız için ödersiniz. ChatGPT veya Claude’da bağlayıcı ekleyip ekleyemeyeceğiniz oradaki planınıza bağlıdır; yalnızca birine izin veriyorsa hizmetlerinizi **Hepsi bir arada** içinde işaretleyin ve tek bağlayıcıyı, **Family Hub**’ı ekleyin."
       ],
       [
         "Hub’ımın yedeğini nasıl alırım?",
