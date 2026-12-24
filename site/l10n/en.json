@@ -19,7 +19,7 @@
     "badgeAlt": "Download on the App Store",
     "appSoon": "Coming soon to the App Store",
     "copyright": "© 2026 Family Hub contributors. Released under the MIT License.",
-    "trademarks": "Apple, the Apple logo, iPhone, Apple Watch and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. ChatGPT, Claude, Telegram and monobank are trademarks of their owners; Family Hub is not affiliated with them."
+    "trademarks": "Apple, the Apple logo, iPhone, Apple Watch and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. ChatGPT, Claude, Telegram, monobank and WireGuard are trademarks of their owners; Family Hub is not affiliated with them."
   },
   "nav": {
     "label": "Sections",
@@ -40,6 +40,50 @@
     "stageLabel": "Family Hub on the web and on iPhone",
     "webAlt": "The web app: a Reminders tab with rows for today, soon and later, each with a time and the people it is for.",
     "appAlt": "The iPhone app: the same Reminders tab with a call reminder for Bella at 21:15."
+  },
+  "news": {
+    "badge": "New",
+    "title": "Your assistant now has a {real browser}",
+    "lead": "It opens websites, searches, fills in forms and orders things for you. You watch it live and step in when it asks.",
+    "cta": "See how it works",
+    "demo": "Try it in the demo"
+  },
+  "browser": {
+    "eyebrow": "New · Browser",
+    "title": "A real browser for your assistant",
+    "lead": "Ask Claude, ChatGPT or another assistant to find, book or order something. It opens the sites and clicks through them in a browser of your own, while you watch from your phone or computer.",
+    "stageLabel": "The browser's screen on a computer and on iPhone",
+    "deskAlt": "The browser's screen on a computer: your assistant is on the sign-in page of an example shop while you watch, with a Take control button.",
+    "handoffAlt": "On iPhone: your assistant asks you to step in for a captcha on the example shop, with a Done button.",
+    "watchAlt": "On iPhone, zoomed in on the captcha: you watch your assistant at work, with a Take control button.",
+    "landAlt": "On iPhone held sideways: the whole page of the example shop while your assistant works.",
+    "points": [
+      [
+        "It does the clicking",
+        "It opens websites, searches, compares, fills in forms and puts your order together. Everyone in the family gets a browser profile of their own, so their sign-ins stay theirs."
+      ],
+      [
+        "You watch, and step in when it asks",
+        "Follow along live from your phone or computer, and take control whenever you like. When it needs you for a captcha, a code or a payment, it asks: do your part, tap **Done**, and it carries on."
+      ],
+      [
+        "Passwords stay secret",
+        "It signs in through Vault: you approve each login with Face ID on your iPhone, and your assistant never sees the password."
+      ],
+      [
+        "Easy to watch",
+        "Zoom in anywhere on the screen, turn your phone sideways, and switch on **Dark screen** when a site is too bright."
+      ],
+      [
+        "Your family's own internet",
+        "To websites it looks as if you were at home: the browser can go online through your home router over WireGuard. You choose which services use your home connection."
+      ]
+    ],
+    "watchCap": "Pinch to zoom in on any part of the page.",
+    "landCap": "Turn your phone sideways to see the whole page.",
+    "addTitle": "Add it to your hub",
+    "add": "**Admin** → **Install a module** → `github.com/devXpro/browser`. It needs hub v1.18.0 or later and about 4 GB of free RAM; logins need Vault 1.3.0 or later.",
+    "demoCta": "Try it in the web demo"
   },
   "screens": {
     "label": "Screenshots",
@@ -127,8 +171,13 @@
     "title": "Services you can add",
     "lead": "A service is a module: a container built from a Git repository. Install it from your hub's Admin page, switch it on for your family and connect it to your assistant.",
     "publicSoon": "Public soon",
+    "new": "New",
     "source": "Source",
     "items": {
+      "browser": [
+        "Browser",
+        "A real browser for your assistant: a profile of your own, logins through Vault, and a live screen when a captcha, a code or a payment needs you."
+      ],
       "reminders": [
         "Reminders",
         "Reminders that ring your iPhone and Apple Watch like a call, for you or shared with your family, with a Reminders tab in the app and on the web."

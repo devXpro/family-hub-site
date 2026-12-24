@@ -19,7 +19,7 @@
     "badgeAlt": "App Store’dan indirin",
     "appSoon": "Yakında App Store’da",
     "copyright": "© 2026 Family Hub katkıda bulunanları. MIT Lisansı ile yayımlanmıştır.",
-    "trademarks": "Apple, Apple logosu, iPhone, Apple Watch ve Face ID, Apple Inc.’in ABD’de ve diğer ülkelerde tescilli ticari markalarıdır. App Store, Apple Inc.’in hizmet markasıdır. ChatGPT, Claude, Telegram ve monobank sahiplerinin ticari markalarıdır; Family Hub bunlarla bağlantılı değildir."
+    "trademarks": "Apple, Apple logosu, iPhone, Apple Watch ve Face ID, Apple Inc.’in ABD’de ve diğer ülkelerde tescilli ticari markalarıdır. App Store, Apple Inc.’in hizmet markasıdır. ChatGPT, Claude, Telegram, monobank ve WireGuard sahiplerinin ticari markalarıdır; Family Hub bunlarla bağlantılı değildir."
   },
   "nav": {
     "label": "Bölümler",
@@ -40,6 +40,50 @@
     "stageLabel": "Family Hub web’de ve iPhone’da",
     "webAlt": "Web uygulaması: bugün, yakında ve daha sonra için satırlar içeren bir Hatırlatıcılar sekmesi; her satırda saat ve hatırlatıcının ilgili olduğu kişiler var.",
     "appAlt": "iPhone uygulaması: aynı Hatırlatıcılar sekmesi; Bella için saat 21:15’te bir arama hatırlatıcısı."
+  },
+  "news": {
+    "badge": "Yeni",
+    "title": "Asistanınızın artık {gerçek bir tarayıcısı} var",
+    "lead": "Siteleri açar, arama yapar, formları doldurur ve sizin için sipariş verir. Siz canlı izlersiniz ve sizden istediğinde devreye girersiniz.",
+    "cta": "Nasıl çalıştığını görün",
+    "demo": "Demoda deneyin"
+  },
+  "browser": {
+    "eyebrow": "Yeni · Tarayıcı",
+    "title": "Asistanınız için gerçek bir tarayıcı",
+    "lead": "Claude’dan, ChatGPT’den ya da başka bir asistandan bir şey bulmasını, rezervasyon yapmasını veya sipariş vermesini isteyin. Siteleri açar ve sizin kendi tarayıcınızda tıklayarak ilerler; siz de telefonunuzdan ya da bilgisayarınızdan izlersiniz.",
+    "stageLabel": "Tarayıcının ekranı bir bilgisayarda ve iPhone’da",
+    "deskAlt": "Bir bilgisayarda tarayıcı ekranı: asistanınız örnek bir mağazanın giriş sayfasında, siz izliyorsunuz; yanında “Kontrolü al” düğmesi var.",
+    "handoffAlt": "iPhone’da: asistanınız örnek mağazadaki bir captcha için devreye girmenizi istiyor; altta “Bitti” düğmesi var.",
+    "watchAlt": "iPhone’da, captcha yakınlaştırılmış: asistanınızın çalışmasını izliyorsunuz; “Kontrolü al” düğmesi var.",
+    "landAlt": "Yatay tutulan iPhone: asistanınız çalışırken örnek mağazanın tüm sayfası.",
+    "points": [
+      [
+        "Tıklamaları o yapar",
+        "Siteleri açar, arama yapar, karşılaştırır, formları doldurur ve siparişinizi hazırlar. Ailedeki herkesin kendi tarayıcı profili vardır; böylece herkesin oturumları kendine kalır."
+      ],
+      [
+        "Siz izlersiniz, istediğinde devreye girersiniz",
+        "Telefonunuzdan ya da bilgisayarınızdan canlı izleyin ve istediğiniz an kontrolü alın. Captcha, kod ya da ödeme için size ihtiyaç duyduğunda sorar: kendi kısmınızı yapın, **Bitti**’ye dokunun, o da kaldığı yerden devam eder."
+      ],
+      [
+        "Parolalar gizli kalır",
+        "Kasa (Vault) üzerinden giriş yapar: her girişi iPhone’unuzda Face ID ile onaylarsınız ve asistanınız parolayı asla görmez."
+      ],
+      [
+        "İzlemesi rahat",
+        "Ekranın istediğiniz yerini yakınlaştırın, telefonunuzu yan çevirin ve bir site çok parlaksa **Koyu ekran**’ı açın."
+      ],
+      [
+        "Ailenizin kendi interneti",
+        "Siteler için evdeymişsiniz gibi görünür: tarayıcı, WireGuard ile evinizdeki modem üzerinden internete çıkabilir. Hangi hizmetlerin ev bağlantınızı kullanacağını siz seçersiniz."
+      ]
+    ],
+    "watchCap": "Sayfanın herhangi bir yerini iki parmakla yakınlaştırın.",
+    "landCap": "Tüm sayfayı görmek için telefonu yan çevirin.",
+    "addTitle": "Hub’ınıza ekleyin",
+    "add": "**Yönetim** → **Modül Kur** → `github.com/devXpro/browser`. Hub v1.18.0 veya üstü ve yaklaşık 4 GB boş RAM gerekir; girişler için Vault 1.3.0 veya üstü.",
+    "demoCta": "Web demosunda deneyin"
   },
   "screens": {
     "label": "Ekran görüntüleri",
@@ -127,8 +171,13 @@
     "title": "Ekleyebileceğiniz hizmetler",
     "lead": "Hizmet bir modüldür: bir Git deposundan oluşturulan kapsayıcı. Hub’ınızın Yönetim sayfasından kurun, aileniz için açın ve asistanınıza bağlayın.",
     "publicSoon": "Yakında herkese açık",
+    "new": "Yeni",
     "source": "Kaynak",
     "items": {
+      "browser": [
+        "Tarayıcı",
+        "Asistanınız için gerçek bir tarayıcı: herkese kendi profili, Vault ile girişler ve captcha, kod ya da ödeme için size ihtiyaç olduğunda canlı ekran."
+      ],
       "reminders": [
         "Hatırlatıcılar",
         "iPhone’unuzu ve Apple Watch’ınızı arama gibi çaldıran hatırlatıcılar; kendiniz için ya da ailenizle paylaşılan, uygulamada ve web’de bir Hatırlatıcılar sekmesiyle."

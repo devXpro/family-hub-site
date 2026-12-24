@@ -19,7 +19,7 @@
     "badgeAlt": "Pobierz z App Store",
     "appSoon": "Wkrótce w App Store",
     "copyright": "© 2026 Współtwórcy Family Hub. Udostępniany na licencji MIT.",
-    "trademarks": "Apple, logo Apple, iPhone, Apple Watch i Face ID są znakami towarowymi Apple Inc., zastrzeżonymi w USA i innych krajach. App Store jest znakiem usługowym Apple Inc. ChatGPT, Claude, Telegram i monobank są znakami towarowymi ich właścicieli; Family Hub nie jest z nimi powiązany."
+    "trademarks": "Apple, logo Apple, iPhone, Apple Watch i Face ID są znakami towarowymi Apple Inc., zastrzeżonymi w USA i innych krajach. App Store jest znakiem usługowym Apple Inc. ChatGPT, Claude, Telegram, monobank i WireGuard są znakami towarowymi ich właścicieli; Family Hub nie jest z nimi powiązany."
   },
   "nav": {
     "label": "Sekcje",
@@ -40,6 +40,50 @@
     "stageLabel": "Family Hub w sieci i na iPhonie",
     "webAlt": "Aplikacja webowa: karta Przypomnienia z wierszami na dziś, wkrótce i później, każdy z godziną i osobami, których dotyczy.",
     "appAlt": "Aplikacja na iPhone’a: ta sama karta Przypomnienia z przypomnieniem z dzwonkiem dla Belli na 21:15."
+  },
+  "news": {
+    "badge": "Nowość",
+    "title": "Twój asystent ma teraz {prawdziwą przeglądarkę}",
+    "lead": "Sam otwiera strony, szuka, wypełnia formularze i składa zamówienia. Ty oglądasz to na żywo i wkraczasz, gdy poprosi.",
+    "cta": "Zobacz, jak to działa",
+    "demo": "Wypróbuj w demo"
+  },
+  "browser": {
+    "eyebrow": "Nowość · Przeglądarka",
+    "title": "Prawdziwa przeglądarka dla Twojego asystenta",
+    "lead": "Poproś Claude, ChatGPT lub innego asystenta, żeby coś znalazł, zarezerwował albo zamówił. Sam otworzy strony i przejdzie przez nie krok po kroku w Twojej własnej przeglądarce, a Ty obserwujesz wszystko z telefonu lub komputera.",
+    "stageLabel": "Ekran przeglądarki na komputerze i na iPhonie",
+    "deskAlt": "Ekran przeglądarki na komputerze: asystent jest na stronie logowania przykładowego sklepu, a Ty patrzysz; obok przycisk „Przejmij sterowanie”.",
+    "handoffAlt": "Na iPhonie: asystent prosi Cię o pomoc przy captchy w przykładowym sklepie; na dole przycisk „Gotowe”.",
+    "watchAlt": "Na iPhonie, captcha w powiększeniu: patrzysz, jak pracuje asystent; jest przycisk „Przejmij sterowanie”.",
+    "landAlt": "iPhone obrócony poziomo: cała strona przykładowego sklepu, gdy asystent pracuje.",
+    "points": [
+      [
+        "Klika za Ciebie",
+        "Otwiera strony, szuka, porównuje, wypełnia formularze i kompletuje zamówienie. Każdy w rodzinie ma własny profil przeglądarki, więc jest zalogowany na własne konta."
+      ],
+      [
+        "Patrzysz i wkraczasz, gdy poprosi",
+        "Śledź wszystko na żywo z telefonu lub komputera i przejmij sterowanie, kiedy chcesz. Gdy asystent Cię potrzebuje — do captchy, kodu albo płatności — poprosi: zrób swoje, naciśnij **Gotowe**, a on pracuje dalej."
+      ],
+      [
+        "Hasła pozostają tajne",
+        "Loguje się przez Sejf (Vault): każde logowanie zatwierdzasz Face ID na iPhonie, a asystent nigdy nie widzi hasła."
+      ],
+      [
+        "Wygodne oglądanie",
+        "Powiększ dowolne miejsce ekranu, obróć telefon poziomo i włącz **Ciemny ekran**, gdy strona jest za jasna."
+      ],
+      [
+        "Własny internet rodziny",
+        "Strony widzą Twoje domowe łącze, jak przy przeglądaniu z domu: przeglądarka może łączyć się z internetem przez Twój domowy router, za pomocą WireGuard. Ty wybierasz, które usługi z niego korzystają."
+      ]
+    ],
+    "watchCap": "Rozsuń palce, by powiększyć dowolną część strony.",
+    "landCap": "Obróć telefon poziomo, by zobaczyć całą stronę.",
+    "addTitle": "Dodaj ją do swojego huba",
+    "add": "**Administracja** → **Zainstaluj moduł** → `github.com/devXpro/browser`. Wymaga huba v1.18.0 lub nowszego i około 4 GB wolnej pamięci RAM; logowanie wymaga Vault 1.3.0 lub nowszego.",
+    "demoCta": "Wypróbuj w wersji demo"
   },
   "screens": {
     "label": "Zrzuty ekranu",
@@ -127,8 +171,13 @@
     "title": "Usługi, które możesz dodać",
     "lead": "Usługa to moduł: kontener zbudowany z repozytorium Git. Zainstaluj go na stronie Administracja swojego huba, włącz dla swojej rodziny i połącz ze swoim asystentem.",
     "publicSoon": "Wkrótce publicznie",
+    "new": "Nowość",
     "source": "Kod źródłowy",
     "items": {
+      "browser": [
+        "Przeglądarka",
+        "Prawdziwa przeglądarka dla Twojego asystenta: własny profil dla każdego, logowanie przez Vault i podgląd na żywo, gdy captcha, kod albo płatność wymagają Twojego udziału."
+      ],
       "reminders": [
         "Przypomnienia",
         "Przypomnienia, które dzwonią na iPhonie i Apple Watch jak połączenie: dla Ciebie lub wspólne dla rodziny, z kartą Przypomnienia w aplikacji i w sieci."

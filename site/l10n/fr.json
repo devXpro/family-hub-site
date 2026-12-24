@@ -19,7 +19,7 @@
     "badgeAlt": "Télécharger dans l’App Store",
     "appSoon": "Bientôt dans l’App Store",
     "copyright": "© 2026 Contributeurs de Family Hub. Publié sous licence MIT.",
-    "trademarks": "Apple, le logo Apple, iPhone, Apple Watch et Face ID sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays. App Store est une marque de service d’Apple Inc. ChatGPT, Claude, Telegram et monobank sont des marques de leurs propriétaires ; Family Hub n’est pas affilié à eux."
+    "trademarks": "Apple, le logo Apple, iPhone, Apple Watch et Face ID sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays. App Store est une marque de service d’Apple Inc. ChatGPT, Claude, Telegram, monobank et WireGuard sont des marques de leurs propriétaires ; Family Hub n’est pas affilié à eux."
   },
   "nav": {
     "label": "Sections",
@@ -40,6 +40,50 @@
     "stageLabel": "Family Hub sur le web et sur iPhone",
     "webAlt": "L’app web : un onglet Rappels avec des lignes pour aujourd’hui, bientôt et plus tard, chacune avec une heure et les personnes concernées.",
     "appAlt": "L’app iPhone : le même onglet Rappels avec un rappel par appel pour Bella à 21:15."
+  },
+  "news": {
+    "badge": "Nouveau",
+    "title": "Votre assistant a désormais un {vrai navigateur}",
+    "lead": "Il ouvre des sites, cherche, remplit des formulaires et passe commande pour vous. Vous suivez en direct et intervenez quand il vous le demande.",
+    "cta": "Voir comment ça marche",
+    "demo": "L’essayer dans la démo"
+  },
+  "browser": {
+    "eyebrow": "Nouveau · Navigateur",
+    "title": "Un vrai navigateur pour votre assistant",
+    "lead": "Demandez à Claude, à ChatGPT ou à un autre assistant de trouver, réserver ou commander quelque chose. Il ouvre les sites et clique pour vous dans votre propre navigateur, pendant que vous suivez depuis votre téléphone ou votre ordinateur.",
+    "stageLabel": "L’écran du navigateur sur un ordinateur et sur iPhone",
+    "deskAlt": "L’écran du navigateur sur un ordinateur : votre assistant est sur la page de connexion d’une boutique d’exemple et vous regardez, avec le bouton « Prendre la main ».",
+    "handoffAlt": "Sur iPhone : votre assistant vous demande d’intervenir pour un captcha dans la boutique d’exemple, avec le bouton « Terminé ».",
+    "watchAlt": "Sur iPhone, le captcha en gros plan : vous regardez votre assistant travailler, avec le bouton « Prendre la main ».",
+    "landAlt": "L’iPhone à l’horizontale : toute la page de la boutique d’exemple pendant que votre assistant travaille.",
+    "points": [
+      [
+        "Il clique pour vous",
+        "Il ouvre des sites, cherche, compare, remplit des formulaires et prépare votre commande. Chaque membre de la famille a son propre profil de navigateur : ses connexions restent les siennes."
+      ],
+      [
+        "Vous regardez et intervenez à sa demande",
+        "Suivez tout en direct depuis votre téléphone ou votre ordinateur, et prenez la main quand vous voulez. Quand il a besoin de vous pour un captcha, un code ou un paiement, il vous le demande : faites votre part, touchez **Terminé**, et il reprend."
+      ],
+      [
+        "Les mots de passe restent secrets",
+        "Il se connecte via Coffre (Vault) : vous approuvez chaque connexion avec Face ID sur votre iPhone, et votre assistant ne voit jamais le mot de passe."
+      ],
+      [
+        "Facile à suivre",
+        "Zoomez n’importe où sur l’écran, tournez votre téléphone à l’horizontale et activez **Écran sombre** quand un site est trop lumineux."
+      ],
+      [
+        "L’internet de votre famille",
+        "Pour les sites, c’est comme si vous étiez à la maison : le navigateur peut se connecter à internet par le routeur de votre maison, via WireGuard. Vous choisissez quels services passent par la connexion de la maison."
+      ]
+    ],
+    "watchCap": "Écartez deux doigts pour zoomer sur n’importe quelle partie de la page.",
+    "landCap": "Tournez le téléphone pour voir la page entière.",
+    "addTitle": "Ajoutez-le à votre hub",
+    "add": "**Administration** → **Installer un module** → `github.com/devXpro/browser`. Il faut le hub v1.18.0 ou plus récent et environ 4 Go de RAM libre ; pour les connexions, Vault 1.3.0 ou plus récent.",
+    "demoCta": "L’essayer dans la démo web"
   },
   "screens": {
     "label": "Captures d’écran",
@@ -127,8 +171,13 @@
     "title": "Des services à ajouter",
     "lead": "Un service est un module : un conteneur construit à partir d’un dépôt Git. Installez-le depuis la page d’administration de votre hub, activez-le pour votre famille et reliez-le à votre assistant.",
     "publicSoon": "Bientôt public",
+    "new": "Nouveau",
     "source": "Code source",
     "items": {
+      "browser": [
+        "Navigateur",
+        "Un vrai navigateur pour votre assistant : un profil à chacun, des connexions via Vault et un écran en direct quand un captcha, un code ou un paiement a besoin de vous."
+      ],
       "reminders": [
         "Rappels",
         "Des rappels qui font sonner votre iPhone et votre Apple Watch comme un appel, pour vous ou partagés avec votre famille, avec un onglet Rappels dans l’app et sur le web."

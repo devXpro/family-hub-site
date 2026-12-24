@@ -19,7 +19,7 @@
     "badgeAlt": "Download in de App Store",
     "appSoon": "Binnenkort in de App Store",
     "copyright": "© 2026 Family Hub-bijdragers. Uitgebracht onder de MIT-licentie.",
-    "trademarks": "Apple, het Apple-logo, iPhone, Apple Watch en Face ID zijn handelsmerken van Apple Inc., gedeponeerd in de VS en andere landen. App Store is een dienstmerk van Apple Inc. ChatGPT, Claude, Telegram en monobank zijn handelsmerken van hun eigenaren; Family Hub is er niet mee verbonden."
+    "trademarks": "Apple, het Apple-logo, iPhone, Apple Watch en Face ID zijn handelsmerken van Apple Inc., gedeponeerd in de VS en andere landen. App Store is een dienstmerk van Apple Inc. ChatGPT, Claude, Telegram, monobank en WireGuard zijn handelsmerken van hun eigenaren; Family Hub is er niet mee verbonden."
   },
   "nav": {
     "label": "Secties",
@@ -40,6 +40,50 @@
     "stageLabel": "Family Hub op het web en op iPhone",
     "webAlt": "De web-app: een tabblad Herinneringen met rijen voor vandaag, binnenkort en later, elk met een tijd en de mensen voor wie het is.",
     "appAlt": "De iPhone-app: hetzelfde tabblad Herinneringen met een belherinnering voor Bella om 21:15."
+  },
+  "news": {
+    "badge": "Nieuw",
+    "title": "Je assistent heeft nu een {echte browser}",
+    "lead": "Hij opent websites, zoekt, vult formulieren in en bestelt dingen voor je. Jij kijkt live mee en grijpt in als hij erom vraagt.",
+    "cta": "Zo werkt het",
+    "demo": "Probeer het in de demo"
+  },
+  "browser": {
+    "eyebrow": "Nieuw · Browser",
+    "title": "Een echte browser voor je assistent",
+    "lead": "Vraag Claude, ChatGPT of een andere assistent om iets te vinden, te boeken of te bestellen. Hij opent de websites en klikt zich erdoorheen in je eigen browser, terwijl jij meekijkt op je telefoon of computer.",
+    "stageLabel": "Het scherm van de browser op een computer en op een iPhone",
+    "deskAlt": "Het browserscherm op een computer: je assistent staat op de inlogpagina van een voorbeeldwinkel terwijl jij meekijkt, met de knop ‘Bediening overnemen’.",
+    "handoffAlt": "Op een iPhone: je assistent vraagt je in te grijpen bij een captcha in de voorbeeldwinkel, met de knop ‘Klaar’.",
+    "watchAlt": "Op een iPhone, ingezoomd op de captcha: je kijkt mee terwijl je assistent werkt, met de knop ‘Bediening overnemen’.",
+    "landAlt": "Een iPhone in liggende stand: de hele pagina van de voorbeeldwinkel terwijl je assistent werkt.",
+    "points": [
+      [
+        "Hij klikt voor je",
+        "Hij opent websites, zoekt, vergelijkt, vult formulieren in en stelt je bestelling samen. Iedereen in het gezin heeft een eigen browserprofiel, zodat ieders logins privé blijven."
+      ],
+      [
+        "Jij kijkt mee en grijpt in als hij erom vraagt",
+        "Volg alles live op je telefoon of computer en neem de bediening over wanneer je wilt. Heeft hij je nodig voor een captcha, een code of een betaling, dan vraagt hij het: doe jouw deel, tik op **Klaar** en hij gaat verder."
+      ],
+      [
+        "Wachtwoorden blijven geheim",
+        "Hij logt in via Kluis (Vault): je keurt elke login goed met Face ID op je iPhone en je assistent ziet het wachtwoord nooit."
+      ],
+      [
+        "Prettig om naar te kijken",
+        "Zoom in op elke plek van het scherm, draai je telefoon een kwartslag en zet **Donker scherm** aan als een website te fel is."
+      ],
+      [
+        "Het eigen internet van je gezin",
+        "Voor websites lijkt het alsof je thuis bent: de browser kan via WireGuard over je router thuis online gaan. Jij kiest welke diensten je thuisverbinding gebruiken."
+      ]
+    ],
+    "watchCap": "Zoom met twee vingers in op elk deel van de pagina.",
+    "landCap": "Draai je telefoon om de hele pagina te zien.",
+    "addTitle": "Voeg hem toe aan je hub",
+    "add": "**Beheer** → **Installeer een module** → `github.com/devXpro/browser`. Hij heeft hub v1.18.0 of nieuwer nodig en ongeveer 4 GB vrij werkgeheugen; voor inloggen is Vault 1.3.0 of nieuwer nodig.",
+    "demoCta": "Probeer het in de webdemo"
   },
   "screens": {
     "label": "Schermafbeeldingen",
@@ -127,8 +171,13 @@
     "title": "Diensten die je kunt toevoegen",
     "lead": "Een dienst is een module: een container die is gebouwd uit een Git-repository. Installeer hem op de Beheer-pagina van je hub, zet hem aan voor je gezin en koppel hem aan je assistent.",
     "publicSoon": "Binnenkort openbaar",
+    "new": "Nieuw",
     "source": "Broncode",
     "items": {
+      "browser": [
+        "Browser",
+        "Een echte browser voor je assistent: een eigen profiel voor iedereen, inloggen via Vault en een live scherm als een captcha, een code of een betaling jou nodig heeft."
+      ],
       "reminders": [
         "Herinneringen",
         "Herinneringen die op je iPhone en Apple Watch overgaan als een telefoontje, voor jou of gedeeld met je gezin, met een tabblad Herinneringen in de app en op het web."

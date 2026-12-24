@@ -19,7 +19,7 @@
     "badgeAlt": "Baixar na App Store",
     "appSoon": "Em breve na App Store",
     "copyright": "© 2026 Colaboradores do Family Hub. Publicado sob a Licença MIT.",
-    "trademarks": "Apple, o logotipo da Apple, iPhone, Apple Watch e Face ID são marcas da Apple Inc., registradas nos EUA e em outros países. App Store é uma marca de serviço da Apple Inc. ChatGPT, Claude, Telegram e monobank são marcas de seus respectivos proprietários; o Family Hub não é afiliado a eles."
+    "trademarks": "Apple, o logotipo da Apple, iPhone, Apple Watch e Face ID são marcas da Apple Inc., registradas nos EUA e em outros países. App Store é uma marca de serviço da Apple Inc. ChatGPT, Claude, Telegram, monobank e WireGuard são marcas de seus respectivos proprietários; o Family Hub não é afiliado a eles."
   },
   "nav": {
     "label": "Seções",
@@ -40,6 +40,50 @@
     "stageLabel": "O Family Hub na web e no iPhone",
     "webAlt": "O app web: uma aba Lembretes com linhas para hoje, em breve e mais tarde, cada uma com um horário e as pessoas a quem se destina.",
     "appAlt": "O app para iPhone: a mesma aba Lembretes com um lembrete com chamada para a Bella às 21:15."
+  },
+  "news": {
+    "badge": "Novidade",
+    "title": "Seu assistente agora tem um {navegador de verdade}",
+    "lead": "Ele abre sites, pesquisa, preenche formulários e faz pedidos para você. Você acompanha ao vivo e entra em ação quando ele pede.",
+    "cta": "Veja como funciona",
+    "demo": "Experimente na demo"
+  },
+  "browser": {
+    "eyebrow": "Novidade · Navegador",
+    "title": "Um navegador de verdade para o seu assistente",
+    "lead": "Peça ao Claude, ao ChatGPT ou a outro assistente para encontrar, reservar ou pedir algo. Ele abre os sites e faz os cliques no seu próprio navegador, enquanto você acompanha pelo celular ou pelo computador.",
+    "stageLabel": "A tela do navegador em um computador e no iPhone",
+    "deskAlt": "A tela do navegador em um computador: seu assistente está na página de login de uma loja de exemplo enquanto você assiste, com o botão “Assumir o controle”.",
+    "handoffAlt": "No iPhone: seu assistente pede que você intervenha em um captcha da loja de exemplo, com o botão “Concluir”.",
+    "watchAlt": "No iPhone, com o captcha ampliado: você vê seu assistente trabalhando, com o botão “Assumir o controle”.",
+    "landAlt": "O iPhone na horizontal: a página inteira da loja de exemplo enquanto seu assistente trabalha.",
+    "points": [
+      [
+        "Ele clica por você",
+        "Abre sites, pesquisa, compara, preenche formulários e monta o seu pedido. Cada pessoa da família tem o próprio perfil de navegador, então os logins de cada um continuam sendo só seus."
+      ],
+      [
+        "Você assiste e entra em ação quando ele pede",
+        "Acompanhe ao vivo pelo celular ou pelo computador e assuma o controle quando quiser. Quando ele precisa de você para um captcha, um código ou um pagamento, ele pede: faça a sua parte, toque em **Concluir** e ele continua."
+      ],
+      [
+        "As senhas continuam secretas",
+        "Ele faz login pelo Cofre (Vault): você aprova cada login com o Face ID no seu iPhone, e seu assistente nunca vê a senha."
+      ],
+      [
+        "Confortável de assistir",
+        "Amplie qualquer parte da tela, vire o celular na horizontal e ative a **Tela escura** quando um site for claro demais."
+      ],
+      [
+        "A internet da sua família",
+        "Para os sites, é como se você estivesse em casa: o navegador pode sair para a internet pelo roteador da sua casa via WireGuard. Você escolhe quais serviços usam a conexão de casa."
+      ]
+    ],
+    "watchCap": "Use dois dedos para ampliar qualquer parte da página.",
+    "landCap": "Vire o celular para ver a página inteira.",
+    "addTitle": "Adicione ao seu hub",
+    "add": "**Administração** → **Instalar um módulo** → `github.com/devXpro/browser`. Requer o hub v1.18.0 ou mais recente e cerca de 4 GB de RAM livre; para logins, Vault 1.3.0 ou mais recente.",
+    "demoCta": "Experimente na demo web"
   },
   "screens": {
     "label": "Capturas de tela",
@@ -127,8 +171,13 @@
     "title": "Serviços que você pode adicionar",
     "lead": "Um serviço é um módulo: um contêiner construído a partir de um repositório Git. Instale-o pela página de administração do seu hub, ative-o para a sua família e conecte-o ao seu assistente.",
     "publicSoon": "Público em breve",
+    "new": "Novidade",
     "source": "Código",
     "items": {
+      "browser": [
+        "Navegador",
+        "Um navegador de verdade para o seu assistente: um perfil próprio para cada um, logins pelo Vault e uma tela ao vivo quando um captcha, um código ou um pagamento precisam de você."
+      ],
       "reminders": [
         "Lembretes",
         "Lembretes que fazem seu iPhone e seu Apple Watch tocarem como uma chamada, para você ou compartilhados com a família, com uma aba Lembretes no app e na web."

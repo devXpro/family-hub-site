@@ -19,7 +19,7 @@
     "badgeAlt": "在 App Store 下载",
     "appSoon": "即将登陆 App Store",
     "copyright": "© 2026 Family Hub 贡献者。依据 MIT 许可证发布。",
-    "trademarks": "Apple、Apple 标志、iPhone、Apple Watch 和面容 ID 是 Apple Inc. 在美国及其他国家和地区注册的商标。App Store 是 Apple Inc. 的服务商标。ChatGPT、Claude、Telegram 和 monobank 是其各自所有者的商标；Family Hub 与它们没有任何关联。"
+    "trademarks": "Apple、Apple 标志、iPhone、Apple Watch 和面容 ID 是 Apple Inc. 在美国及其他国家和地区注册的商标。App Store 是 Apple Inc. 的服务商标。ChatGPT、Claude、Telegram、monobank 和 WireGuard 是其各自所有者的商标；Family Hub 与它们没有任何关联。"
   },
   "nav": {
     "label": "章节",
@@ -40,6 +40,50 @@
     "stageLabel": "网页版和 iPhone 上的 Family Hub",
     "webAlt": "网页版 App：提醒事项标签页，分为今天、即将到来和稍后的几行，每行都有时间和相关的人。",
     "appAlt": "iPhone App：同一个提醒事项标签页，其中有一条在 21:15 提醒 Bella 的来电提醒。"
+  },
+  "news": {
+    "badge": "新功能",
+    "title": "你的助手现在有了{真正的浏览器}",
+    "lead": "它会打开网站、搜索、填写表单，替你下单。你可以实时观看，在它请求时接手。",
+    "cta": "看看如何运作",
+    "demo": "在演示中试用"
+  },
+  "browser": {
+    "eyebrow": "新功能 · 浏览器",
+    "title": "为你的助手配一个真正的浏览器",
+    "lead": "让 Claude、ChatGPT 或其他助手帮你查找、预订或购买东西。它会在你自己的浏览器里打开网站、一步步点击操作，你可以在手机或电脑上同步观看。",
+    "stageLabel": "电脑和 iPhone 上的浏览器屏幕",
+    "deskAlt": "电脑上的浏览器屏幕：你的助手正在一个示例商店的登录页面，你在观看，旁边有“接管控制”按钮。",
+    "handoffAlt": "在 iPhone 上：你的助手请你介入，完成示例商店里的人机验证，下方有“完成”按钮。",
+    "watchAlt": "在 iPhone 上，人机验证已放大：你在观看助手工作，有“接管控制”按钮。",
+    "landAlt": "横放的 iPhone：助手工作时，示例商店的完整页面。",
+    "points": [
+      [
+        "点击交给它",
+        "它会打开网站、搜索、比较、填写表单，并把订单准备好。家里每个人都有自己的浏览器配置文件，各自的登录互不相干。"
+      ],
+      [
+        "你来观看，它请求时接手",
+        "在手机或电脑上实时观看，随时可以接管控制。需要你处理人机验证、验证码或付款时，它会请你帮忙：做完你的部分，轻点**完成**，它就继续。"
+      ],
+      [
+        "密码始终保密",
+        "它通过保险库（Vault）登录：每次登录都由你在 iPhone 上用面容 ID 批准，助手永远看不到密码。"
+      ],
+      [
+        "看得舒服",
+        "放大屏幕的任意位置，把手机横过来，网站太亮时打开**深色屏幕**。"
+      ],
+      [
+        "你家自己的网络",
+        "在网站看来，你就像在家上网：浏览器可以通过 WireGuard 经由你家里的路由器上网。哪些服务走家里的网络，由你决定。"
+      ]
+    ],
+    "watchCap": "双指张开，放大页面的任意部分。",
+    "landCap": "把手机横过来，就能看到整个页面。",
+    "addTitle": "把它添加到你的中枢",
+    "add": "**管理** → **安装模块** → `github.com/devXpro/browser`。需要中枢 v1.18.0 或更高版本和约 4 GB 可用内存；登录需要 Vault 1.3.0 或更高版本。",
+    "demoCta": "在网页演示中试用"
   },
   "screens": {
     "label": "屏幕截图",
@@ -127,8 +171,13 @@
     "title": "可添加的服务",
     "lead": "服务就是一个模块：由 Git 仓库构建的容器。在你的中枢的“管理”页面安装它，为你的家庭启用，并连接到你的助手。",
     "publicSoon": "即将公开",
+    "new": "新功能",
     "source": "源代码",
     "items": {
+      "browser": [
+        "浏览器",
+        "为你的助手配一个真正的浏览器：每人都有自己的配置文件，通过 Vault 登录；遇到人机验证、验证码或付款需要你时，还有实时屏幕。"
+      ],
       "reminders": [
         "提醒事项",
         "像来电一样让 iPhone 和 Apple Watch 响铃的提醒，可以只给你自己，也可以与家人共享，在 App 和网页上都有“提醒事项”标签页。"

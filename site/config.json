@@ -13,6 +13,13 @@
   },
   "modules": [
     {
+      "id": "browser",
+      "repo": "https://github.com/devXpro/browser",
+      "icon": "browser.png",
+      "new": true,
+      "installer": false
+    },
+    {
       "id": "reminders",
       "repo": "https://github.com/devXpro/reminders",
       "icon": "reminders.png"

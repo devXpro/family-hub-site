@@ -61,13 +61,27 @@ ICONS = {
     "check": '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
     "out": '<path d="M8 16 16 8M9.5 8H16v6.5"/>',
     "chevron": '<path d="M6 9.5l6 6 6-6"/>',
+    "pointer": '<path d="M5.5 3.5l4.2 15.2 2.6-6.3 6.3-2.6z"/><path d="M12.3 12.4l5.2 5.2"/>',
+    "eye": '<path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
+    "lock": '<rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/>',
+    "moon": '<path d="M19.5 14.6A8 8 0 0 1 9.4 4.5a8 8 0 1 0 10.1 10.1z"/>',
+    "home": '<path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5v10h12v-10"/><path d="M10 19.5v-5h4v5"/>',
+    "down": '<path d="M12 5v14M6.5 13.5 12 19l5.5-5.5"/>',
 }
 
 FEATURE_ICONS = [("key", "blue"), ("family", "green"), ("link", "purple"), ("bell", "pink"), ("globe", "teal"),
                  ("code", "indigo")]
+# The browser section's points, in the order of browser.points in the l10n files
+BROWSER_ICONS = [("pointer", "blue"), ("eye", "green"), ("lock", "indigo"), ("moon", "purple"), ("home", "teal")]
 
 CARD = (660, 1434)  # the gallery's cards, as tools/gallery.py makes them; NN-2x.webp twice as large, for 3x screens
 CARD_SIZES = "(min-width: 1024px) 250px, (min-width: 422px) 300px, calc((100vw - 32px) / 1.3)"  # as site.css --card
+STAGE_SIZES = "(min-width: 1040px) 859px, (min-width: 600px) calc(88vw - 36px), calc(100vw - 40px)"  # .stage .web
+# The browser section's pictures in assets/browser/<lang>/ (tools/browser_shots.py): the computer's screen (1x and 2x),
+# the phone upright and on its side
+BROWSER_DESK = (1280, 800)
+BROWSER_PHONE = (600, 1299)
+BROWSER_LAND = (1200, 555)
 # Open Graph locales (language_TERRITORY), for og:locale and og:locale:alternate
 OG_LOCALES = {"en": "en_US", "ru": "ru_RU", "uk": "uk_UA", "pl": "pl_PL", "de": "de_DE", "es": "es_ES", "fr": "fr_FR",
               "it": "it_IT", "pt-BR": "pt_BR", "nl": "nl_NL", "tr": "tr_TR", "ar": "ar_AR", "zh-Hans": "zh_CN",
@@ -80,16 +94,21 @@ def esc(s: str) -> str:
     return html.escape(s, quote=True)
 
 
-def shot(root: str, name: str, attrs: str, width: int = 0, sizes: str = "") -> str:
-    """A screenshot with its dark twin (`<name>-dark.webp`), chosen by the visitor's colour scheme. With sizes, each also
-    has a copy twice as wide (`-2x.webp`) for sharp 2x screens; width is the 1x copy's."""
+def shot(root: str, name: str, attrs: str, width: int = 0, sizes: str = "", folder: str = "shots") -> str:
+    """A screenshot in assets/<folder>/ with its dark twin (`<name>-dark.webp`), chosen by the visitor's colour scheme.
+    With sizes, each also has a copy twice as wide (`-2x.webp`) for sharp 2x screens; width is the 1x copy's."""
     def srcset(n: str) -> str:
-        base = f"{root}assets/shots/{n}"
+        base = f"{root}assets/{folder}/{n}"
         return f"{base}.webp {width}w, {base}-2x.webp {width * 2}w" if sizes else f"{base}.webp"
     s = f' sizes="{sizes}"' if sizes else ""
     img_set = f' srcset="{srcset(name)}"{s}' if sizes else ""
     return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{srcset(name + "-dark")}"{s}>'
-            f'<img src="{root}assets/shots/{name}.webp"{img_set} {attrs}></picture>')
+            f'<img src="{root}assets/{folder}/{name}.webp"{img_set} {attrs}></picture>')
+
+
+def highlight(s: str) -> str:
+    """Escapes a headline and marks its {highlighted words}."""
+    return re.sub(r"\{([^}]+)\}", r'<span class="hl">\1</span>', esc(s))
 
 
 def icon(name: str, cls: str = "ic") -> str:
@@ -179,8 +198,10 @@ class Site:
     # -- shared parts -------------------------------------------------------------------------------------------------
 
     def links(self, root: str, code: str) -> dict:
-        return {**self.gh, "demo": f"{root}demo/", "privacy": f"{root}privacy/",
-                "support": f"{root}{lang_path(code)}support/"}
+        # The web demo picks its data set from ?mock= and keeps it for the tab: each link names its own, so the browser's
+        # (the hub's "live" set: the Browser tab and its screen) and the family's never stand in for each other
+        return {**self.gh, "demo": f"{root}demo/?mock=demo", "demoBrowser": f"{root}demo/?mock=live",
+                "privacy": f"{root}privacy/", "support": f"{root}{lang_path(code)}support/"}
 
     def url(self, path: str) -> str:
         return f"{self.base}/{path}"
@@ -308,6 +329,22 @@ class Site:
         links = self.links(root, code)
         h, s, w, f, m, r, tr, q = (t["hero"], t["screens"], t["how"], t["features"], t["modules"], t["run"],
                                    t["try"], t["faq"])
+        n, b = t["news"], t["browser"]
+
+        # The news first, in large type: the browser, with the way to its section and to its screen in the web demo
+        news = f"""<section class="news" aria-labelledby="news-title">
+  <div class="wrap">
+    <div class="news-card">
+      <p class="news-badge">{icon("sparkles")}<span>{esc(n["badge"])}</span></p>
+      <h2 id="news-title">{highlight(n["title"])}</h2>
+      <p class="news-lead">{md(n["lead"], links)}</p>
+      <div class="ctas">
+        <a class="btn btn-light" href="#browser">{esc(n["cta"])} {icon("down")}</a>
+        <a class="btn btn-glass" href="{links["demoBrowser"]}">{esc(n["demo"])}</a>
+      </div>
+    </div>
+  </div>
+</section>"""
 
         hero = f"""<section class="hero" aria-labelledby="hero-title">
   <div class="wrap">
@@ -324,8 +361,42 @@ class Site:
   </div>
   <div class="stage" role="group" aria-label="{esc(h["stageLabel"])}">
     {shot(root, "web-list", f'class="web" alt="{esc(h["webAlt"])}" width="1440" height="900" fetchpriority="high"',
-          1440, "(min-width: 1040px) 859px, (min-width: 600px) calc(88vw - 36px), calc(100vw - 40px)")}
+          1440, STAGE_SIZES)}
     {shot(root, "app-list", f'class="phone" alt="{esc(h["appAlt"])}" width="600" height="1305"')}
+  </div>
+</section>"""
+
+        # The browser: what it does in plain words, the live screen in the page's language (the hub's own viewer
+        # with the mock shop of its web demo), and how to add it
+        pics = f"browser/{code}"
+        points = "".join(f'<li class="card">{tile(ic, col)}<h3>{esc(a)}</h3><p>{md(x, links)}</p></li>'
+                         for (ic, col), (a, x) in zip(BROWSER_ICONS, b["points"]))
+        browser = f"""<section id="browser" class="browser" aria-labelledby="browser-title">
+  <div class="wrap">
+    <p class="eyebrow">{esc(b["eyebrow"])}</p>
+    <h2 id="browser-title">{esc(b["title"])}</h2>
+    <p class="sub">{md(b["lead"], links)}</p>
+  </div>
+  <div class="stage" role="group" aria-label="{esc(b["stageLabel"])}">
+    {shot(root, "desk", f'class="web" alt="{esc(b["deskAlt"])}" width="{BROWSER_DESK[0]}" height="{BROWSER_DESK[1]}" '
+          'loading="lazy"', BROWSER_DESK[0], STAGE_SIZES, pics)}
+    {shot(root, "phone-handoff", f'class="phone" alt="{esc(b["handoffAlt"])}" width="{BROWSER_PHONE[0]}" '
+          f'height="{BROWSER_PHONE[1]}" loading="lazy"', folder=pics)}
+  </div>
+  <div class="wrap">
+    <ul class="grid br-points">{points}</ul>
+    <div class="br-duo">
+      <figure class="br-fig">{shot(root, "phone-watch", f'class="device" alt="{esc(b["watchAlt"])}" '
+                                   f'width="{BROWSER_PHONE[0]}" height="{BROWSER_PHONE[1]}" loading="lazy"', folder=pics)}
+        <figcaption>{esc(b["watchCap"])}</figcaption></figure>
+      <figure class="br-fig br-land">{shot(root, "land", f'class="device" alt="{esc(b["landAlt"])}" '
+                                           f'width="{BROWSER_LAND[0]}" height="{BROWSER_LAND[1]}" loading="lazy"', folder=pics)}
+        <figcaption>{esc(b["landCap"])}</figcaption></figure>
+    </div>
+    <div class="card br-get">
+      <div><h3>{esc(b["addTitle"])}</h3><p>{md(b["add"], links)}</p></div>
+      <a class="btn btn-filled" href="{links["demoBrowser"]}">{esc(b["demoCta"])}</a>
+    </div>
   </div>
 </section>"""
 
@@ -407,7 +478,8 @@ class Site:
             name, line = names[x["id"]]
             mark = (f'<img class="mod-icon" src="{root}assets/modules/{x["icon"]}" alt="" width="56" height="56">'
                     if x.get("icon") else f'<span class="mod-icon tile tile-indigo">{icon("blocks")}</span>')
-            soon = f'<span class="pill">{esc(m["publicSoon"])}</span>' if x.get("publicSoon") else ""
+            soon = (f'<span class="pill">{esc(m["publicSoon"])}</span>' if x.get("publicSoon") else
+                    f'<span class="pill">{esc(m["new"])}</span>' if x.get("new") else "")
             mod_cards.append(
                 f'<li class="card mod">{mark}<h3><a class="stretch" href="{esc(x["repo"])}">{esc(name)}</a>{soon}</h3>'
                 f'<p>{md(line, links)}</p><span class="src" aria-hidden="true">{esc(m["source"])} {icon("out")}</span></li>'
@@ -483,7 +555,8 @@ class Site:
 </section>"""
 
         faq = self.faq_section("faq", q["title"], q["items"], links)
-        main = f'<main id="main" tabindex="-1">\n{hero}\n{screens}\n{how}\n{features}\n{modules}\n{run}\n{try_it}\n{faq}\n</main>'
+        main = (f'<main id="main" tabindex="-1">\n{news}\n{hero}\n{browser}\n{screens}\n{how}\n{features}\n{modules}\n{run}\n'
+                f'{try_it}\n{faq}\n</main>')
         body = self.header(t, code, root, "landing", True) + "\n" + main + "\n" + self.footer(t, code, root)
         free = {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
         graph = [{
@@ -677,12 +750,13 @@ def main() -> None:
 
     # The official-modules list the installer offers (family-hub docs/INSTALL.md, "The official modules"): one
     # allowlist entry per line, each module's main branch with its name. Only public repository roots: a module marked
-    # publicSoon, or one that lives in a subfolder (the hello example), can't be built by a hub yet.
+    # publicSoon, or one that lives in a subfolder (the hello example), can't be built by a hub yet. A module marked
+    # "installer": false is left out too: too heavy for a default install (the browser), it is added from Admin.
     names = {k: v[0] for k, v in texts["en"]["modules"]["items"].items()}
     entries = []
     for x in cfg["modules"]:
         repo = re.fullmatch(r"https://github\.com/([A-Za-z0-9-]+)/([A-Za-z0-9._-]+)", x["repo"])
-        if repo and not x.get("publicSoon"):
+        if repo and not x.get("publicSoon") and x.get("installer", True):
             entries.append(f"github.com/{repo[1]}/{repo[2]}@main # {names.get(x['id'], x['id'])}\n")
     (out / "modules.txt").write_text("".join(entries))
 

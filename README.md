@@ -17,8 +17,9 @@ the images. No frameworks, no JavaScript, no web fonts, no trackers, no requests
 | `site/config.json` | links and switches: the App Store badge, the install command, the module catalog, the contact e-mail |
 | `site/l10n/<lang>.json` | the texts of the landing and support pages, one file per language |
 | `site/content/privacy.json` | the privacy policy (English only) |
-| `site/assets/` | `site.css`, the app icon (`favicon.ico`, which the build puts at the root, and PNGs), Apple's App Store badges, the module icons, the hero's screenshots, the App Store gallery (`gallery/<lang>/`), the link preview (`og-image.jpg`) |
+| `site/assets/` | `site.css`, the app icon (`favicon.ico`, which the build puts at the root, and PNGs), Apple's App Store badges, the module icons, the hero's screenshots, the browser's pictures (`browser/<lang>/`), the App Store gallery (`gallery/<lang>/`), the link preview (`og-image.jpg`) |
 | `tools/gallery.py` | makes the App Store gallery from the App Store screenshots (standard library and `cwebp`) |
+| `tools/browser_shots.py` | makes the browser section's pictures from screenshots of the hub's live viewer (standard library and `cwebp`) |
 | `tools/check_links.py` | checks that every internal link, anchor and asset of a build resolves (standard library) |
 | `tools/shots.py` | Playwright screenshots of every page in every language at five widths, light and dark, with layout checks |
 | `publish.sh` | builds into `docs/`, adds the web demo and the installer, commits and pushes (see Publishing) |
@@ -43,16 +44,30 @@ files). Run it again whenever the gallery changes:
 .venv/bin/python tools/gallery.py --images '<shots>/final-{lang}' --captions '<shots>/captions-{lang}.json'
 ```
 
+The landing page opens with the news: the Browser module, in large type on a night-blue card, with a link to its
+section and to its screen in the web demo. The section right after the hero says what the browser does in five
+points and shows the hub's live viewer in the page's language, light or dark as the visitor's scheme: on a computer
+watching, on an iPhone upright when the assistant hands over and zoomed in while watching, and on its side. The
+pictures are screenshots of the hub web app's mock build (family-hub `web`: `npm run build:mock`, then
+`/live/browser/l-0123456789abcdef?mock=live&live=watch` or `&live=handoff`, the app's language and theme in
+`localStorage` `fh.lang` and `fh.theme`) in a headless browser at twice the CSS size: they show the mock's own shop
+(shop.example.net) and never a real site. `tools/browser_shots.py` turns them into WebP (see its docstring for the
+scenes and sizes):
+
+```sh
+.venv/bin/python tools/browser_shots.py --raw '<shots>'     # <shots>/<lang>/<scene>-<light|dark>.png
+```
+
 ### Pages
 
 | Path | Page |
 |---|---|
-| `/` and `/<lang>/` | the landing page: hero, screenshots, how it works, features, services, run your own, try it, FAQ |
+| `/` and `/<lang>/` | the landing page: the news (the browser), hero, the browser, screenshots, how it works, features, services, run your own, try it, FAQ |
 | `/support/` and `/<lang>/support/` | support: GitHub issues, private security reports, the hub's administrator, a short FAQ |
 | `/privacy/` | the privacy policy of the app, English only |
-| `/demo/` | the hub's web demo, built in the family-hub repo and copied in by `publish.sh` |
+| `/demo/` | the hub's web demo, built in the family-hub repo and copied in by `publish.sh`; the pages link to it with its data set, `?mock=demo` (a family's hub) or `?mock=live` (the Browser tab and its screen), which the demo keeps for the browser tab until another one is asked for |
 | `/install.sh` | the one-command installer, built in the family-hub repo and copied in by `publish.sh` |
-| `/modules.txt` | the official-modules list the installer offers: `config.json`'s public modules, one allowlist entry (`github.com/<owner>/<repo>@main # <name>`) per line; a module marked `publicSoon` stays out |
+| `/modules.txt` | the official-modules list the installer offers: `config.json`'s public modules, one allowlist entry (`github.com/<owner>/<repo>@main # <name>`) per line; a module marked `publicSoon` stays out, and so does one marked `"installer": false` (the browser: too heavy for a default install, it is added from the hub's Admin page) |
 | `/404.html` | the page GitHub Pages serves for any missing path: Page not found in English and a line in each other language that leads to its home page (`notFound` in the l10n files); its links start at the root |
 | `/favicon.ico` | the app icon at 16, 32 and 48 px; the pages also declare PNG icons of 192 and 512 px |
 
@@ -77,7 +92,8 @@ one image serves every page; its alt text is `meta.imageAlt`.
   shows the command as the way to install, with the guide under it, and `publish.sh` then refuses to run without
   `--installer`.
 - `modules`: the catalog's order, repositories and icons (`site/assets/modules/`); `publicSoon` marks a repository
-  that is not public yet. Their names and lines are in the l10n files.
+  that is not public yet, `new` gives a card the New pill, and `"installer": false` keeps a module out of
+  `/modules.txt`. Their names and lines are in the l10n files.
 
 ## Languages
 

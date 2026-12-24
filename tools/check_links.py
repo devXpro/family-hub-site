@@ -53,6 +53,7 @@ def main() -> None:
                 external.add(ref)
                 continue
             target_ref, frag = urldefrag(ref)
+            target_ref = urlsplit(target_ref).path  # a ?query picks a state of the page (the web demo's data set)
             if not target_ref:
                 target = page
             elif target_ref.startswith("/"):
