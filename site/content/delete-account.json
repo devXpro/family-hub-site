@@ -19,11 +19,11 @@
       "ol": [
         "Open the app, and the hub you want to leave if you have more than one.",
         "Open the **Family** tab and choose **Delete my account**.",
-        "The screen names your family. Type your own name, press the delete button and approve with your phone's screen lock or biometrics when the app asks. The hub deletes your account at once, and the app forgets that hub and shows a farewell screen."
+        "The screen names your family. Type your own name, press the delete button and approve with your phone's screen lock or biometrics when the app asks. The hub deletes your account at once."
       ],
       "p": [
         "An owner who wants to delete the whole family chooses **Delete everything** instead. The owner types the family's name, and the hub asks every service on it to erase the family's data before it deletes the family. If a service does not answer, the family stays and you can try again.",
-        "We have not confirmed exactly which of the app's files go at the moment you leave. To be sure none is left, uninstall the app or clear its storage in Android's settings."
+        "Then the app erases what it kept for that hub on your phone: the offline copy of what the hub showed, your session, your sign-in key in the Android Keystore and the hub's push registration, and it removes the hub from its list. It shows a farewell screen. The same happens on the phone when an owner deletes the whole family. To remove anything else the app keeps, such as its cache of icons, uninstall the app or clear its storage in Android's settings."
       ]
     },
     {
