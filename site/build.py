@@ -3,7 +3,7 @@
     python3 site/build.py [--out build] [--l10n site/l10n] [--config site/config.json]
 
 Python 3 standard library only. Texts come from l10n/<lang>.json (the landing and support pages) and
-content/privacy.json (the privacy policy, English only); links, the App Store badge and the install command come from
+content/*.json (the privacy policies and the account deletion page, English only); links, the App Store badge and the install command come from
 config.json. English is at the root, every other language in /<lang>/. A language without its l10n file is not built
 (and not offered in the language switcher); a file that lacks some keys falls back to English for them. The build
 reports both. No scripts, no trackers, no third-party requests: the pages are plain HTML and one stylesheet.
@@ -163,12 +163,13 @@ def lang_path(code: str) -> str:
 
 
 class Site:
-    def __init__(self, cfg: dict, langs: list, texts: dict, privacy: dict):
+    def __init__(self, cfg: dict, langs: list, texts: dict, privacy: dict, android: dict):
         self.cfg = cfg
         self.base = cfg["baseUrl"].rstrip("/")
         self.langs = langs  # [(code, badge, rtl)] that are built, English first
         self.texts = texts  # code -> merged texts
         self.privacy = privacy
+        self.android = android  # path -> content of the Android app's English-only pages (privacy, delete-account)
         repo = cfg["repo"]
         self.gh = {
             "repo": repo,
@@ -201,7 +202,8 @@ class Site:
         # The web demo picks its data set from ?mock= and keeps it for the tab: each link names its own, so the browser's
         # (the hub's "live" set: the Browser tab and its screen) and the family's never stand in for each other
         return {**self.gh, "demo": f"{root}demo/?mock=demo", "demoBrowser": f"{root}demo/?mock=live",
-                "privacy": f"{root}privacy/", "support": f"{root}{lang_path(code)}support/"}
+                "privacy": f"{root}privacy/", "privacyAndroid": f"{root}privacy/android/",
+                "deleteAccount": f"{root}delete-account/", "support": f"{root}{lang_path(code)}support/"}
 
     def url(self, path: str) -> str:
         return f"{self.base}/{path}"
@@ -603,13 +605,18 @@ class Site:
         )
 
     def privacy_page(self) -> str:
+        return self.legal_page(self.privacy, "privacy/")
+
+    def legal_page(self, p: dict, path: str) -> str:
+        """An English-only text page from a content file: the privacy policies and the account deletion page."""
         t = self.texts["en"]
-        p = self.privacy
-        root = "../"
+        root = "../" * path.count("/")
         links = self.links(root, "en")
         parts = []
         for sec in p["sections"]:
             parts.append(f"<h2>{esc(sec['h'])}</h2>")
+            if sec.get("ol"):  # the steps come first, then the notes on them
+                parts.append("<ol>" + "".join(f"<li>{md(x, links)}</li>" for x in sec["ol"]) + "</ol>")
             parts += [f"<p>{md(x, links)}</p>" for x in sec.get("p", [])]
             if sec.get("ul"):
                 parts.append("<ul>" + "".join(f"<li>{md(x, links)}</li>" for x in sec["ul"]) + "</ul>")
@@ -630,7 +637,7 @@ class Site:
 </section>
 </main>"""
         body = self.header(t, "en", root, "privacy", False) + "\n" + main + "\n" + self.footer(t, "en", root)
-        return self.document(code="en", rtl=False, root=root, path="privacy/", title=p["metaTitle"],
+        return self.document(code="en", rtl=False, root=root, path=path, title=p["metaTitle"],
                              description=p["description"], body=body, alternates=[])
 
     def not_found(self) -> str:
@@ -701,7 +708,9 @@ def main() -> None:
     langs, texts = load_texts(a.l10n)
     if not langs or langs[0][0] != "en":
         sys.exit("en.json is required")
-    site = Site(cfg, langs, texts, json.loads((HERE / "content" / "privacy.json").read_text()))
+    android = {name: json.loads((HERE / "content" / f"{name}.json").read_text())
+               for name in ("privacy-android", "delete-account")}
+    site = Site(cfg, langs, texts, json.loads((HERE / "content" / "privacy.json").read_text()), android)
 
     out = a.out
     prepare_out(out)
@@ -712,6 +721,13 @@ def main() -> None:
         (d / "support" / "index.html").write_text(site.support(code, rtl))
     (out / "privacy").mkdir()
     (out / "privacy" / "index.html").write_text(site.privacy_page())
+    for path, name in (("privacy/android/", "privacy-android"), ("delete-account/", "delete-account")):
+        (out / path).mkdir(parents=True)
+        (out / path / "index.html").write_text(site.legal_page(android[name], path))
+    todo = sum(json.dumps(c).count("**TODO") for c in android.values())
+    if todo:
+        print(f"WARNING: {todo} TODO notes in the Android pages (site/content/privacy-android.json, delete-account.json): "
+              "resolve them before publishing")
     (out / "404.html").write_text(site.not_found())
 
     shutil.copytree(HERE / "assets", out / "assets", ignore=shutil.ignore_patterns("badges", "favicon.ico", ".*"))

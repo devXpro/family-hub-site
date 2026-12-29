@@ -16,7 +16,7 @@ the images. No frameworks, no JavaScript, no web fonts, no trackers, no requests
 | `site/build.py` | the generator |
 | `site/config.json` | links and switches: the App Store badge, the install command, the module catalog, the contact e-mail |
 | `site/l10n/<lang>.json` | the texts of the landing and support pages, one file per language |
-| `site/content/privacy.json` | the privacy policy (English only) |
+| `site/content/privacy.json`, `privacy-android.json`, `delete-account.json` | the privacy policy of the iPhone app, the Android app's and the account deletion page (English only) |
 | `site/assets/` | `site.css`, the app icon (`favicon.ico`, which the build puts at the root, and PNGs), Apple's App Store badges, the module icons, the hero's screenshots, the Browser card's picture (`browser/<lang>/`), the App Store gallery (`gallery/<lang>/`), the link preview (`og-image.jpg`) |
 | `tools/gallery.py` | makes the App Store gallery from the App Store screenshots (standard library and `cwebp`) |
 | `tools/browser_shots.py` | makes the Browser card's picture from screenshots of the hub's live viewer (standard library and `cwebp`) |
@@ -67,7 +67,9 @@ the title unclipped from its start in Arabic. `tools/browser_shots.py` turns tho
 |---|---|
 | `/` and `/<lang>/` | the landing page: hero, screenshots, how it works, services (the Browser featured), features, run your own, try it, FAQ |
 | `/support/` and `/<lang>/support/` | support: GitHub issues, private security reports, the hub's administrator, a short FAQ |
-| `/privacy/` | the privacy policy of the app, English only |
+| `/privacy/` | the privacy policy of the iPhone app, English only |
+| `/privacy/android/` | the privacy policy of the Android app, English only; a draft with `**TODO` notes, not linked from any page yet |
+| `/delete-account/` | how to delete an account, for Google Play's "delete account" URL, English only; a draft like the one above |
 | `/demo/` | the hub's web demo, built in the family-hub repo and copied in by `publish.sh`; the pages link to it with its data set, `?mock=demo` (a family's hub) or `?mock=live` (the Browser tab and its screen), which the demo keeps for the browser tab until another one is asked for |
 | `/install.sh` | the one-command installer, built in the family-hub repo and copied in by `publish.sh` |
 | `/modules.txt` | the official-modules list the installer offers: `config.json`'s public modules, one allowlist entry (`github.com/<owner>/<repo>@main # <name>`) per line; a module marked `publicSoon` stays out, and so does one marked `"installer": false` (the browser: too heavy for a default install, it is added from the hub's Admin page) |
