@@ -2,7 +2,7 @@
   "title": "Delete your account",
   "metaTitle": "Delete your account · Family Hub AI for Android",
   "description": "How to delete your account in Family Hub AI for Android, from the app or on your hub's web page, what is deleted and what stays.",
-  "effective": "Draft of December 29, 2026. Not in force until it is published.",
+  "effective": "Effective December 29, 2026",
   "intro": "This page is for people who use **Family Hub AI**, the Android app of Family Hub, published on Google Play by **iEgor Ryzhuk** and made by Roman Yarmolenko. It says how to delete your account, what that deletes and what stays. The app's [privacy policy](@privacyAndroid) says the rest.",
   "sections": [
     {
@@ -19,11 +19,11 @@
       "ol": [
         "Open the app, and the hub you want to leave if you have more than one.",
         "Open the **Family** tab and choose **Delete my account**.",
-        "Confirm with your own name and your phone's screen lock or biometrics. The hub deletes your account at once, and the app signs you out of that hub."
+        "The screen names your family. Type your own name, press the delete button and approve with your phone's screen lock or biometrics when the app asks. The hub deletes your account at once, and the app forgets that hub and shows a farewell screen."
       ],
       "p": [
-        "An owner who wants to delete the whole family chooses **Delete everything** on the same tab instead. The hub then asks every service on it to erase the family's data.",
-        "**TODO (Egor):** the app's Delete my account screen (LeaveScreen) was not among the files we read. Check the exact labels and steps above, and say what the app erases on the phone afterwards (the hub entry, its offline copy, the hub's sign-in key in the Keystore)."
+        "An owner who wants to delete the whole family chooses **Delete everything** instead. The owner types the family's name, and the hub asks every service on it to erase the family's data before it deletes the family. If a service does not answer, the family stays and you can try again.",
+        "We have not confirmed exactly which of the app's files go at the moment you leave. To be sure none is left, uninstall the app or clear its storage in Android's settings."
       ]
     },
     {
@@ -45,7 +45,7 @@
         "A family owner: while another active owner remains.",
         "The last owner: never. The last owner deletes the whole family instead (**Delete everything**), which asks every service on the hub to erase the family's data.",
         "The hub's administrator: never. The operator of the hub manages that account on the server.",
-        "The app and the web page tell you which of these you are, and why, before they ask for anything."
+        "The app and the web page tell you which of these you are, and why, before they ask for anything. For the last owner the app shows the **Delete everything** button there."
       ]
     },
     {
@@ -90,8 +90,7 @@
       "h": "Help",
       "p": [
         "If you cannot delete your account, write to [familyhub@devxpro.net](@mail), or [open an issue on GitHub](@newIssue). Issues are public, so don't post personal data there. We can help you find the right person, but we cannot delete data on hubs that we do not run.",
-        "**TODO (Roman):** this is the contact of the iPhone policy. Decide whether it is also the contact for this page.",
-        "**TODO (Roman, Egor):** Google Play shows the developer's name next to the app. Check that \"iEgor Ryzhuk\" is exactly the name in the Play Console developer profile, and that this page's address is what goes into Play's \"delete account\" URL."
+        "**TODO (Roman):** this is the contact of the iPhone policy. Decide whether it is also the contact for this page."
       ]
     }
   ]

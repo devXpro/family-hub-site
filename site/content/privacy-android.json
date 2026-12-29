@@ -2,8 +2,8 @@
   "title": "Privacy Policy: Android app",
   "metaTitle": "Privacy Policy for Android · Family Hub",
   "description": "What the Family Hub AI app for Android does with your data, and what the developer's push relay and Google see.",
-  "effective": "Draft of December 29, 2026. Not in force until it is published.",
-  "intro": "Family Hub AI is the Android app of Family Hub, an open-source, self-hosted hub for families. This policy says what the Android app does with your data. \"The developer\" is Roman Yarmolenko, who made the app and runs its push relay. \"The publisher\" is iEgor Ryzhuk, whose Google Play developer account publishes the app. The iPhone and Apple Watch app has [its own policy](@privacy).",
+  "effective": "Effective December 29, 2026",
+  "intro": "Family Hub AI is the Android app of Family Hub, an open-source, self-hosted hub for families. This policy says what the Android app does with your data. \"The developer\" is Roman Yarmolenko, who made the app and runs its push relay. \"The publisher\" is iEgor Ryzhuk, whose Google Play developer account publishes the app and who owns the Firebase project that the pushes go through. The iPhone and Apple Watch app has [its own policy](@privacy).",
   "sections": [
     {
       "h": "In short",
@@ -15,10 +15,10 @@
       ]
     },
     {
-      "h": "Who is responsible",
+      "h": "Who sees what",
       "p": [
-        "The developer is the controller, under the EU's General Data Protection Regulation (GDPR), of the personal data this policy describes: what the app and the push relay handle. The operator of each hub is the controller of the data on that hub. The publisher holds the app's listing on Google Play: it receives no data from the app, and sees only the crash and performance reports that Google Play gives every publisher (see Crash reports).",
-        "**TODO (Roman, Egor):** confirm this split of roles: the developer as the only controller, the publisher as the holder of the Play account only. Also say whose Firebase project sends the pushes; if it is the publisher's, this section may have to name him for that part.",
+        "Roman Yarmolenko develops the app and runs the push relay at push.devxpro.net. The publisher, iEgor Ryzhuk, receives the statistics and crash reports that Google Play Console gives a publisher (Android vitals, see Crash reports), and owns the Firebase project through which Google delivers the pushes. The operator of each hub decides what happens to the data on that hub.",
+        "Neither the developer nor the publisher holds account data: it lives on the family's own hub.",
         "You can reach the developer at [familyhub@devxpro.net](@mail).",
         "**TODO (Roman):** this is the contact of the iPhone policy (the same e-mail and GitHub issues). Decide whether the Android app uses it as it is, or the publisher's contact, or a separate one."
       ]
@@ -35,23 +35,23 @@
     {
       "h": "What stays on your phone",
       "ul": [
-        "The addresses of the hubs you added. Your session on each hub, and the key that opens that hub's sealed notifications, in the app's private storage, encrypted with a key held in the Android Keystore.",
+        "The list of the hubs you added, in the app's private storage. It holds nothing secret, and it is not encrypted separately.",
+        "Your session on each hub, and the key that opens that hub's sealed notifications, in the app's private storage, encrypted (AES-256-GCM) with a key held in the Android Keystore.",
         "The app's sign-in key for each hub. It is made in the Android Keystore, backed by the phone's secure hardware (StrongBox where the phone has it, otherwise the trusted execution environment), and every use needs your screen lock or a strong biometric. It never leaves the phone: it is not synced and not backed up, so a new phone is connected to your hub with a device link from the old one, an invite or a recovery link. Your fingerprint or face is handled by Android; the app never sees it.",
-        "A copy of what the hub last showed, so that the app opens instantly. It is encrypted with a Keystore key, kept where Android does not back it up, and deleted when you sign out or remove the hub. Tokens, passwords and secret fields are never in it. The pictures of the services' icons are kept in the app's cache.",
-        "Nothing of this is backed up: the app switches off Android's backup and device-to-device transfer for all its data.",
-        "**TODO (Egor):** confirm these three points against the code: where the hub addresses are kept and whether they are encrypted; that the offline copy leaves out tokens, passwords and secret fields on Android as on the iPhone; and that the extra device keys (for confirmations, from Android 12) belong here once they work in a release build, which they do not yet (card T8.4)."
+        "A copy of what the hub last showed (one file per hub and person), so that the app opens instantly. It is kept where Android does not back it up, encrypted (AES-256-GCM) with a Keystore key, under file names that say nothing about the hub or the person, and deleted when you sign out or remove the hub. The pictures of the services' icons are kept in the app's cache. Exactly which fields the copy holds, and that it leaves out tokens, passwords and secret fields as the iPhone's does, is still to be confirmed.",
+        "Keys for approving sensitive actions on this phone (confirmations) are not switched on in the app yet. When they are, they are made in the Keystore the same way: in secure hardware, each use needing a strong biometric, and lost when a new fingerprint or face is enrolled.",
+        "Nothing of this is backed up: the app switches off Android's backup and device-to-device transfer for all its data."
       ]
     },
     {
       "h": "Notifications and calls",
       "p": [
-        "Android delivers notifications to an app that is not open through Google's Firebase Cloud Messaging (FCM). So a hub that can push to Android sends its notifications through the developer's push relay at push.devxpro.net, which passes them to Google. This needs Google Play services: a phone without them works without notifications.",
+        "Android delivers notifications to an app that is not open through Google's Firebase Cloud Messaging (FCM). So a hub that can push to Android sends its notifications through the developer's push relay at push.devxpro.net, which passes them to Google through the Firebase project of the publisher; the relay holds that project's service account. This needs Google Play services: a phone without them works without notifications.",
         "The app asks Google for the phone's push token (an installation identifier that Firebase makes) only after you have signed in to a hub that can push to Android, and gives it to that hub, which stores it with your device's other settings. Android 13 and newer ask your permission to show notifications, once. The hub deletes the token when you sign out of it, delete your passkey or your account, or when Google says the app is gone.",
         "Before a notification leaves the hub, the hub seals it with a key that your phone made and gave only to that hub. With each notification the relay receives your phone's push token, the app it is for, the network address of the hub's server, the hub's public key, the type of notification (an alert or a call) and the sealed bytes. It never sees the text, the service or your name, and it cannot open what it forwards. Cloudflare carries the traffic to the relay, and Google delivers what the relay passes on: Google sees only the token, the app it is for, the size and the timing, never what is inside.",
         "The relay keeps no files of its own. To enforce rate limits and refuse replays it keeps some of this in memory: the signatures of recent notifications for at most four minutes, short hashes of device tokens for about twenty minutes after their last notification, and each hub's address and key for about an hour after its last one (two hours for a hub blocked for abuse). A restart of the relay forgets all of it.",
         "It logs one line per notification: the time, short hashes of the hub's key and of the device token, the app and type of the notification and Google's answer; never a whole token, a key, an address or any content. Docker keeps these lines on the relay's server in at most three files of 10 MB and deletes the oldest as new lines come in, so how long a line lasts depends on how many notifications pass through.",
-        "**TODO (Roman):** the relay paragraphs are the iPhone policy's, carried over. Confirm that the Android pushes go through the same relay deployment at push.devxpro.net (today a temporary relay runs on the owner's Mac, and the Firebase project's service account sits on whichever relay serves Android), and that its limits and log settings are as described.",
-        "**TODO (Egor, Roman):** reminder calls (the phone rings and reads the reminder aloud) are not in the app yet (card T7.5). When they are, this section and the Play permission declarations must describe them: the call permissions, and the speech made on the phone."
+        "The Android app does not ring for reminders yet. This policy will describe calls before the app gets them."
       ]
     },
     {
@@ -72,8 +72,7 @@
       "ul": [
         "The camera is used only to scan QR codes, such as a hub's code or a pairing code, while the scanner is open. The app asks for the permission when you first open it; if you refuse, you can paste or share a link, or type the hub's address. The camera frames are read on the phone. No picture is kept or sent.",
         "The scanner uses Google's ML Kit, with its models bundled in the app, so nothing is downloaded. ML Kit has two channels that report its use to Google. The app switches the first off, so it sends no usage events. The second stays: while the scanner is open, ML Kit tells Google Play services' telemetry service which method was called, with what result code and when. The app's developers have not checked whether Google Play services pass this on; if they do, Google handles it under [its own terms for ML Kit](https://developers.google.com/ml-kit/android-data-disclosure).",
-        "If the app later reads QR codes with a different decoder that runs entirely inside the app, the paragraph above will be removed, and this policy will say so with a new date.",
-        "**TODO (Roman, Egor):** the choice between keeping ML Kit and replacing it with the ZXing decoder is open (docs/RELEASE.md, \"Data safety\"). Keep this section for ML Kit, or cut its second and third points if it goes. The Play Data safety form must match: with ML Kit it declares Diagnostics."
+        "If the app later reads QR codes with a different decoder that runs entirely inside the app, the paragraph above will be removed, and this policy will say so with a new date."
       ]
     },
     {
@@ -87,8 +86,7 @@
       "ul": [
         "Camera: the QR scanner, as above. The app also works on a phone without a camera.",
         "Notifications (Android 13 and newer): to show what your hubs send you.",
-        "Internet access, and your screen lock or biometrics, need no question of their own.",
-        "**TODO (Egor):** the manifest lists only the camera and the notifications so far. Reminder calls (T7.5) will add the call and full-screen permissions, which Play asks to declare."
+        "Internet access, and your screen lock or biometrics, need no question of their own."
       ]
     },
     {
