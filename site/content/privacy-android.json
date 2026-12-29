@@ -19,8 +19,7 @@
       "p": [
         "Roman Yarmolenko develops the app and runs the push relay at push.devxpro.net. The publisher, iEgor Ryzhuk, receives the statistics and crash reports that Google Play Console gives a publisher (Android vitals, see Crash reports), and owns the Firebase project through which Google delivers the pushes. The operator of each hub decides what happens to the data on that hub.",
         "Neither the developer nor the publisher holds account data: it lives on the family's own hub.",
-        "You can reach the developer at [familyhub@devxpro.net](@mail).",
-        "**TODO (Roman):** this is the contact of the iPhone policy (the same e-mail and GitHub issues). Decide whether the Android app uses it as it is, or the publisher's contact, or a separate one."
+        "You can reach the developer at [familyhub@devxpro.net](@mail)."
       ]
     },
     {
