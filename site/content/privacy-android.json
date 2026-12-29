@@ -9,7 +9,7 @@
       "h": "In short",
       "ul": [
         "No ads, no tracking, and no analytics of our own. The app has no account with the developer or with the publisher.",
-        "The app talks only to the hubs you add, and to Google's services that Android provides: Firebase Cloud Messaging for notifications and ML Kit for the QR scanner (both below).",
+        "The app talks only to the hubs you add, and to Google's Firebase Cloud Messaging for notifications (below). Its QR scanner runs entirely inside the app.",
         "Data on a hub belongs to that hub's operator, not to the developer or the publisher.",
         "The developer runs a push relay that forwards sealed notifications it cannot read. Google sees only the push token, the size and the timing of each one."
       ]
@@ -69,9 +69,8 @@
     {
       "h": "Camera and QR scanning",
       "ul": [
-        "The camera is used only to scan QR codes, such as a hub's code or a pairing code, while the scanner is open. The app asks for the permission when you first open it; if you refuse, you can paste or share a link, or type the hub's address. The camera frames are read on the phone. No picture is kept or sent.",
-        "The scanner uses Google's ML Kit, with its models bundled in the app, so nothing is downloaded. ML Kit has two channels that report its use to Google. The app switches the first off, so it sends no usage events. The second stays: while the scanner is open, ML Kit tells Google Play services' telemetry service which method was called, with what result code and when. The app's developers have not checked whether Google Play services pass this on; if they do, Google handles it under [its own terms for ML Kit](https://developers.google.com/ml-kit/android-data-disclosure).",
-        "If the app later reads QR codes with a different decoder that runs entirely inside the app, the paragraph above will be removed, and this policy will say so with a new date."
+        "The camera is used only to scan QR codes, such as a hub's code, a pairing code or a code a service's form asks for, while the scanner is open. The app asks for the permission when you first open it; if you refuse, you can paste or share a link, or type the hub's address. The camera frames are read on the phone. No picture is kept or sent.",
+        "The scanner decodes the codes with the open-source ZXing library, inside the app. Nothing of the scanning reaches Google or anyone else; the text of a scanned code goes only where you put it, such as a service's form on your hub."
       ]
     },
     {

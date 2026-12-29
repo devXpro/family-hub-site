@@ -83,7 +83,7 @@
     {
       "h": "With the developer, the publisher and Google",
       "p": [
-        "Family Hub AI has no account with the developer, Roman Yarmolenko, or with the publisher, iEgor Ryzhuk, and neither holds data from your hub. The push relay keeps nothing that names you, and what it holds in memory goes within hours (see the [privacy policy](@privacyAndroid)). What Google handles, such as the push token, ML Kit's usage report and crash reports, is under Google's own privacy policy."
+        "Family Hub AI has no account with the developer, Roman Yarmolenko, or with the publisher, iEgor Ryzhuk, and neither holds data from your hub. The push relay keeps nothing that names you, and what it holds in memory goes within hours (see the [privacy policy](@privacyAndroid)). What Google handles, such as the push token and crash reports, is under Google's own privacy policy."
       ]
     },
     {
